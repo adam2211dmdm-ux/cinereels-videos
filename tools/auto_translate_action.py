@@ -271,6 +271,55 @@ ARGOS_UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
 _MODEL_ENSURED = set()
 
 
+def _pkg_has_model(p):
+    """True when dir p holds a usable package: model/model.bin plus a
+    SentencePiece tokenizer model (sentencepiece.model, or bpe.model —
+    newer Argos packages ship the same SentencePiece model under that
+    name)."""
+    if not os.path.exists(os.path.join(p, "model", "model.bin")):
+        return False
+    return (os.path.exists(os.path.join(p, "sentencepiece.model"))
+            or os.path.exists(os.path.join(p, "bpe.model")))
+
+
+def _ensure_sp_name(p):
+    """Copy bpe.model to sentencepiece.model when only the former
+    exists (newer Argos packages; same SentencePiece format)."""
+    sp = os.path.join(p, "sentencepiece.model")
+    bpe = os.path.join(p, "bpe.model")
+    if not os.path.exists(sp) and os.path.exists(bpe):
+        shutil.copy(bpe, sp)
+
+
+def _resolve_pkg_dir(base, src, dst):
+    """Find the extracted package dir for src->dst under base, or None.
+
+    Known layouts first (flat, or nested <pair> subdir as the workflow
+    pre-fetches en<->ar). Newer .argosmodel zips extract to a VERSIONED
+    folder (e.g. translate-id_en-1_9/) — scan the immediate subdirs
+    for one holding model/model.bin and normalize its tokenizer name.
+    """
+    cands = [os.path.join(base, "translate-%s_%s" % (src, dst)),
+             os.path.join(base, "translate-%s_%s/%s_%s" % (src, dst, src, dst)),
+             os.path.join(base, "%s_%s/%s_%s" % (src, dst, src, dst)),
+             os.path.join(base, "%s_%s" % (src, dst))]
+    for p in cands:
+        if _pkg_has_model(p):
+            _ensure_sp_name(p)
+            return p
+    roots = [os.path.join(base, "translate-%s_%s" % (src, dst)),
+             os.path.join(base, "%s_%s" % (src, dst))]
+    for root in roots:
+        if not os.path.isdir(root):
+            continue
+        for name in sorted(os.listdir(root)):
+            p = os.path.join(root, name)
+            if os.path.isdir(p) and _pkg_has_model(p):
+                _ensure_sp_name(p)
+                return p
+    return None
+
+
 def ensure_model(src, dst):
     """Make sure the Argos package src->dst exists under ARGOS_MODELS_DIR.
 
@@ -286,14 +335,9 @@ def ensure_model(src, dst):
     key = (src, dst)
     if key in _MODEL_ENSURED:
         return
-    for cand in ("translate-%s_%s/%s_%s" % (src, dst, src, dst),
-                 "%s_%s/%s_%s" % (src, dst, src, dst),
-                 "%s_%s" % (src, dst)):
-        p = os.path.join(ARGOS_MODELS_DIR, cand)
-        if (os.path.exists(os.path.join(p, "sentencepiece.model"))
-                and os.path.exists(os.path.join(p, "model", "model.bin"))):
-            _MODEL_ENSURED.add(key)
-            return
+    if _resolve_pkg_dir(ARGOS_MODELS_DIR, src, dst) is not None:
+        _MODEL_ENSURED.add(key)
+        return
     try:
         req = urllib.request.Request(ARGOS_INDEX_URL, headers=ARGOS_UA)
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -333,9 +377,7 @@ def ensure_model(src, dst):
         z.extractall(os.path.join(ARGOS_MODELS_DIR,
                                   "translate-%s_%s" % (src, dst)))
     os.remove(zpath)
-    pkg = os.path.join(ARGOS_MODELS_DIR, "translate-%s_%s" % (src, dst))
-    if not (os.path.exists(os.path.join(pkg, "sentencepiece.model"))
-            and os.path.exists(os.path.join(pkg, "model", "model.bin"))):
+    if _resolve_pkg_dir(ARGOS_MODELS_DIR, src, dst) is None:
         raise RuntimeError("Argos model for %s -> %s extracted with an "
                            "unexpected layout" % (src, dst))
     _MODEL_ENSURED.add(key)
@@ -358,14 +400,9 @@ class ArgosTranslator:
         self._cache = {}
 
     def _find_pkg(self, src, dst):
-        for cand in ("translate-%s_%s/%s_%s" % (src, dst, src, dst),
-                     "%s_%s/%s_%s" % (src, dst, src, dst),
-                     "%s_%s" % (src, dst)):
-            p = os.path.join(self.base_dir, cand)
-            if (os.path.exists(os.path.join(p, "sentencepiece.model"))
-                    and os.path.exists(
-                        os.path.join(p, "model", "model.bin"))):
-                return p
+        p = _resolve_pkg_dir(self.base_dir, src, dst)
+        if p is not None:
+            return p
         raise RuntimeError("Argos model for %s -> %s not found under %s"
                            % (src, dst, self.base_dir))
 
