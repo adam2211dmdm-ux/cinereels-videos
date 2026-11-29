@@ -53,7 +53,7 @@ jobs:
       - name: Install Python deps
         run: |
           python -m pip install --upgrade pip
-          pip install faster-whisper Pillow ctranslate2 sentencepiece
+          pip install faster-whisper Pillow ctranslate2 sentencepiece sacremoses
 
       # Argos Translate packages (Helsinki-NLP Opus-MT, pre-converted
       # CTranslate2 models, ~85 MB each) are downloaded from the Argos
