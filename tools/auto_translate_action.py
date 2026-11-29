@@ -383,16 +383,59 @@ def ensure_model(src, dst):
     _MODEL_ENSURED.add(key)
 
 
+class _BPETokenizer:
+    """Tokenizer for Argos >= 1.9 packages (bpe.model).
+
+    Those packages ship a subword-nmt BPE codes file (#version: 0.2,
+    plain-text merge list) instead of a SentencePiece model — loading
+    it with SentencePieceProcessor raises "could not parse ModelProto"
+    (2026-11-29: this stalled 6acc9ca5 for 2 days; the c17c4d86 fix
+    assumed bpe.model was a SentencePiece model, which it is not).
+    Mirrors argostranslate 1.11.0 BPETokenizer exactly: Moses
+    punctuation normalizer + Moses tokenizer, BPE segmentation via the
+    vendored tools/bpe.py, Moses detokenizer on the way back.
+    Needs the `sacremoses` package (pure Python, in the workflow).
+    """
+
+    def __init__(self, pkg_dir, src, dst):
+        from sacremoses.normalize import MosesPunctNormalizer
+        from sacremoses.tokenize import MosesDetokenizer, MosesTokenizer
+        try:
+            from bpe import BPE
+        except ImportError:
+            sys.path.insert(
+                0, os.path.dirname(os.path.abspath(__file__)))
+            from bpe import BPE
+        self._tok = MosesTokenizer(src)
+        self._detok = MosesDetokenizer(dst)
+        self._norm = MosesPunctNormalizer(src)
+        with open(os.path.join(pkg_dir, "bpe.model"),
+                  "r", encoding="utf-8") as f:
+            self._bpe = BPE(f)
+
+    def encode(self, sentence):
+        normalized = self._norm.normalize(sentence)
+        tokenized = " ".join(self._tok.tokenize(normalized))
+        return self._bpe.segment_tokens(
+            tokenized.strip("\r\n ").split(" "))
+
+    def decode(self, tokens):
+        return self._detok.detokenize(
+            " ".join(tokens).replace("@@ ", "").split(" "))
+
+
 class ArgosTranslator:
     """Argos Translate packages (Helsinki-NLP Opus-MT) via CTranslate2.
 
-    Each package dir holds sentencepiece.model + model/model.bin
-    (single-pair models — no language token is needed). Packages are the
-    .argosmodel zips from the Argos package index, downloaded + unzipped
-    by the workflow into models-ct2/ (cached between runs). Translators
-    are loaded lazily once per direction and reused. Inference mirrors
-    argostranslate.translate.apply_packaged_translation: SentencePiece
-    encode, translate_batch (beam 4, length penalty 0.2), decode.
+    Each package dir holds model/model.bin plus ONE tokenizer:
+    sentencepiece.model (older packages) or bpe.model (Argos >= 1.9,
+    subword-nmt codes — see _BPETokenizer). Single-pair models — no
+    language token is needed. Packages are the .argosmodel zips from
+    the Argos package index, downloaded + unzipped by the workflow
+    into models-ct2/ (cached between runs). Translators are loaded
+    lazily once per direction and reused. Inference mirrors
+    argostranslate.translate.apply_packaged_translation: tokenize,
+    translate_batch (beam 4, length penalty 0.2), decode.
     """
 
     def __init__(self, base_dir):
@@ -408,25 +451,44 @@ class ArgosTranslator:
 
     def _load(self, src, dst):
         import ctranslate2
-        import sentencepiece as spm
         pkg = self._find_pkg(src, dst)
-        sp = spm.SentencePieceProcessor(
-            model_file=os.path.join(pkg, "sentencepiece.model"))
         tr = ctranslate2.Translator(os.path.join(pkg, "model"),
                                     device="cpu")
-        self._cache[(src, dst)] = (tr, sp)
+        # bpe.model FIRST: _resolve_pkg_dir copies it to
+        # sentencepiece.model as a fallback, so the mere presence of
+        # sentencepiece.model proves nothing — a BPE package must never
+        # take the SentencePiece path (it raises "could not parse
+        # ModelProto"). Genuine SentencePiece packages have no
+        # bpe.model at all, so this order is unambiguous.
+        if os.path.exists(os.path.join(pkg, "bpe.model")):
+            tok = _BPETokenizer(pkg, src, dst)
+            self._cache[(src, dst)] = ("bpe", tr, tok)
+        else:
+            import sentencepiece as spm
+            sp = spm.SentencePieceProcessor(
+                model_file=os.path.join(pkg, "sentencepiece.model"))
+            self._cache[(src, dst)] = ("sp", tr, sp)
         return self._cache[(src, dst)]
 
     def translate(self, texts, src, dst):
         if (src, dst) not in self._cache:
             self._load(src, dst)
-        tr, sp = self._cache[(src, dst)]
-        encoded = [sp.encode(t, out_type=str) if t.strip() else []
-                   for t in texts]
+        kind, tr, tok = self._cache[(src, dst)]
+        if kind == "sp":
+            encoded = [tok.encode(t, out_type=str) if t.strip() else []
+                       for t in texts]
+            results = tr.translate_batch(
+                encoded, beam_size=4, length_penalty=0.2,
+                replace_unknowns=True)
+            return [tok.decode(r.hypotheses[0]).strip()
+                    if t.strip() else ""
+                    for r, t in zip(results, texts)]
+        encoded = [tok.encode(t) if t.strip() else [] for t in texts]
         results = tr.translate_batch(
             encoded, beam_size=4, length_penalty=0.2,
             replace_unknowns=True)
-        return [sp.decode(r.hypotheses[0]).strip() if t.strip() else ""
+        return [tok.decode(r.hypotheses[0]).strip()
+                if t.strip() else ""
                 for r, t in zip(results, texts)]
 
 
