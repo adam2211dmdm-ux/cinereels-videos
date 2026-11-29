@@ -1,0 +1,52 @@
+# CineReels permanent movies catalog — merges Prince trending
+# pages 0-9 into movies-catalog.json every 6h.
+#
+# Adam's rule (2026-11-29): every movie/series that ever appears
+# in the app stays FOREVER — it only shifts to older pages
+# (newest first). Prince trending ROTATES, so without this file
+# movies vanished the moment they left trending ("The Invite").
+# The file is the permanent record: deduped by subjectId, each
+# entry keeps its original firstSeenMs, sorted newest first,
+# NO cap. The app merges it into its local catalog on refresh.
+#
+# Commits movies-catalog.json only when the script changed it.
+# Pushes with GITHUB_TOKEN do not re-trigger workflows, so this
+# cannot loop. No secrets needed (Prince API is free, no key).
+name: Update permanent movies catalog
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Merge trending pages into the catalog
+        run: python3 tools/update_movies_catalog.py
+
+      - name: Commit and push (only if something changed)
+        run: |
+          set -e
+          if git diff --quiet -- movies-catalog.json; then
+            echo "Catalog unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add movies-catalog.json
+          git commit -m "Update permanent movies catalog"
+          git push
