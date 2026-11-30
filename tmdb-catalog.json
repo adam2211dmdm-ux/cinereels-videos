@@ -1,6 +1,291 @@
 {
-  "updated_at": "2026-11-29T16:21:03.925042+00:00",
+  "updated_at": "2026-11-30T05:10:20.708914+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1300926",
+      "title": "The Angry Birds Movie 3",
+      "releaseDate": "2026-12-23",
+      "duration": 0,
+      "genre": "Adventure,Animation,Comedy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1300926,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:940009",
+      "title": "Ray Gunn",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Animation,Science Fiction,Crime,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 1,
+      "tmdbId": 940009,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:340566",
+      "title": "The Witch Farm",
+      "releaseDate": "2026-11-22",
+      "duration": 0,
+      "genre": "Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hglk1OHLnaqZkaEcqK8maEJP1t4.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 340566,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1400336",
+      "title": "Focker In-Law",
+      "releaseDate": "2026-11-21",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 1,
+      "tmdbId": 1400336,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1131943",
+      "title": "Madden",
+      "releaseDate": "2026-11-18",
+      "duration": 0,
+      "genre": "Drama,History,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1131943,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1551025",
+      "title": "Guarding Stars",
+      "releaseDate": "2026-11-18",
+      "duration": 0,
+      "genre": "Romance,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "tmdbId": 1551025,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:307853",
+      "title": "Sunshine through the Rain",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pG00jI2UCm0Q6U9SDonIlvy3M3i.jpg"
+      },
+      "imdbRatingValue": "8.6",
+      "subjectType": 2,
+      "tmdbId": 307853,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:891621",
+      "title": "Wild Horse Nine",
+      "releaseDate": "2026-10-30",
+      "duration": 0,
+      "genre": "Comedy,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 1,
+      "tmdbId": 891621,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:303745",
+      "title": "Love in Disguise",
+      "releaseDate": "2026-10-19",
+      "duration": 0,
+      "genre": "Comedy,Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 303745,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:213562",
+      "title": "Crystal Lake",
+      "releaseDate": "2026-10-15",
+      "duration": 0,
+      "genre": "Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 213562,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:312359",
+      "title": "Dragon Ball Super: Beerus",
+      "releaseDate": "2026-10-11",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg"
+      },
+      "imdbRatingValue": "9.6",
+      "subjectType": 2,
+      "tmdbId": 312359,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:231801",
+      "title": "GET JIRO",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg"
+      },
+      "imdbRatingValue": "8.9",
+      "subjectType": 2,
+      "tmdbId": 231801,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:324502",
+      "title": "Overgeared",
+      "releaseDate": "2026-10-02",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 324502,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1058424",
+      "title": "Hope",
+      "releaseDate": "2026-07-15",
+      "duration": 0,
+      "genre": "Science Fiction,Mystery,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1058424,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1108427",
+      "title": "Moana",
+      "releaseDate": "2026-07-08",
+      "duration": 0,
+      "genre": "Family,Fantasy,Comedy,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1108427,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:1084244",
+      "title": "Toy Story 5",
+      "releaseDate": "2026-06-17",
+      "duration": 0,
+      "genre": "Animation,Family,Comedy,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 1,
+      "tmdbId": 1084244,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:81723",
+      "title": "The Gilded Age",
+      "releaseDate": "2022-01-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 81723,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:45790",
+      "title": "JoJo's Bizarre Adventure",
+      "releaseDate": "2012-10-06",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg"
+      },
+      "imdbRatingValue": "8.6",
+      "subjectType": 2,
+      "tmdbId": 45790,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
+    {
+      "subjectId": "tmdb:615",
+      "title": "Futurama",
+      "releaseDate": "1999-03-28",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 615,
+      "source": "tmdb",
+      "firstSeenMs": 1796015414268
+    },
     {
       "subjectId": "tmdb:224377",
       "title": "Harry Potter",
