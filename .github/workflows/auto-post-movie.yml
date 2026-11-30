@@ -1,0 +1,82 @@
+# CineReels auto-post: one movie poster + Arabic synopsis, every hour.
+#
+# Replaces the Muse cron `cinereels-movie-poster-hourly` (which needed
+# Adam's approval tap on every run). Posts DIRECTLY to the Facebook
+# Graph API with the Page token in secret FB_PAGE_TOKEN -- no Muse
+# credits, no taps.
+#
+# Source: Prince Movies API (free, no key): trending pages 0-2, movies
+# only, minus already-posted, minus anything already on the Page
+# (never re-post "Verity" -- Adam's rule). Caption is built in Arabic;
+# the English description is translated by a free machine-translation
+# API (LibreTranslate, then Google) -- rough, like the auto-subtitles.
+#
+# Schedule is UTC: every hour at :30 UTC = :30 EET in winter (UTC+2);
+# during Egyptian summer (UTC+3) the local time shifts 1h later.
+#
+# State lives in this repo: .github/facebook/state-movies.json.
+# The workflow commits it back after a verified post.
+#
+# Secrets needed (repo Settings -> Secrets and variables -> Actions):
+#   FB_PAGE_TOKEN  long-lived Page access token (see SETUP.md)
+# If FB_PAGE_TOKEN is missing the run exits 0 with a clear message.
+name: Auto-post movie poster
+
+on:
+  schedule:
+    - cron: "30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (pick a movie + build the caption, no publish, no state change)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Never run two movie posts at once (they share one state file).
+concurrency:
+  group: fb-auto-post-movie
+  cancel-in-progress: false
+
+jobs:
+  post-movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check ffmpeg / ffprobe
+        run: |
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+
+      - name: Post one movie poster
+        run: python3 .github/facebook/fb_post.py movie --state .github/facebook/state-movies.json
+
+      - name: Commit state (only if changed)
+        if: always()
+        run: |
+          set -e
+          if git diff --quiet -- .github/facebook/state-movies.json; then
+            echo "State unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/facebook/state-movies.json
+          git commit -m "Auto-post movie: update state [skip ci]"
+          git pull --rebase origin main || true
+          git push || { git pull --rebase origin main; git push; }
