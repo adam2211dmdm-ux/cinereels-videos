@@ -34,7 +34,8 @@ It is never in a URL, never in a log line, never in any file.
 The manifest key/IV travel only as openssl argv (never logged).
 
 Only the Python standard library is used -- no pip installs on the
-runner. ffmpeg/ffprobe come with the ubuntu runner image.
+runner. ffmpeg/ffprobe are installed by the workflow (apt-get) before
+this script runs; they are NOT preinstalled on the runner image.
 """
 
 import base64
@@ -236,7 +237,7 @@ def verify_post(post_id, tries=5):
             warn("readback GET /%s failed (try %d/%d): %s"
                  % (post_id, i + 1, tries, e))
         try:
-            feed = graph("GET", "/" + PAGE_ID + "/feed",
+            feed = graph("GET", "/" + PAGE_ID + "/posts",
                          params={"fields": "id", "limit": "25"})
             if any(p.get("id") == post_id for p in feed.get("data", [])):
                 return True
@@ -1042,7 +1043,7 @@ def page_feed_titles(limit=100):
     """Titles of recent Page posts (to catch out-of-band posts like
     Verity that are not in the state file)."""
     try:
-        feed = graph("GET", "/" + PAGE_ID + "/feed",
+        feed = graph("GET", "/" + PAGE_ID + "/posts",
                      params={"fields": "message", "limit": str(limit)})
     except Fail as e:
         warn("could not read Page feed for dedupe: %s" % e)
