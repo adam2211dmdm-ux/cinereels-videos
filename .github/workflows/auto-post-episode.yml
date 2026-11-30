@@ -1,0 +1,81 @@
+# CineReels auto-post: own episodes as vertical Reels, every 4 hours.
+#
+# Replaces the Muse cron `cinereels-facebook-4h` (which needed Adam's
+# approval tap on every run). Posts DIRECTLY to the Facebook Graph API
+# with the Page token in secret FB_PAGE_TOKEN -- no Muse credits, no taps.
+#
+# Schedule is UTC. 21:42 / 01:42 / 05:42 / 09:42 / 13:42 / 17:42 EET
+# (winter, UTC+2) = 19:42 / 23:42 / 03:42 / 07:42 / 11:42 / 15:42 UTC.
+# During Egyptian summer (UTC+3) the local time shifts 1h earlier.
+#
+# State lives in this repo: .github/facebook/state-episodes.json
+# (queue + posted). The workflow commits it back after a verified post.
+# Pushes by GITHUB_TOKEN do not re-trigger workflows, so this cannot loop.
+#
+# Secrets needed (repo Settings -> Secrets and variables -> Actions):
+#   FB_PAGE_TOKEN  long-lived Page access token (see SETUP.md)
+#   MANIFEST_KEY / MANIFEST_IV  already exist (auto-publish workflow)
+# If FB_PAGE_TOKEN is missing the run exits 0 with a clear message.
+name: Auto-post episode (Reel)
+
+on:
+  schedule:
+    - cron: "42 3,7,11,15,19,23 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (download + convert + caption, no publish, no state change)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Never run two episode posts at once (they share one queue + state file).
+concurrency:
+  group: fb-auto-post-episode
+  cancel-in-progress: false
+
+jobs:
+  post-episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
+      MANIFEST_IV: ${{ secrets.MANIFEST_IV }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check ffmpeg / ffprobe
+        run: |
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+          openssl version
+
+      - name: Post next queued episode as a Reel
+        run: python3 .github/facebook/fb_post.py episode --state .github/facebook/state-episodes.json
+
+      - name: Commit state (only if changed)
+        if: always()
+        run: |
+          set -e
+          if git diff --quiet -- .github/facebook/state-episodes.json; then
+            echo "State unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/facebook/state-episodes.json
+          git commit -m "Auto-post episode: update state [skip ci]"
+          git pull --rebase origin main || true
+          git push || { git pull --rebase origin main; git push; }
