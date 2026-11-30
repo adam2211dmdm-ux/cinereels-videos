@@ -74,11 +74,15 @@
       "episode": "lm-ep15",
       "posted_at": "2026-11-30T18:03:00+02:00",
       "url": "https://facebook.com/reel/1027558443731119/"
+    },
+    {
+      "episode": "sc-ep1",
+      "posted_at": "2026-11-30T18:31:52.814914+00:00",
+      "url": "/reel/29655688200731787/",
+      "comment_posted": false
     }
   ],
-  "queue": [
-    "sc-ep1"
-  ],
+  "queue": [],
   "queue_done_notified": false,
   "comment_pending": [
     "lm-ep5",
@@ -91,6 +95,7 @@
     "lm-ep12",
     "lm-ep13",
     "lm-ep14",
-    "lm-ep15"
+    "lm-ep15",
+    "sc-ep1"
   ]
 }
