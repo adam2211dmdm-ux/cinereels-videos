@@ -1,0 +1,87 @@
+# CineReels auto-post: one random provider-series episode (poster +
+# summary + deep link, NO video upload), every 2 hours.
+#
+# Replaces the Muse cron `cinereels-series-posts-2h` (which needed
+# Adam's approval tap on every run). Posts DIRECTLY to the Facebook
+# Graph API with the Page token in secret FB_PAGE_TOKEN -- no Muse
+# credits, no taps.
+#
+# Source: the live encrypted manifest videos.enc in this repo
+# (decrypted with the existing secrets MANIFEST_KEY / MANIFEST_IV).
+# Picks uniformly at random: one series, then one published episode,
+# excluding anything posted in the last 14 days and never the same
+# series twice in a row.
+#
+# Schedule is UTC: every 2 hours at :17 UTC = :17 EET in winter
+# (UTC+2); during Egyptian summer (UTC+3) the local time shifts 1h later.
+#
+# State lives in this repo: .github/facebook/state-series.json.
+# The workflow commits it back after a verified post.
+#
+# Secrets needed (repo Settings -> Secrets and variables -> Actions):
+#   FB_PAGE_TOKEN  long-lived Page access token (see SETUP.md)
+#   MANIFEST_KEY / MANIFEST_IV  already exist (auto-publish workflow)
+# If FB_PAGE_TOKEN is missing the run exits 0 with a clear message.
+name: Auto-post series episode
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (pick an episode + build the caption, no publish, no state change)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Never run two series posts at once (they share one state file).
+concurrency:
+  group: fb-auto-post-series
+  cancel-in-progress: false
+
+jobs:
+  post-series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
+      MANIFEST_IV: ${{ secrets.MANIFEST_IV }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check ffmpeg / ffprobe
+        run: |
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+          openssl version
+
+      - name: Post one random series episode
+        run: python3 .github/facebook/fb_post.py series --state .github/facebook/state-series.json
+
+      - name: Commit state (only if changed)
+        if: always()
+        run: |
+          set -e
+          if git diff --quiet -- .github/facebook/state-series.json; then
+            echo "State unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/facebook/state-series.json
+          git commit -m "Auto-post series: update state [skip ci]"
+          git pull --rebase origin main || true
+          git push || { git pull --rebase origin main; git push; }
