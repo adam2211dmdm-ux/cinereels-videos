@@ -83,7 +83,7 @@
     }
   ],
   "queue": [],
-  "queue_done_notified": false,
+  "queue_done_notified": true,
   "comment_pending": [
     "lm-ep5",
     "lm-ep6",
