@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-11-30T05:10:20.708914+00:00",
+  "updated_at": "2026-11-30T08:52:50.671653+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1402181",
+      "title": "Scene",
+      "releaseDate": "2026-11-05",
+      "duration": 0,
+      "genre": "Comedy,Romance,Crime,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 1,
+      "tmdbId": 1402181,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:338938",
+      "title": "I Miss You",
+      "releaseDate": "2026-10-22",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 338938,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:1437981",
+      "title": "Coward",
+      "releaseDate": "2026-10-21",
+      "duration": 0,
+      "genre": "Drama,Romance,War",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dEi27lMyBkUQSUO366DMg0lN8JS.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 1437981,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:290856",
+      "title": "Marshals",
+      "releaseDate": "2026-03-01",
+      "duration": 0,
+      "genre": "Drama,Crime,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 290856,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:105248",
+      "title": "Cyberpunk: Edgerunners",
+      "releaseDate": "2022-09-13",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 105248,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:108978",
+      "title": "Reacher",
+      "releaseDate": "2022-02-03",
+      "duration": 0,
+      "genre": "Action & Adventure,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 108978,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
+    {
+      "subjectId": "tmdb:1434",
+      "title": "Family Guy",
+      "releaseDate": "1999-01-31",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 1434,
+      "source": "tmdb",
+      "firstSeenMs": 1796028763183
+    },
     {
       "subjectId": "tmdb:1300926",
       "title": "The Angry Birds Movie 3",
