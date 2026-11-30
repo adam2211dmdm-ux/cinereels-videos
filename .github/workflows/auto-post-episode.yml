@@ -56,8 +56,15 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
       - name: Check ffmpeg / ffprobe
         run: |
+          command -v ffmpeg
+          command -v ffprobe
           ffmpeg -version | head -1
           ffprobe -version | head -1
           openssl version
