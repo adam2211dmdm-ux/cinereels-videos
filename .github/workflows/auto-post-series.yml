@@ -61,6 +61,72 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+            # Local Argos fallback for fb_post.py (tools/translate_caption.py):
+      # when LibreTranslate + Google + MyMemory all fail, captions are
+      # translated offline with the same CTranslate2 models as the
+      # subtitle pipeline. Cache key is identical to auto-translate.yml
+      # on purpose, so the three caption workflows share its cache.
+      - name: Install caption-translation deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install ctranslate2 sentencepiece sacremoses Pillow
+
+      - name: Fetch Argos package index
+        id: argos-index
+        run: |
+          curl -sL -o argos-index.json "https://raw.githubusercontent.com/argosopentech/argospm-index/main/index.json"
+          python - <<'PY'
+          import hashlib, json, os
+          d = json.load(open("argos-index.json"))
+          links = {}
+          for p in d:
+              if p.get("from_code") == "en" and p.get("to_code") == "ar":
+                  links["en_ar"] = p["links"][0]
+              if p.get("from_code") == "ar" and p.get("to_code") == "en":
+                  links["ar_en"] = p["links"][0]
+          assert set(links) == {"en_ar", "ar_en"}, links
+          json.dump(links, open("argos-links.json", "w"))
+          h = hashlib.sha256(json.dumps(links, sort_keys=True).encode()).hexdigest()[:12]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("links_hash=%s\n" % h)
+          print("en_ar:", links["en_ar"])
+          print("ar_en:", links["ar_en"])
+          PY
+
+      - name: Restore Argos models
+        id: argos-cache
+        uses: actions/cache@v4
+        with:
+          path: models-ct2
+          key: argos-models-${{ steps.argos-index.outputs.links_hash }}
+
+      - name: Download Argos models (cache miss only)
+        if: steps.argos-cache.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          mkdir -p models-ct2
+          python - <<'PY'
+          import json, os, time, urllib.request, urllib.error, zipfile
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+          links = json.load(open("argos-links.json"))
+          for name, url in links.items():
+              path = "models-ct2/translate-%s.argosmodel" % name
+              for attempt in (1, 2, 3):
+                  try:
+                      req = urllib.request.Request(url, headers=UA)
+                      with urllib.request.urlopen(req, timeout=600) as r, open(path, "wb") as f:
+                          f.write(r.read())
+                      break
+                  except (urllib.error.URLError, TimeoutError, OSError) as e:
+                      print("attempt %d for %s failed: %s" % (attempt, name, e))
+                      if attempt == 3:
+                          raise
+                      time.sleep(15)
+              with zipfile.ZipFile(path) as z:
+                  z.extractall("models-ct2/translate-%s" % name)
+              os.remove(path)
+          PY
+          ls models-ct2/translate-en_ar/en_ar models-ct2/translate-ar_en/ar_en
 
       - name: Check ffmpeg / ffprobe
         run: |
