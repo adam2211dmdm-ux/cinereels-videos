@@ -663,13 +663,23 @@ def translate_to_ar(text):
     """Translate a synopsis to Arabic via a free machine-translation API
     (no key). Source language is AUTO-DETECTED: manifest descriptions
     are not always English (e.g. Indonesian for some ReelShort series),
-    and the old cron workers (LLMs) handled any language. Chain: 1) LibreTranslate public instance (Argos, the same
-    engine as the subtitle pipeline), 2) Google's free gtx endpoint.
-    Returns the Arabic text, or None when both fail (the caller then
-    falls back to the English text and logs it -- a post with an English
-    synopsis is better than no post, and it stays visible in the log).
-    Arabic from these engines is rough machine translation, like the
-    auto-translated subtitles Adam already accepts.
+    and the old cron workers (LLMs) handled any language. Chain:
+    1) LibreTranslate public instance (Argos, the same engine as the
+    subtitle pipeline), 2) Google's free gtx endpoint (retried 3x --
+    GitHub runners share egress IPs and Google answers 429 often),
+    3) MyMemory (free, no key, English source only -- last resort),
+    4) LOCAL Argos fallback: tools/translate_caption.py (offline
+    CTranslate2 + SentencePiece / vendored BPE, models in models-ct2/ --
+    the same proven path as the subtitle pipeline; the workflow must
+    install ctranslate2/sentencepiece/sacremoses and pre-fetch the
+    en->ar model). The local step is English-only, so text that is
+    already Arabic is never fed to it. HTTP stays first: Google
+    quality is better when it works.
+    Returns the Arabic text, or None when all fail. The caller then
+    SKIPS the post (no English caption -- Adam's rule, 2026-12-01:
+    an untranslated post is worse than a skipped hour; the next run
+    picks another item). Arabic from these engines is rough machine
+    translation, like the auto-translated subtitles Adam already accepts.
     """
     text = (text or "").strip()
     if not text:
@@ -691,19 +701,59 @@ def translate_to_ar(text):
             return t
     except Exception as e:
         warn("LibreTranslate failed: %s" % e)
+    for attempt in range(3):
+        if attempt:
+            time.sleep(10 * attempt)
+        try:
+            url = ("https://translate.googleapis.com/translate_a/single"
+                   "?client=gtx&sl=auto&tl=ar&dt=t&q="
+                   + urllib.parse.quote(short))
+            with urllib.request.urlopen(
+                    urllib.request.Request(url, headers=UA), timeout=30) as resp:
+                out = json.loads(resp.read().decode("utf-8"))
+            t = "".join(seg[0] for seg in out[0] if seg and seg[0]).strip()
+            if t:
+                log("Translated via Google gtx (%d chars, attempt %d)"
+                    % (len(t), attempt + 1))
+                return t
+        except Exception as e:
+            warn("Google translate failed (attempt %d): %s"
+                 % (attempt + 1, e))
     try:
-        url = ("https://translate.googleapis.com/translate_a/single"
-               "?client=gtx&sl=auto&tl=ar&dt=t&q="
-               + urllib.parse.quote(short))
+        url = ("https://api.mymemory.translated.net/get?q="
+               + urllib.parse.quote(short) + "&langpair=en|ar")
         with urllib.request.urlopen(
                 urllib.request.Request(url, headers=UA), timeout=30) as resp:
             out = json.loads(resp.read().decode("utf-8"))
-        t = "".join(seg[0] for seg in out[0] if seg and seg[0]).strip()
-        if t:
-            log("Translated via Google gtx (%d chars)" % len(t))
+        t = ((out.get("responseData") or {}).get("translatedText")
+             or "").strip()
+        if out.get("responseStatus") == 200 and t and t != short:
+            log("Translated via MyMemory (%d chars)" % len(t))
             return t
+        warn("MyMemory refused (status %s)" % out.get("responseStatus"))
     except Exception as e:
-        warn("Google translate failed: %s" % e)
+        warn("MyMemory failed: %s" % e)
+    # Local Argos fallback (offline, on-runner): all three free HTTP
+    # engines can fail in one run (2026-12-01: LibreTranslate DNS dead,
+    # Google 429, MyMemory 429). English input only -- the helper is an
+    # en->ar model, so text that is already Arabic is not fed to it;
+    # the caller skips the post instead.
+    if not re.search(r"[\u0600-\u06FF\u0750-\u077F]", short):
+        try:
+            here = os.path.dirname(os.path.abspath(__file__))
+            helper = os.path.normpath(
+                os.path.join(here, "..", "..", "tools",
+                             "translate_caption.py"))
+            r = subprocess.run([sys.executable, helper], input=short,
+                               capture_output=True, text=True, timeout=120)
+            t = (r.stdout or "").strip()
+            if r.returncode == 0 and t and t != short:
+                log("Translated via local Argos (%d chars)" % len(t))
+                return t
+            warn("local Argos fallback failed (exit %d): %s"
+                 % (r.returncode, (r.stderr or "")[-200:]))
+        except Exception as e:
+            warn("local Argos fallback failed: %s" % e)
     return None
 
 
@@ -916,7 +966,7 @@ def run_episode(state_path, workdir):
     if not teaser:
         en = episode.get("description") or s.get("description") or ""
         ar = translate_to_ar(first_sentence(en)) if en else None
-        teaser = ar or first_sentence(en) or title_ar
+        teaser = ar or title_ar
     series_slug = ("last-message" if series_id == "last-message"
                    else "second-chance" if series_id == "second-chance"
                    else series_id)
@@ -1143,10 +1193,11 @@ def run_movie(state_path, workdir):
 
     synopsis = translate_to_ar(chosen["_desc"])
     if not synopsis:
-        warn("translation failed -- using the original synopsis")
-        synopsis = chosen["_desc"][:500]
-    else:
-        synopsis = synopsis[:500]
+        # No English caption: skip this movie this hour (Adam's rule).
+        log("translation failed -- skipping movie %s (no English post)"
+            % sid)
+        return 0
+    synopsis = synopsis[:500]
     caption = movie_caption(title, year, synopsis, genre, rating, sid)
     log("Movie: %s (%s) -- %s" % (title, year, sid))
     log("Caption:\n%s" % caption)
@@ -1241,8 +1292,10 @@ def run_series(state_path, workdir):
     else:
         synopsis = translate_to_ar(s.get("description") or "")
         if not synopsis:
-            warn("translation failed -- using the original synopsis")
-            synopsis = (s.get("description") or "")[:500]
+            # No English caption: skip this episode this run.
+            log("translation failed -- skipping series %s (no English post)"
+                % series_id)
+            return 0
     if not synopsis:
         raise Fail("series %s has no usable description -- nothing to post"
                    % series_id)
