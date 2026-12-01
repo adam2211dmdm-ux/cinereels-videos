@@ -89,7 +89,10 @@
     }
   ],
   "queue": [
-    "mocked-one-ep2"
+    "mocked-one-ep2",
+    "lm-ep16",
+    "lm-ep17",
+    "lm-ep18"
   ],
   "queue_done_notified": true,
   "comment_pending": [
