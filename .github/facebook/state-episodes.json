@@ -82,7 +82,10 @@
       "comment_posted": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "mocked-one-ep1",
+    "mocked-one-ep2"
+  ],
   "queue_done_notified": true,
   "comment_pending": [
     "lm-ep5",

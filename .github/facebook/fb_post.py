@@ -804,14 +804,17 @@ def fit_caption(caption):
 # Exact templates from facebook-posting-handover.md. The watch-link line
 # is ALWAYS "▶️ رابط المشاهدة:" -- never "شغّل الحلقة/الفيلم في التطبيق".
 # NEVER "أول ٢٥ حلقة مجاناً" / "25 free episodes" anywhere.
+# The download link is printed IN the caption itself -- NEVER say
+# "من أول تعليق" (Adam 2026-12-01: the link is in the post and works).
 
 def episode_caption(title_ar, teaser, series_id, ep_no):
-    hashtag = ("#الرسالة_الأخيرة" if series_id == "last-message"
-               else "#فرصة_ثانية")
+    hashtag = {"last-message": "#الرسالة_الأخيرة",
+               "second-chance": "#فرصة_ثانية",
+               "mocked-one": "#المسخور"}.get(series_id, "#مسلسلات")
     caption = ("🎬 %s\n%s\n"
                "▶️ رابط المشاهدة: %swatch?series=%s&ep=%d\n"
                "الحلقات كاملة في تطبيق CineReels — والأفلام مجانية بالكامل! "
-               "حمّل التطبيق من أول تعليق 👇\n%s\n"
+               "حمّل التطبيق 👇\n%s\n"
                "%s #سينما_البيت #CineReels #مسلسلات_قصيرة #دراما"
                % (title_ar, teaser, DOWNLOAD_URL, series_id, ep_no,
                   DOWNLOAD_URL, hashtag))
@@ -833,7 +836,7 @@ def movie_caption(title, year, synopsis_ar, genre, rating, subject_id):
                "🎭 النوع: %s%s\n"
                "▶️ رابط المشاهدة: %swatch?movie=%s\n"
                "الأفلام مجانية بالكامل في تطبيق CineReels — حمّل التطبيق "
-               "من أول تعليق 👇\n%s\n"
+               "👇\n%s\n"
                "#أفلام #أفلام_أجنبية #سينما_البيت #CineReels"
                % (title, (" (%s)" % year) if year else "", synopsis_ar,
                   genre_txt, rating_txt, DOWNLOAD_URL, subject_id,
@@ -856,7 +859,7 @@ def series_caption(title, synopsis_ar, series_id, ep_no):
                "لو الرابط فتح صفحة التحميل بدل التطبيق: دوس على الـ ٣ نقط (⋮) "
                "اللي فوق واختار «فتح في Chrome» — التطبيق هيفتح على طول.\n"
                "الأفلام مجانية بالكامل في تطبيق CineReels — حمّل التطبيق "
-               "من أول تعليق 👇\n%s\n"
+               "👇\n%s\n"
                "#مسلسلات #مسلسلات_قصيرة #سينما_البيت #CineReels%s"
                % (title, ep_no, synopsis_ar, DOWNLOAD_URL, series_id,
                   ep_no, DOWNLOAD_URL, tag))
@@ -1271,6 +1274,14 @@ def run_series(state_path, workdir):
         if v.get("status") != "published":
             continue
         if v.get("id") in recent:
+            continue
+        # Own videos (repo-hosted mp4s) belong to the Reels flow, never
+        # to the photo flow -- Adam (2026-12-01): the episode itself must
+        # go up as a Reel, not a cover photo (Mocked One ep1 went out as
+        # a photo on 2026-12-01 06:11 EET).
+        if (v.get("video_url") or "").startswith(
+                "https://raw.githubusercontent.com/"
+                "adam2211dmdm-ux/cinereels-videos/main/videos/"):
             continue
         by_series.setdefault(v.get("series_id"), []).append(v)
     if last_series in by_series and len(by_series) > 1:
