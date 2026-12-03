@@ -8,6 +8,7 @@ Subcommands (one run = one post, same cadence as the old Muse crons):
     episode   own series, in queue order, as a vertical Reel (every 4h)
     movie     Prince trending movie poster + Arabic synopsis (every 1h)
     series    random provider-series episode poster + summary (every 2h)
+    match     next match kicking off within 2h, text-only (4x/day)
 
 Environment (repo secrets -- never print these, never put them in a URL):
     FB_PAGE_TOKEN   long-lived Page access token (secret FB_PAGE_TOKEN).
@@ -51,6 +52,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 # ---------------------------------------------------------------- constants
 
@@ -302,6 +304,17 @@ def post_photo(image_path, caption):
     if not post_id:
         raise Fail("photo upload returned no post id: %s" % d)
     log("Photo posted: %s" % post_id)
+    return post_id
+
+
+def post_text(message):
+    """POST /{page-id}/feed with a text-only message. Returns post id."""
+    d = graph("POST", "/%s/feed" % PAGE_ID,
+              form={"message": message, "published": "true"})
+    post_id = d.get("id")
+    if not post_id:
+        raise Fail("feed post returned no id: %s" % d)
+    log("Text post published: %s" % post_id)
     return post_id
 
 
@@ -1365,18 +1378,289 @@ def run_series(state_path, workdir):
     return 0
 
 
+# ---------------------------------------------------------------- match flow
+# Match-schedule posts (text only, no image, no stream link).
+# Source: TheSportsDB, test key 123 (public, no signup):
+#   https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id={league}
+# One call per league per run (7 calls). Times are UTC (dateEvent +
+# strTime) and are converted to Africa/Cairo with zoneinfo -- never a
+# fixed +2 offset (Egypt is UTC+2 in winter, UTC+3 in summer).
+# One post per run at most; a match must kick off within the NEXT 2
+# HOURS and must not be in the state file already. Daily cap is 2
+# posts (enforced from the state file's posted dates, Cairo time).
+# HARD RULES: no deep link to any channel/stream, no `watch?` link, no
+# "شاهد مباشر / watch live" wording anywhere, no English caption body
+# (team names as proper nouns are the only English allowed). A league
+# whose event is incomplete is skipped -- fixtures are never invented.
+
+TSDB = "https://www.thesportsdb.com/api/v1/json/123"
+CAIRO = ZoneInfo("Africa/Cairo")
+MATCH_WINDOW_HOURS = 2
+MATCH_DAILY_CAP = 2
+
+# Priority order = league order below: Egyptian PL first, then UCL,
+# then EPL / La Liga / Serie A / Bundesliga / Ligue 1.
+LEAGUES = [
+    ("4829", "الدوري المصري", "#الدوري_المصري"),
+    ("4480", "دوري أبطال أوروبا", "#دوري_أبطال_أوروبا"),
+    ("4328", "الدوري الإنجليزي", "#الدوري_الإنجليزي"),
+    ("4335", "الدوري الإسباني", "#الدوري_الإسباني"),
+    ("4332", "الدوري الإيطالي", "#الدوري_الإيطالي"),
+    ("4331", "الدوري الألماني", "#الدوري_الألماني"),
+    ("4334", "الدوري الفرنسي", "#الدوري_الفرنسي"),
+]
+
+LEAGUE_AR = {lid: name for lid, name, _tag in LEAGUES}
+LEAGUE_HASHTAG = {lid: tag for lid, _name, tag in LEAGUES}
+
+WEEKDAYS_AR = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة",
+               "السبت", "الأحد"]
+MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+             "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+
+# Arabic names for the big clubs (TSDB English name -> Arabic).
+# Unmapped teams fall back to their English name (proper nouns only,
+# never machine-translated).
+TEAM_AR = {
+    # Egyptian Premier League
+    "Al Ahly": "الأهلي", "Al-Ahly": "الأهلي",
+    "Zamalek": "الزمالك", "Pyramids": "بيراميدز",
+    "Ismaily": "الإسماعيلي", "Al Masry": "المصري",
+    "ENPPI": "إنبي", "Smouha": "سموحة",
+    "Ceramica Cleopatra": "سيراميكا كليوباترا",
+    "Tala'ea El Gaish": "طلائع الجيش",
+    "Wadi Degla": "وادي دجلة", "El Gouna": "الجونة",
+    "Al Ittihad": "الاتحاد السكندري",
+    "Modern Sport": "مودرن سبورت", "Pharco": "فاركو",
+    "National Bank of Egypt": "البنك الأهلي",
+    "Al Mokawloon": "المقاولون العرب",
+    "Ghazl El Mahalla": "غزل المحلة", "Petrojet": "بتروجيت",
+    "Haras El Hodoud": "حرس الحدود", "ZED FC": "زد",
+    # English Premier League
+    "Liverpool": "ليفربول", "Arsenal": "أرسنال",
+    "Manchester City": "مانشستر سيتي", "Man City": "مانشستر سيتي",
+    "Manchester United": "مانشستر يونايتد",
+    "Man Utd": "مانشستر يونايتد", "Man United": "مانشستر يونايتد",
+    "Chelsea": "تشيلسي", "Tottenham Hotspur": "توتنهام",
+    "Tottenham": "توتنهام", "Newcastle United": "نيوكاسل يونايتد",
+    "Newcastle": "نيوكاسل يونايتد", "Aston Villa": "أستون فيلا",
+    "Fulham": "فولهام", "West Ham United": "وست هام",
+    "West Ham": "وست هام", "Everton": "إيفرتون",
+    "Brighton & Hove Albion": "برايتون", "Brighton": "برايتون",
+    "Brentford": "برينتفورد", "Nottingham Forest": "نوتنجهام فورست",
+    "Crystal Palace": "كريستال بالاس",
+    # Spanish La Liga
+    "Real Madrid": "ريال مدريد", "Barcelona": "برشلونة",
+    "Atlético Madrid": "أتلتيكو مدريد", "Atletico Madrid": "أتلتيكو مدريد",
+    "Sevilla": "إشبيلية", "Valencia": "فالنسيا",
+    "Real Sociedad": "ريال سوسيداد", "Villarreal": "فياريال",
+    "Athletic Bilbao": "أتلتيك بلباو", "Athletic Club": "أتلتيك بلباو",
+    "Real Betis": "ريال بيتيس", "Girona": "جيرونا",
+    # Italian Serie A
+    "Inter": "إنتر", "Inter Milan": "إنتر",
+    "AC Milan": "ميلان", "Juventus": "يوفنتوس",
+    "Napoli": "نابولي", "Roma": "روما", "Lazio": "لاتسيو",
+    "Atalanta": "أتالانتا", "Fiorentina": "فيورنتينا",
+    "Torino": "تورينو", "Bologna": "بولونيا",
+    # German Bundesliga
+    "Bayern Munich": "بايرن ميونخ",
+    "Borussia Dortmund": "بوروسيا دورتموند",
+    "RB Leipzig": "لايبزيج", "Bayer Leverkusen": "باير ليفركوزن",
+    "Eintracht Frankfurt": "آينتراخت فرانكفورت",
+    "VfB Stuttgart": "شتوتجارت",
+    "Borussia Mönchengladbach": "بوروسيا مونشنغلادباخ",
+    "Wolfsburg": "فولفسبورج",
+    # French Ligue 1
+    "Paris Saint-Germain": "باريس سان جيرمان",
+    "Paris SG": "باريس سان جيرمان",
+    "Marseille": "مارسيليا", "Monaco": "موناكو",
+    "Lyon": "ليون", "Lille": "ليل", "Nice": "نيس",
+    "Lens": "لانس", "Rennes": "رين",
+    # Other UCL regulars
+    "Galatasaray": "جالاتا سراي", "Porto": "بورتو",
+    "Benfica": "بنفيكا", "Ajax": "أياكس",
+    "PSV Eindhoven": "آيندهوفن", "Celtic": "سلتيك",
+    "Rangers": "رينجرز", "Club Brugge": "كلوب بروج",
+    "Shakhtar Donetsk": "شاختار دونيتسك",
+}
+
+
+def team_ar(name):
+    return TEAM_AR.get((name or "").strip(), (name or "").strip())
+
+
+def match_caption(home, away, league_id, kickoff_cairo):
+    day = "%s %d %s" % (WEEKDAYS_AR[kickoff_cairo.weekday()],
+                        kickoff_cairo.day,
+                        MONTHS_AR[kickoff_cairo.month - 1])
+    time_txt = kickoff_cairo.strftime("%H:%M")
+    caption = ("⚽ %s × %s\n"
+               "🏆 %s\n"
+               "🕗 %s — الساعة %s بتوقيت القاهرة\n"
+               "حمّل تطبيق CineReels 👇\n"
+               "%s\n"
+               "%s #سينما_البيت #CineReels"
+               % (team_ar(home), team_ar(away), LEAGUE_AR[league_id],
+                  day, time_txt, DOWNLOAD_URL,
+                  LEAGUE_HASHTAG[league_id]))
+    return fit_caption(caption)
+
+
+def match_first_comment():
+    return ("حمّل تطبيق CineReels 👇\n%s" % DOWNLOAD_URL)
+
+
+def parse_kickoff_utc(ev):
+    """dateEvent + strTime (UTC) -> aware UTC datetime, or None."""
+    date_s = (ev.get("dateEvent") or "").strip()
+    time_s = (ev.get("strTime") or "").strip()
+    if date_s and time_s:
+        try:
+            return datetime.strptime(date_s + " " + time_s,
+                                     "%Y-%m-%d %H:%M:%S").replace(
+                                         tzinfo=timezone.utc)
+        except Exception:
+            pass
+    ts = (ev.get("strTimestamp") or "").strip()
+    if ts:
+        try:
+            return datetime.fromisoformat(ts).replace(tzinfo=timezone.utc)
+        except Exception:
+            return None
+    return None
+
+
+def fetch_league_next(league_id):
+    """One eventsnextleague call; returns the next event dict or None.
+
+    A single league failing must not kill the run -- the other
+    leagues are still tried.
+    """
+    try:
+        data = http_get_json("%s/eventsnextleague.php?id=%s"
+                             % (TSDB, league_id), timeout=60)
+    except Fail as e:
+        warn("TheSportsDB league %s failed: %s" % (league_id, e))
+        return None
+    events = data.get("events") if isinstance(data, dict) else None
+    if not events:
+        log("League %s: no next event returned" % league_id)
+        return None
+    return events[0]
+
+
+def run_match(state_path, workdir):
+    state = load_state(state_path)
+    posted = state.get("posted", [])
+    posted_ids = {str(p.get("event_id")) for p in posted}
+
+    # Daily cap: 2 match posts per Cairo day.
+    today_cairo = datetime.now(CAIRO).date()
+    posted_today = 0
+    for p in posted:
+        t = parse_time(p.get("posted_at"))
+        if t and t.astimezone(CAIRO).date() == today_cairo:
+            posted_today += 1
+    if posted_today >= MATCH_DAILY_CAP:
+        log("Daily match cap reached (%d posted today, Cairo time) -- "
+            "nothing to post." % posted_today)
+        return 0
+
+    now = datetime.now(timezone.utc)
+    window_end = now + timedelta(hours=MATCH_WINDOW_HOURS)
+
+    chosen = None
+    for league_id, _name, _tag in LEAGUES:
+        ev = fetch_league_next(league_id)
+        if not ev:
+            continue
+        event_id = str(ev.get("idEvent") or "")
+        home = (ev.get("strHomeTeam") or "").strip()
+        away = (ev.get("strAwayTeam") or "").strip()
+        kickoff = parse_kickoff_utc(ev)
+        if not event_id or not home or not away or kickoff is None:
+            log("League %s: event incomplete (id/teams/time) -- skipping"
+                % league_id)
+            continue
+        if event_id in posted_ids:
+            log("League %s: event %s already posted -- skipping"
+                % (league_id, event_id))
+            continue
+        if (ev.get("strPostponed") or "").strip().lower() == "yes":
+            log("League %s: event %s postponed -- skipping"
+                % (league_id, event_id))
+            continue
+        if kickoff <= now:
+            log("League %s: event %s already started -- skipping"
+                % (league_id, event_id))
+            continue
+        if kickoff > window_end:
+            log("League %s: next match kicks off %s (outside the 2h "
+                "window) -- skipping"
+                % (league_id, kickoff.isoformat()))
+            continue
+        chosen = (league_id, ev, event_id, home, away, kickoff)
+        break
+
+    if chosen is None:
+        log("No match kicks off within the next 2 hours -- nothing to "
+            "post this run.")
+        return 0
+
+    league_id, ev, event_id, home, away, kickoff = chosen
+    kickoff_cairo = kickoff.astimezone(CAIRO)
+    caption = match_caption(home, away, league_id, kickoff_cairo)
+    log("Match: %s vs %s (%s) kicks off %s Cairo"
+        % (home, away, LEAGUE_AR[league_id],
+           kickoff_cairo.strftime("%Y-%m-%d %H:%M")))
+    log("Caption:\n%s" % caption)
+
+    if dry_run():
+        log("DRY RUN -- would post match %s vs %s" % (home, away))
+        return 0
+    if not require_token():
+        return 0
+    page_live()
+
+    post_id = post_text(caption)
+    post_url = ("https://facebook.com/%s/posts/%s"
+                % (PAGE_ID, post_id.split("_")[-1]))
+    if not verify_post(post_id):
+        raise Fail("readback: post %s is NOT on the Page -- treating as "
+                   "failed, state NOT updated" % post_id)
+    log("Match post verified on the Page: %s" % post_url)
+    try:
+        d = graph("GET", "/%s" % post_id, params={"fields": "permalink_url"})
+        post_url = d.get("permalink_url") or post_url
+    except Fail:
+        pass
+
+    comment_ok = post_first_comment(post_id, match_first_comment())
+    posted.append({"event_id": event_id, "league_id": league_id,
+                   "league": LEAGUE_AR[league_id],
+                   "home": home, "away": away,
+                   "kickoff_cairo": kickoff_cairo.isoformat(),
+                   "posted_at": now_iso(), "url": post_url,
+                   "comment_posted": bool(comment_ok)})
+    state["posted"] = posted
+    save_state(state_path, state)
+    log("DONE: match %s vs %s posted: %s" % (home, away, post_url))
+    return 0
+
+
 # ---------------------------------------------------------------- main
 
 FLOWS = {
     "episode": (run_episode, "state-episodes.json"),
     "movie": (run_movie, "state-movies.json"),
     "series": (run_series, "state-series.json"),
+    "match": (run_match, "state-matches.json"),
 }
 
 
 def main(argv):
     if len(argv) < 2 or argv[1] not in FLOWS:
-        print("usage: fb_post.py <episode|movie|series> "
+        print("usage: fb_post.py <episode|movie|series|match> "
               "[--state PATH] [--workdir DIR] [--dry-run]", file=sys.stderr)
         return 2
     flow = argv[1]
