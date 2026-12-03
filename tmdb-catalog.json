@@ -1,6 +1,891 @@
 {
-  "updated_at": "2026-11-30T08:52:50.671653+00:00",
+  "updated_at": "2026-12-03T08:52:52.086578+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:241709",
+      "title": "THE ONE PIECE",
+      "releaseDate": "2027-02-04",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 241709,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:701244",
+      "title": "The Take",
+      "releaseDate": "2027-01-15",
+      "duration": 0,
+      "genre": "Thriller,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 701244,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:248334",
+      "title": "Portraits of Delusion",
+      "releaseDate": "2027-01-06",
+      "duration": 0,
+      "genre": "Mystery,Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pOBcDKY0zUbLzz323iAfGm00fLK.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 248334,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:1408207",
+      "title": "Zero A.D.: The Birth of Christ",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1408207,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:335339",
+      "title": "Our Blues",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 335339,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:275947",
+      "title": "Buy My Boss",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2BxV7T9supvUOoIbNZvI3XK5Gmu.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 275947,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:341091",
+      "title": "The Good Boss",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 2,
+      "tmdbId": 341091,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:343798",
+      "title": "World War II: Behind Enemy Lines",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Documentary,War & Politics",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "tmdbId": 343798,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:319087",
+      "title": "Desire in Reverie",
+      "releaseDate": "2026-12-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tEI9lafVymgcCSKjzVly0p5ZBD2.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 319087,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:1841173",
+      "title": "Marcos: Another World Is Possible",
+      "releaseDate": "2026-11-27",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fL6LguoR9MEB0AnPloKsusT0LkL.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1841173,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:939541",
+      "title": "Christmas at the Kringles",
+      "releaseDate": "2026-10-29",
+      "duration": 0,
+      "genre": "Action,Horror,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 1,
+      "tmdbId": 939541,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:313346",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "releaseDate": "2026-10-07",
+      "duration": 0,
+      "genre": "Animation,Comedy,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
+      },
+      "imdbRatingValue": "9.2",
+      "subjectType": 2,
+      "tmdbId": 313346,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:1724637",
+      "title": "To Your Island",
+      "releaseDate": "2026-08-07",
+      "duration": 0,
+      "genre": "Romance,Animation,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/goewchMbcsmo8xtM4tvTHpKA4oB.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1724637,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:258742",
+      "title": "All's Fair",
+      "releaseDate": "2025-11-04",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg"
+      },
+      "imdbRatingValue": "5.1",
+      "subjectType": 2,
+      "tmdbId": 258742,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:248830",
+      "title": "Stick",
+      "releaseDate": "2025-06-03",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 248830,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:208921",
+      "title": "Rivals",
+      "releaseDate": "2024-10-18",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 208921,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:234310",
+      "title": "Where's Wanda?",
+      "releaseDate": "2024-10-02",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/e31KF5NW91PA5ktaxqGMmx6myea.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "tmdbId": 234310,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:230050",
+      "title": "A Returner's Magic Should Be Special",
+      "releaseDate": "2023-10-08",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "tmdbId": 230050,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:126027",
+      "title": "Ghosts",
+      "releaseDate": "2021-10-07",
+      "duration": 0,
+      "genre": "Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 126027,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:101352",
+      "title": "Panchayat",
+      "releaseDate": "2020-03-05",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 101352,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:4614",
+      "title": "NCIS",
+      "releaseDate": "2003-09-23",
+      "duration": 0,
+      "genre": "Crime,Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 4614,
+      "source": "tmdb",
+      "firstSeenMs": 1796287964523
+    },
+    {
+      "subjectId": "tmdb:953295",
+      "title": "Voltron",
+      "releaseDate": "2027-05-05",
+      "duration": 0,
+      "genre": "Fantasy,Action,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 953295,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1391239",
+      "title": "The Debut",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Music,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1391239,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1588626",
+      "title": "In a Holidaze",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Science Fiction,Romance,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1588626,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:340591",
+      "title": "Dry Summer",
+      "releaseDate": "2026-12-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/juFwCAYOv6Tka9XQBtUmqx2mEg1.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 340591,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:340862",
+      "title": "Collect & Praise",
+      "releaseDate": "2026-12-01",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 340862,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:275139",
+      "title": "Phony",
+      "releaseDate": "2026-10-20",
+      "duration": 0,
+      "genre": "Comedy,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 275139,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1547905",
+      "title": "The Night Driver",
+      "releaseDate": "2026-10-06",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1547905,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1204680",
+      "title": "Coyote vs. Acme",
+      "releaseDate": "2026-08-20",
+      "duration": 0,
+      "genre": "Comedy,Adventure,Family,Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 1,
+      "tmdbId": 1204680,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1437696",
+      "title": "Fatherland",
+      "releaseDate": "2026-06-19",
+      "duration": 0,
+      "genre": "Drama,History",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "tmdbId": 1437696,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:295778",
+      "title": "Scrubs",
+      "releaseDate": "2026-02-25",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 295778,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:289560",
+      "title": "CIA",
+      "releaseDate": "2026-02-23",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "tmdbId": 289560,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:194583",
+      "title": "The Walking Dead: Dead City",
+      "releaseDate": "2023-06-18",
+      "duration": 0,
+      "genre": "Action & Adventure,Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wq3vuQzQgbS83zX3malAFWMsSwX.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 194583,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:94997",
+      "title": "House of the Dragon",
+      "releaseDate": "2022-08-21",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 94997,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:97546",
+      "title": "Ted Lasso",
+      "releaseDate": "2020-08-14",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 97546,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:79744",
+      "title": "The Rookie",
+      "releaseDate": "2018-10-16",
+      "duration": 0,
+      "genre": "Crime,Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 79744,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:2734",
+      "title": "Law & Order: Special Victims Unit",
+      "releaseDate": "1999-09-20",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 2734,
+      "source": "tmdb",
+      "firstSeenMs": 1796201566020
+    },
+    {
+      "subjectId": "tmdb:1417668",
+      "title": "Star Wars: Starfighter",
+      "releaseDate": "2027-05-26",
+      "duration": 0,
+      "genre": "Science Fiction,Adventure,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1417668,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1492198",
+      "title": "Artificial",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "History,Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1492198,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1421903",
+      "title": "Werwulf",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Horror,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1421903,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1260649",
+      "title": "Jumanji: Open World",
+      "releaseDate": "2026-12-23",
+      "duration": 0,
+      "genre": "Adventure,Comedy,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1260649,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:258862",
+      "title": "Sacred Jewel",
+      "releaseDate": "2026-12-05",
+      "duration": 0,
+      "genre": "Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2mDpdgBOH52W91wgzqXtxD7ajiZ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 258862,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:288672",
+      "title": "Pride and Prejudice",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 288672,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1137888",
+      "title": "The Man with the Bag",
+      "releaseDate": "2026-12-02",
+      "duration": 0,
+      "genre": "Fantasy,Comedy,Family,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
+      },
+      "imdbRatingValue": "3.0",
+      "subjectType": 1,
+      "tmdbId": 1137888,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:294607",
+      "title": "Trinity",
+      "releaseDate": "2026-12-01",
+      "duration": 0,
+      "genre": "Drama,War & Politics,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg"
+      },
+      "imdbRatingValue": "1.0",
+      "subjectType": 2,
+      "tmdbId": 294607,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1827764",
+      "title": "Family Guy The Peter Clause",
+      "releaseDate": "2026-11-30",
+      "duration": 0,
+      "genre": "Comedy,Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1827764,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:337600",
+      "title": "The Boy Who Stole Billions",
+      "releaseDate": "2026-11-30",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 337600,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:303552",
+      "title": "The Substitute",
+      "releaseDate": "2026-11-23",
+      "duration": 0,
+      "genre": "Crime,Mystery,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 303552,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:270429",
+      "title": "Silent Echoes",
+      "releaseDate": "2026-11-20",
+      "duration": 0,
+      "genre": "Drama,Mystery,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7Q6p6guBb3sl39KTv0mT5cx0MjG.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 270429,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:318349",
+      "title": "Taming the Husband",
+      "releaseDate": "2026-11-18",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tKiA7awp9iF9gGCedaMq6uHKehT.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 318349,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1255833",
+      "title": "Whalefall",
+      "releaseDate": "2026-10-14",
+      "duration": 0,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "tmdbId": 1255833,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1376400",
+      "title": "Crawlers",
+      "releaseDate": "2026-09-24",
+      "duration": 0,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "tmdbId": 1376400,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:1483525",
+      "title": "Possible Love",
+      "releaseDate": "2026-09-23",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "tmdbId": 1483525,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:950028",
+      "title": "The Invite",
+      "releaseDate": "2026-06-25",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "tmdbId": 950028,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:312826",
+      "title": "The Village Barber",
+      "releaseDate": "2026-01-30",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4jXlsbbUm8hxePuptxgjBdVRawh.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 312826,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:130853",
+      "title": "Bad Monkey",
+      "releaseDate": "2024-08-13",
+      "duration": 0,
+      "genre": "Comedy,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 130853,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:211288",
+      "title": "Tracker",
+      "releaseDate": "2024-02-11",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 211288,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:95480",
+      "title": "Slow Horses",
+      "releaseDate": "2022-04-01",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 95480,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
+    {
+      "subjectId": "tmdb:107113",
+      "title": "Only Murders in the Building",
+      "releaseDate": "2021-08-31",
+      "duration": 0,
+      "genre": "Comedy,Mystery,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 107113,
+      "source": "tmdb",
+      "firstSeenMs": 1796115162785
+    },
     {
       "subjectId": "tmdb:1402181",
       "title": "Scene",
