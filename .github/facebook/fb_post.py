@@ -1212,8 +1212,8 @@ def run_movie(state_path, workdir):
     rating = info.get("imdbRatingValue", chosen.get("imdbRatingValue"))
     cover = info.get("cover") or chosen.get("cover") or {}
     cover_url = cover.get("url") if isinstance(cover, dict) else None
-    if not cover_url:
-        raise Fail("movie %s has no poster URL" % sid)
+    # No poster URL is not fatal -- the post goes out text-only (same
+    # fallback as a dead poster URL below).
 
     synopsis = translate_to_ar(chosen["_desc"])
     if not synopsis:
@@ -1226,30 +1226,49 @@ def run_movie(state_path, workdir):
     log("Movie: %s (%s) -- %s" % (title, year, sid))
     log("Caption:\n%s" % caption)
 
+    # A dead poster URL must not kill the whole run (2026-12-04: series
+    # العراف failed on a 404 archive.org cover) -- fall back to a
+    # text-only post with the same caption.
+    poster = None
     raw_poster = os.path.join(workdir, sid + ".jpg")
-    download(cover_url, raw_poster)
     scaled = os.path.join(workdir, sid + "-small.jpg")
-    poster = prepare_image(raw_poster, scaled)
+    if cover_url:
+        try:
+            download(cover_url, raw_poster)
+            poster = prepare_image(raw_poster, scaled)
+        except Fail as e:
+            warn("Poster unusable for movie %s (%s) -- posting text-only"
+                 % (sid, e))
+    else:
+        warn("Movie %s has no poster URL -- posting text-only" % sid)
 
     if dry_run():
-        log("DRY RUN -- would post photo %s for movie %s"
-            % (os.path.basename(poster), title))
+        if poster:
+            log("DRY RUN -- would post photo %s for movie %s"
+                % (os.path.basename(poster), title))
+        else:
+            log("DRY RUN -- would post text-only for movie %s" % title)
         return 0
     if not require_token():
         return 0
     page_live()
 
-    try:
-        post_id = post_photo(poster, caption)
-    except Fail as e:
-        msg = str(e)
-        if ("decoding" in msg.lower() or "size" in msg.lower()
-                or "exceed" in msg.lower()) and poster == raw_poster:
-            warn("Facebook rejected the poster -- retrying downscaled once")
-            poster = downscale_image(raw_poster, scaled)
+    if poster:
+        try:
             post_id = post_photo(poster, caption)
-        else:
-            raise
+        except Fail as e:
+            msg = str(e)
+            if ("decoding" in msg.lower() or "size" in msg.lower()
+                    or "exceed" in msg.lower()) and poster == raw_poster:
+                warn("Facebook rejected the poster -- retrying downscaled "
+                     "once")
+                poster = downscale_image(raw_poster, scaled)
+                post_id = post_photo(poster, caption)
+            else:
+                raise
+    else:
+        log("Posting text-only (no usable poster)")
+        post_id = post_text(caption)
     post_url = ("https://facebook.com/%s/posts/%s"
                 % (PAGE_ID, post_id.split("_")[-1]))
     if not verify_post(post_id):
@@ -1265,6 +1284,7 @@ def run_movie(state_path, workdir):
     comment_ok = post_first_comment(post_id, movie_first_comment())
     posted.append({"movie_id": sid, "title": title,
                    "posted_at": now_iso(), "url": post_url,
+                   "poster": "photo" if poster else "text",
                    "comment_posted": bool(comment_ok)})
     state["posted"] = posted
     save_state(state_path, state)
@@ -1335,33 +1355,51 @@ def run_series(state_path, workdir):
     log("Series: %s ep %d (%s)" % (title, ep_no, series_id))
     log("Caption:\n%s" % caption)
 
+    # A dead cover URL must not kill the whole run (2026-12-04: series
+    # العراف failed on a 404 archive.org cover) -- fall back to a
+    # text-only post with the same caption.
     cover_url = s.get("cover_url")
-    if not cover_url:
-        raise Fail("series %s has no cover_url" % series_id)
+    cover = None
     raw_cover = os.path.join(workdir, series_id + ".jpg")
-    download(cover_url, raw_cover)
     scaled = os.path.join(workdir, series_id + "-small.jpg")
-    cover = prepare_image(raw_cover, scaled)
+    if cover_url:
+        try:
+            download(cover_url, raw_cover)
+            cover = prepare_image(raw_cover, scaled)
+        except Fail as e:
+            warn("Cover unusable for series %s (%s) -- posting text-only"
+                 % (series_id, e))
+    else:
+        warn("Series %s has no cover_url -- posting text-only" % series_id)
 
     if dry_run():
-        log("DRY RUN -- would post cover %s for %s ep %d"
-            % (os.path.basename(cover), series_id, ep_no))
+        if cover:
+            log("DRY RUN -- would post cover %s for %s ep %d"
+                % (os.path.basename(cover), series_id, ep_no))
+        else:
+            log("DRY RUN -- would post text-only for %s ep %d"
+                % (series_id, ep_no))
         return 0
     if not require_token():
         return 0
     page_live()
 
-    try:
-        post_id = post_photo(cover, caption)
-    except Fail as e:
-        msg = str(e)
-        if ("decoding" in msg.lower() or "size" in msg.lower()
-                or "exceed" in msg.lower()) and cover == raw_cover:
-            warn("Facebook rejected the cover -- retrying downscaled once")
-            cover = downscale_image(raw_cover, scaled)
+    if cover:
+        try:
             post_id = post_photo(cover, caption)
-        else:
-            raise
+        except Fail as e:
+            msg = str(e)
+            if ("decoding" in msg.lower() or "size" in msg.lower()
+                    or "exceed" in msg.lower()) and cover == raw_cover:
+                warn("Facebook rejected the cover -- retrying downscaled "
+                     "once")
+                cover = downscale_image(raw_cover, scaled)
+                post_id = post_photo(cover, caption)
+            else:
+                raise
+    else:
+        log("Posting text-only (no usable cover)")
+        post_id = post_text(caption)
     post_url = ("https://facebook.com/%s/posts/%s"
                 % (PAGE_ID, post_id.split("_")[-1]))
     if not verify_post(post_id):
@@ -1379,6 +1417,7 @@ def run_series(state_path, workdir):
     posted.append({"series_id": series_id, "episode_number": ep_no,
                    "episode_id": ep.get("id"),
                    "posted_at": now_iso(), "url": post_url,
+                   "cover": "photo" if cover else "text",
                    "comment_posted": bool(comment_ok)})
     state["posted"] = posted
     save_state(state_path, state)
