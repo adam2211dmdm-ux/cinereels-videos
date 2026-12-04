@@ -98,10 +98,15 @@
       "posted_at": "2026-12-04T10:25:40.908449+00:00",
       "url": "/reel/2255695765292324/",
       "comment_posted": false
+    },
+    {
+      "episode": "lm-ep17",
+      "posted_at": "2026-12-04T12:49:59.601280+00:00",
+      "url": "/reel/1683434786625242/",
+      "comment_posted": false
     }
   ],
   "queue": [
-    "lm-ep17",
     "lm-ep18"
   ],
   "queue_done_notified": true,
@@ -120,6 +125,7 @@
     "sc-ep1",
     "mocked-one-ep1",
     "mocked-one-ep2",
-    "lm-ep16"
+    "lm-ep16",
+    "lm-ep17"
   ]
 }
