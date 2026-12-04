@@ -1,6 +1,366 @@
 {
-  "updated_at": "2026-12-03T08:52:52.086578+00:00",
+  "updated_at": "2026-12-04T08:52:47.355441+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1379537",
+      "title": "The Gallerist",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 1379537,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1645554",
+      "title": "Dalimb",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1645554,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:336787",
+      "title": "Quiz from God",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama,Crime,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 336787,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1198746",
+      "title": "Above the Below",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Action,Thriller,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ytUoQYt0m7vbpnNqMrDJ7Prp0Aj.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1198746,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1591961",
+      "title": "My Crazy Feminist Girlfriend",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Romance,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1591961,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1780359",
+      "title": "Jão: Tales from the Void",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Documentary,Music",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zlFKybFTTuQJVHClDfvX4BLbypi.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1780359,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1801852",
+      "title": "Fraggle Rock: A Holiday Gift",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Comedy,Family,Music",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1801852,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:304083",
+      "title": "Live in This Moment",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fXAGZeLTiFPr5a1aOoXQrZE2bkM.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 304083,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:334379",
+      "title": "Empress of Flames",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/azy2P8gZm3SefQq3s88T3NH1dgu.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 334379,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:344149",
+      "title": "Virtual World",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Drama,Family,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 344149,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1616675",
+      "title": "Secrets",
+      "releaseDate": "2026-11-29",
+      "duration": 0,
+      "genre": "Thriller,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1616675,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1599230",
+      "title": "Elsinore",
+      "releaseDate": "2026-11-20",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1599230,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:335981",
+      "title": "Cunk on Cinema",
+      "releaseDate": "2026-11-12",
+      "duration": 0,
+      "genre": "Comedy,Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 335981,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1578488",
+      "title": "Merry Christmas Aubrey Flint",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1578488,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:303630",
+      "title": "Cupertino",
+      "releaseDate": "2026-10-08",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 2,
+      "tmdbId": 303630,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1283515",
+      "title": "Verity",
+      "releaseDate": "2026-09-30",
+      "duration": 0,
+      "genre": "Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1283515,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1052577",
+      "title": "The Nation's Gambit",
+      "releaseDate": "2026-09-11",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xCurrNdWFxem5afCe8B1Xtx7FaX.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "tmdbId": 1052577,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1284046",
+      "title": "Onslaught",
+      "releaseDate": "2026-09-02",
+      "duration": 0,
+      "genre": "Action,Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "tmdbId": 1284046,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:1705729",
+      "title": "Man of War",
+      "releaseDate": "2026-07-03",
+      "duration": 0,
+      "genre": "Action,Thriller,War",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1705729,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:283428",
+      "title": "The Ramparts of Ice",
+      "releaseDate": "2026-04-02",
+      "duration": 0,
+      "genre": "Animation,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 283428,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:243875",
+      "title": "Georgie & Mandy's First Marriage",
+      "releaseDate": "2024-10-17",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 243875,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:157061",
+      "title": "The Devil's Hour",
+      "releaseDate": "2022-10-28",
+      "duration": 0,
+      "genre": "Mystery,Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eMVeQPQcHvy8DTKKCUXRa6ATZtg.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 157061,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:64840",
+      "title": "Signal",
+      "releaseDate": "2016-01-22",
+      "duration": 0,
+      "genre": "Crime,Mystery,Sci-Fi & Fantasy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/p1fqIybadWTit2iFfcpV5amMhJb.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 64840,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
+    {
+      "subjectId": "tmdb:387",
+      "title": "SpongeBob SquarePants",
+      "releaseDate": "1999-05-01",
+      "duration": 0,
+      "genre": "Animation,Comedy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 387,
+      "source": "tmdb",
+      "firstSeenMs": 1796374359691
+    },
     {
       "subjectId": "tmdb:241709",
       "title": "THE ONE PIECE",
