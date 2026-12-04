@@ -8,7 +8,7 @@ Subcommands (one run = one post, same cadence as the old Muse crons):
     episode   own series, in queue order, as a vertical Reel (every 4h)
     movie     Prince trending movie poster + Arabic synopsis (every 1h)
     series    random provider-series episode poster + summary (every 2h)
-    match     next match kicking off within 2h, photo graphic
+    match     next match kicking off within 15 min, photo graphic
               (1080x1080 match-day design) or text-only fallback
               (4x/day)
 
@@ -1445,13 +1445,18 @@ def run_series(state_path, workdir):
 
 TSDB = "https://www.thesportsdb.com/api/v1/json/123"
 CAIRO = ZoneInfo("Africa/Cairo")
-MATCH_WINDOW_HOURS = 2
+# Posts go out 15 minutes before kickoff (Adam 2026-12-04) -- the
+# workflow runs every 15 minutes, so the first run inside the
+# window posts the match ~15 min before it starts.
+MATCH_WINDOW_HOURS = 0.25
 MATCH_DAILY_CAP = 2
 
-# Priority order = league order below: Egyptian PL first, then UCL,
-# then EPL / La Liga / Serie A / Bundesliga / Ligue 1.
+# Priority order = league order below: Egyptian PL first, then CAF
+# Champions League, then UCL, then EPL / La Liga / Serie A /
+# Bundesliga / Ligue 1.
 LEAGUES = [
     ("4829", "الدوري المصري", "#الدوري_المصري"),
+    ("4720", "دوري أبطال أفريقيا", "#دوري_أبطال_أفريقيا"),
     ("4480", "دوري أبطال أوروبا", "#دوري_أبطال_أوروبا"),
     ("4328", "الدوري الإنجليزي", "#الدوري_الإنجليزي"),
     ("4335", "الدوري الإسباني", "#الدوري_الإسباني"),
@@ -1465,6 +1470,7 @@ LEAGUE_HASHTAG = {lid: tag for lid, _name, tag in LEAGUES}
 # English hashtag per league (for the match-caption hashtag block).
 LEAGUE_HASHTAG_EN = {
     "4829": "#EgyptianLeague",
+    "4720": "#CAFChampionsLeague",
     "4480": "#ChampionsLeague",
     "4328": "#PremierLeague",
     "4335": "#LaLiga",
@@ -1542,6 +1548,10 @@ TEAM_AR = {
     "PSV Eindhoven": "آيندهوفن", "Celtic": "سلتيك",
     "Rangers": "رينجرز", "Club Brugge": "كلوب بروج",
     "Shakhtar Donetsk": "شاختار دونيتسك",
+    # CAF Champions League
+    "MC Alger": "مولودية الجزائر",
+    "Mamelodi Sundowns": "ماميلودي صنداونز",
+    "TP Mazembe": "تي بي مازيمبي",
 }
 
 
@@ -1733,16 +1743,16 @@ def run_match(state_path, workdir):
                 % (league_id, event_id))
             continue
         if kickoff > window_end:
-            log("League %s: next match kicks off %s (outside the 2h "
-                "window) -- skipping"
+            log("League %s: next match kicks off %s (outside the "
+                "15-minute window) -- skipping"
                 % (league_id, kickoff.isoformat()))
             continue
         chosen = (league_id, ev, event_id, home, away, kickoff)
         break
 
     if chosen is None:
-        log("No match kicks off within the next 2 hours -- nothing to "
-            "post this run.")
+        log("No match kicks off within the next 15 minutes -- nothing "
+            "to post this run.")
         return 0
 
     league_id, ev, event_id, home, away, kickoff = chosen
