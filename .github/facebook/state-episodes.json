@@ -104,11 +104,15 @@
       "posted_at": "2026-12-04T12:49:59.601280+00:00",
       "url": "/reel/1683434786625242/",
       "comment_posted": false
+    },
+    {
+      "episode": "lm-ep18",
+      "posted_at": "2026-12-04T16:40:45.006692+00:00",
+      "url": "/reel/1448917004981550/",
+      "comment_posted": false
     }
   ],
-  "queue": [
-    "lm-ep18"
-  ],
+  "queue": [],
   "queue_done_notified": true,
   "comment_pending": [
     "lm-ep5",
@@ -126,6 +130,7 @@
     "mocked-one-ep1",
     "mocked-one-ep2",
     "lm-ep16",
-    "lm-ep17"
+    "lm-ep17",
+    "lm-ep18"
   ]
 }
