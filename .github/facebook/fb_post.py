@@ -1552,6 +1552,8 @@ TEAM_AR = {
     "MC Alger": "مولودية الجزائر",
     "Mamelodi Sundowns": "ماميلودي صنداونز",
     "TP Mazembe": "تي بي مازيمبي",
+    "Orlando Pirates": "أورلاندو بايرتس",
+    "RS Berkane": "نهضة بركان",
 }
 
 
@@ -1941,6 +1943,29 @@ def _graphic_ar_text(text, use_raqm):
     return _graphic_shape_ar(text), None, None
 
 
+def _graphic_name_font(draw, text, ar_bold, latin_bold, max_size, max_width,
+                       use_raqm, min_size=20):
+    """(draw_text, font, direction, language) for a team name.
+
+    The Arabic font has no Latin glyphs, so a team with no Arabic
+    entry in TEAM_AR (its name stays English) drawn with it renders
+    as tofu boxes. Pick the font by script: a name with Arabic
+    letters -> Arabic font with RTL shaping; a Latin-only name ->
+    Latin font, plain LTR.
+    """
+    if any("\u0600" <= ch <= "\u06ff" or "\u0750" <= ch <= "\u077f"
+           or "\ufb50" <= ch <= "\ufdff" or "\ufe70" <= ch <= "\ufeff"
+           for ch in (text or "")):
+        t, t_dir, t_lang = _graphic_ar_text(text, use_raqm)
+        f = _graphic_fit_font(draw, t, ar_bold, max_size, max_width,
+                              min_size=min_size, direction=t_dir,
+                              language=t_lang)
+        return t, f, t_dir, t_lang
+    f = _graphic_fit_font(draw, text, latin_bold, max_size, max_width,
+                          min_size=min_size)
+    return text, f, None, None
+
+
 def _graphic_fit_font(draw, text, font_path, max_size, max_width,
                       min_size=20, direction=None, language=None):
     """Largest font size whose shaped width fits max_width. direction /
@@ -2260,9 +2285,8 @@ def compose_match_graphic(home_ar, away_ar, home_badge, away_badge,
         # Team names under the badges (+ team-colour bar, style B).
         for cx, name, colour in ((cx_home, home_ar, home_colour),
                                  (cx_away, away_ar, away_colour)):
-            t, t_dir, t_lang = _graphic_ar_text(name, use_raqm)
-            f = _graphic_fit_font(d, t, ar_bold, 62, 440,
-                                  direction=t_dir, language=t_lang)
+            t, f, t_dir, t_lang = _graphic_name_font(
+                d, name, ar_bold, latin_bold, 62, 440, use_raqm)
             d.text((cx, 672), t, font=f, fill=_GRAPHIC_WHITE, anchor="ma",
                    direction=t_dir, language=t_lang)
             if style == "B" and colour:
@@ -2723,9 +2747,8 @@ def _graphic_compose_c(home_ar, away_ar, home_badge, away_badge,
 
         # Team names inside the bar (white on the dark band).
         for cx, name in ((325, home_ar), (755, away_ar)):
-            t, t_dir, t_lang = _graphic_ar_text(name, use_raqm)
-            f = _graphic_fit_font(d, t, ar_bold, 46, 240,
-                                  direction=t_dir, language=t_lang)
+            t, f, t_dir, t_lang = _graphic_name_font(
+                d, name, ar_bold, latin_bold, 46, 240, use_raqm)
             d.text((cx, bar_cy), t, font=f, fill=(255, 255, 255),
                    anchor="mm", direction=t_dir, language=t_lang)
 
@@ -2769,10 +2792,9 @@ def _graphic_compose_c(home_ar, away_ar, home_badge, away_badge,
             # Stay inside the card border (22px inset): the halves are
             # 0..540 / 540..1080, so the text must not span them fully.
             max_w = 470 if has_player else 490
-            t, t_dir, t_lang = _graphic_ar_text(name, use_raqm)
-            f = _graphic_fit_font(gd, t, ar_bold, max_size, max_w,
-                                  min_size=40, direction=t_dir,
-                                  language=t_lang)
+            t, f, t_dir, t_lang = _graphic_name_font(
+                gd, name, ar_bold, latin_bold, max_size, max_w, use_raqm,
+                min_size=40)
             if f.size < 70 and short:
                 t, t_dir, t_lang = short.upper(), None, None
                 f = _graphic_fit_font(gd, t, latin_bold, 260, max_w,
