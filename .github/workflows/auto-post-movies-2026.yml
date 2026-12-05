@@ -1,0 +1,151 @@
+# CineReels auto-post: one NEW 2026 Arabic movie poster + Arabic
+# synopsis, twice a day (Adam, 2026-12-05 -- the app's "أفلام 2026"
+# grid, 7 Dogs first). Posts DIRECTLY to the Facebook Graph API with
+# the Page token in secret FB_PAGE_TOKEN -- no Muse credits, no taps.
+#
+# Source: TMDB discover 2026, Arabic, by popularity -- BAKED in
+# .github/facebook/tmdb2026.json (40 films: title AR/EN, poster,
+# overview, genres, rating), so no TMDB key is needed at post time.
+# Prince has no 7 Dogs (search returns 0); the app's 2026 grid is the
+# TMDB second source (v1.67). Caption is built in Arabic; the English
+# overview is translated by a free machine-translation API
+# (LibreTranslate, then Google) -- rough, like the auto-subtitles.
+# The caption carries the movie deep link (watch?movie=tmdb:<id>) +
+# the download link, same as the hourly movie posts.
+#
+# Schedule is UTC: 10:00 and 17:00 UTC = 12:00 and 19:00 EET in
+# winter (UTC+2); during Egyptian summer (UTC+3) the local time
+# shifts 1h later.
+#
+# State lives in this repo: .github/facebook/state-movies-2026.json.
+# The workflow commits it back after a verified post.
+#
+# Secrets needed (repo Settings -> Secrets and variables -> Actions):
+#   FB_PAGE_TOKEN  long-lived Page access token (see SETUP.md)
+# If FB_PAGE_TOKEN is missing the run exits 0 with a clear message.
+name: Auto-post 2026 movies
+
+on:
+  schedule:
+    - cron: "0 10,17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (pick a 2026 movie + build the caption, no publish, no state change)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Never run two movie posts at once (they share one state file).
+concurrency:
+  group: fb-auto-post-movie2026
+  cancel-in-progress: false
+
+jobs:
+  post-movie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+            # Local Argos fallback for fb_post.py (tools/translate_caption.py):
+      # when LibreTranslate + Google + MyMemory all fail, captions are
+      # translated offline with the same CTranslate2 models as the
+      # subtitle pipeline. Cache key is identical to auto-translate.yml
+      # on purpose, so the three caption workflows share its cache.
+      - name: Install caption-translation deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install ctranslate2 sentencepiece sacremoses Pillow
+
+      - name: Fetch Argos package index
+        id: argos-index
+        run: |
+          curl -sL -o argos-index.json "https://raw.githubusercontent.com/argosopentech/argospm-index/main/index.json"
+          python - <<'PY'
+          import hashlib, json, os
+          d = json.load(open("argos-index.json"))
+          links = {}
+          for p in d:
+              if p.get("from_code") == "en" and p.get("to_code") == "ar":
+                  links["en_ar"] = p["links"][0]
+              if p.get("from_code") == "ar" and p.get("to_code") == "en":
+                  links["ar_en"] = p["links"][0]
+          assert set(links) == {"en_ar", "ar_en"}, links
+          json.dump(links, open("argos-links.json", "w"))
+          h = hashlib.sha256(json.dumps(links, sort_keys=True).encode()).hexdigest()[:12]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("links_hash=%s\n" % h)
+          print("en_ar:", links["en_ar"])
+          print("ar_en:", links["ar_en"])
+          PY
+
+      - name: Restore Argos models
+        id: argos-cache
+        uses: actions/cache@v4
+        with:
+          path: models-ct2
+          key: argos-models-${{ steps.argos-index.outputs.links_hash }}
+
+      - name: Download Argos models (cache miss only)
+        if: steps.argos-cache.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          mkdir -p models-ct2
+          python - <<'PY'
+          import json, os, time, urllib.request, urllib.error, zipfile
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+          links = json.load(open("argos-links.json"))
+          for name, url in links.items():
+              path = "models-ct2/translate-%s.argosmodel" % name
+              for attempt in (1, 2, 3):
+                  try:
+                      req = urllib.request.Request(url, headers=UA)
+                      with urllib.request.urlopen(req, timeout=600) as r, open(path, "wb") as f:
+                          f.write(r.read())
+                      break
+                  except (urllib.error.URLError, TimeoutError, OSError) as e:
+                      print("attempt %d for %s failed: %s" % (attempt, name, e))
+                      if attempt == 3:
+                          raise
+                      time.sleep(15)
+              with zipfile.ZipFile(path) as z:
+                  z.extractall("models-ct2/translate-%s" % name)
+              os.remove(path)
+          PY
+          ls models-ct2/translate-en_ar/en_ar models-ct2/translate-ar_en/ar_en
+
+      - name: Check ffmpeg / ffprobe
+        run: |
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+
+      - name: Post one 2026 movie poster
+        run: python3 .github/facebook/fb_post.py movie2026 --state .github/facebook/state-movies-2026.json
+
+      - name: Commit state (only if changed)
+        if: always()
+        run: |
+          set -e
+          if git diff --quiet -- .github/facebook/state-movies-2026.json; then
+            echo "State unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/facebook/state-movies-2026.json
+          git commit -m "Auto-post 2026 movies: update state [skip ci]"
+          git pull --rebase origin main || true
+          git push || { git pull --rebase origin main; git push; }
