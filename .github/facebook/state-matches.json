@@ -23,6 +23,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122239787954561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2624757",
+      "league_id": "4720",
+      "league": "دوري أبطال أفريقيا",
+      "home": "Orlando Pirates",
+      "away": "RS Berkane",
+      "kickoff_cairo": "2026-12-05T15:00:00+02:00",
+      "posted_at": "2026-12-05T12:53:21.269515+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122239790552561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
