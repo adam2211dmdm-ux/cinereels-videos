@@ -1,6 +1,366 @@
 {
-  "updated_at": "2026-12-04T08:52:47.355441+00:00",
+  "updated_at": "2026-12-05T08:52:48.824637+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:911916",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "releaseDate": "2027-06-16",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 911916,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1397972",
+      "title": "Panic Carefully",
+      "releaseDate": "2027-04-08",
+      "duration": 0,
+      "genre": "Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1397972,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1337187",
+      "title": "The Designer",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1337187,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1475768",
+      "title": "Maatrubhumi:  May War Rest in Peace",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Action,Drama,History",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/si4RdbdCGZSy39N2EzN8dabszim.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1475768,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1489396",
+      "title": "Eetha",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1489396,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1519780",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Animation,Comedy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg"
+      },
+      "imdbRatingValue": "4.8",
+      "subjectType": 1,
+      "tmdbId": 1519780,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1824685",
+      "title": "Who Killed the Banker's Widow?",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "tmdbId": 1824685,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:233732",
+      "title": "All the Love Our Hearts Carry",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 233732,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:281722",
+      "title": "O Saathi Re",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg"
+      },
+      "imdbRatingValue": "3.5",
+      "subjectType": 2,
+      "tmdbId": 281722,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:300451",
+      "title": "Clandestine Mission",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Mystery,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/a0ABnUtcrpT0KGFQWCj3lFotNvl.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "tmdbId": 300451,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:334629",
+      "title": "Love Is Blind: South Africa",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 2,
+      "tmdbId": 334629,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:340516",
+      "title": "The December Breeze",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 340516,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1629109",
+      "title": "Unholy Night",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Horror,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wEWBAW30FvUsVhbbAyXQwAy3nwP.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1629109,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1732479",
+      "title": "14TH",
+      "releaseDate": "2026-11-27",
+      "duration": 0,
+      "genre": "Documentary,History",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1732479,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1327835",
+      "title": "Mookuthi Amman 2",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Fantasy,Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg"
+      },
+      "imdbRatingValue": "3.0",
+      "subjectType": 1,
+      "tmdbId": 1327835,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1117898",
+      "title": "The Cat in the Hat",
+      "releaseDate": "2026-10-31",
+      "duration": 0,
+      "genre": "Animation,Fantasy,Adventure,Family,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1117898,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1125627",
+      "title": "DreamQuil",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Horror,Mystery,Science Fiction,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "tmdbId": 1125627,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:284580",
+      "title": "A Certain Dark Item",
+      "releaseDate": "2026-10-09",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Mystery,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zMaqNvoaeTD6XYszBkz6Oz6ngWK.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 284580,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:320909",
+      "title": "Firefly Wedding",
+      "releaseDate": "2026-10-09",
+      "duration": 0,
+      "genre": "Animation,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg"
+      },
+      "imdbRatingValue": "8.9",
+      "subjectType": 2,
+      "tmdbId": 320909,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:1472287",
+      "title": "Les Gendarmes",
+      "releaseDate": "2026-08-05",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/uKT4GBfWmEm1SQYHA68j1M8ZDJj.jpg"
+      },
+      "imdbRatingValue": "4.9",
+      "subjectType": 1,
+      "tmdbId": 1472287,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:105009",
+      "title": "Tokyo Revengers",
+      "releaseDate": "2021-04-11",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 105009,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:106449",
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "releaseDate": "2020-07-25",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 106449,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:87017",
+      "title": "P-Valley",
+      "releaseDate": "2020-07-12",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 87017,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
+    {
+      "subjectId": "tmdb:87826",
+      "title": "Selling Sunset",
+      "releaseDate": "2019-03-22",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wUtoD67q4BnRUwikUbT6M38d5oj.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "tmdbId": 87826,
+      "source": "tmdb",
+      "firstSeenMs": 1796460761012
+    },
     {
       "subjectId": "tmdb:1379537",
       "title": "The Gallerist",
