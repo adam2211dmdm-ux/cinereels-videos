@@ -1292,6 +1292,184 @@ def run_movie(state_path, workdir):
     return 0
 
 
+# ---------------------------------------------------------------- 2026 movies flow
+# Adam (2026-12-05, screenshot of the app's "أفلام 2026" grid): posts
+# for the NEW 2026 Arabic movies in the app -- 7 Dogs first -- 2/day,
+# each with its own movie deep link (watch?movie=tmdb:<id>) + the
+# download link, same as the hourly movie posts. Source is TMDB
+# (Prince has no 7 Dogs -- search returns 0; the app's 2026 grid is
+# the TMDB second source, v1.67). The list is BAKED in tmdb2026.json
+# next to this script (TMDB discover 2026, Arabic, by popularity,
+# 40 films) so no TMDB key is needed at post time: title AR/EN,
+# poster URL, full overview, genres, rating are all in the file.
+
+def load_tmdb2026():
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                        "tmdb2026.json")
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def movie2026_caption(title, year, synopsis_ar, genre, rating, tmdb_id):
+    genre_txt = genre_ar(genre)
+    rating_txt = (" | ⭐ التقييم: %s/10" % rating) if rating else ""
+    plain = re.sub(r"\s+", "", title or "")
+    tag = ""
+    if plain and len(plain) <= 25 and re.search(r"[\u0600-\u06FF]", plain):
+        tag = " #" + plain
+    caption = ("🎬 %s%s\n%s\n"
+               "🎭 النوع: %s%s\n"
+               "▶️ رابط المشاهدة: %swatch?movie=tmdb:%s\n"
+               "الأفلام مجانية بالكامل في تطبيق CineReels — حمّل التطبيق "
+               "👇\n%s\n"
+               "#أفلام #أفلام_عربية #أفلام_2026 #سينما_البيت #CineReels%s"
+               % (title, (" (%s)" % year) if year else "", synopsis_ar,
+                  genre_txt, rating_txt, DOWNLOAD_URL, tmdb_id,
+                  DOWNLOAD_URL, tag))
+    return fit_caption(caption)
+
+
+def run_movie2026(state_path, workdir):
+    state = load_state(state_path)
+    posted = state.get("posted", [])
+    posted_ids = {str(p.get("movie_id")) for p in posted}
+    posted_times = {str(p.get("movie_id")): parse_time(p.get("posted_at"))
+                    for p in posted}
+
+    have_token = bool(page_token())
+    feed_titles = page_feed_titles() if have_token else set()
+
+    pool = load_tmdb2026()  # popularity order -- 7 Dogs first
+    log("TMDB 2026 list: %d movies" % len(pool))
+
+    def eligible(m):
+        sid = "tmdb:%s" % m.get("id")
+        title = (m.get("title_ar") or "").strip()
+        if not sid or sid in posted_ids:
+            return False
+        if title.lower() in NEVER_REPOST_TITLES:
+            return False
+        if title.lower() in feed_titles:
+            return False
+        if not m.get("poster"):
+            return False
+        return True
+
+    candidates = [m for m in pool if eligible(m)]
+    if not candidates:
+        # Least-recently-posted movie that is at least 48h old.
+        cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+        old = [(t, mid) for mid, t in posted_times.items()
+               if t and t < cutoff]
+        if old:
+            old.sort()
+            reuse = old[0][1]
+            log("Pool exhausted -- reusing least-recently-posted movie "
+                "%s (last posted %s)" % (reuse, old[0][0]))
+            m = next((x for x in pool
+                      if "tmdb:%s" % x.get("id") == reuse), None)
+            candidates = [m] if m else []
+        else:
+            log("2026 pool exhausted and nothing is 48h old -- "
+                "nothing to post this run.")
+            return 0
+    if not candidates:
+        log("2026 pool exhausted -- nothing to post this run.")
+        return 0
+
+    chosen = None
+    synopsis = None
+    for m in candidates[:5]:
+        syn = translate_to_ar(m.get("overview") or "")
+        if syn:
+            chosen = m
+            synopsis = syn
+            break
+        log("Movie tmdb:%s has no translation -- skipping" % m.get("id"))
+    if chosen is None:
+        log("No candidate 2026 movie has a translation -- nothing to post.")
+        return 0
+
+    sid = "tmdb:%s" % chosen.get("id")
+    title = (chosen.get("title_ar") or chosen.get("title_en") or "").strip()
+    year = chosen.get("year") or "2026"
+    genre = chosen.get("genres") or []
+    rating = chosen.get("rating")
+    if rating is not None:
+        try:
+            rating = round(float(rating), 1)
+        except (TypeError, ValueError):
+            rating = None
+    synopsis = synopsis[:500]
+    caption = movie2026_caption(title, year, synopsis, genre, rating,
+                                chosen.get("id"))
+    log("2026 movie: %s (%s) -- %s" % (title, year, sid))
+    log("Caption:\n%s" % caption)
+
+    poster = None
+    raw_poster = os.path.join(workdir, sid.replace(":", "-") + ".jpg")
+    scaled = os.path.join(workdir, sid.replace(":", "-") + "-small.jpg")
+    cover_url = chosen.get("poster")
+    if cover_url:
+        try:
+            download(cover_url, raw_poster)
+            poster = prepare_image(raw_poster, scaled)
+        except Fail as e:
+            warn("Poster unusable for movie %s (%s) -- posting text-only"
+                 % (sid, e))
+    else:
+        warn("Movie %s has no poster URL -- posting text-only" % sid)
+
+    if dry_run():
+        if poster:
+            log("DRY RUN -- would post photo %s for movie %s"
+                % (os.path.basename(poster), title))
+        else:
+            log("DRY RUN -- would post text-only for movie %s" % title)
+        return 0
+    if not require_token():
+        return 0
+    page_live()
+
+    if poster:
+        try:
+            post_id = post_photo(poster, caption)
+        except Fail as e:
+            msg = str(e)
+            if ("decoding" in msg.lower() or "size" in msg.lower()
+                    or "exceed" in msg.lower()) and poster == raw_poster:
+                warn("Facebook rejected the poster -- retrying downscaled "
+                     "once")
+                poster = downscale_image(raw_poster, scaled)
+                post_id = post_photo(poster, caption)
+            else:
+                raise
+    else:
+        log("Posting text-only (no usable poster)")
+        post_id = post_text(caption)
+    post_url = ("https://facebook.com/%s/posts/%s"
+                % (PAGE_ID, post_id.split("_")[-1]))
+    if not verify_post(post_id):
+        raise Fail("readback: post %s is NOT on the Page -- treating as "
+                   "failed, state NOT updated" % post_id)
+    log("2026 movie post verified on the Page: %s" % post_url)
+    try:
+        d = graph("GET", "/%s" % post_id, params={"fields": "permalink_url"})
+        post_url = d.get("permalink_url") or post_url
+    except Fail:
+        pass
+
+    comment_ok = post_first_comment(post_id, movie_first_comment())
+    posted.append({"movie_id": sid, "title": title,
+                   "posted_at": now_iso(), "url": post_url,
+                   "poster": "photo" if poster else "text",
+                   "comment_posted": bool(comment_ok)})
+    state["posted"] = posted
+    save_state(state_path, state)
+    log("DONE: 2026 movie %s posted: %s" % (title, post_url))
+    return 0
+
+
 # ---------------------------------------------------------------- series flow
 
 def run_series(state_path, workdir):
@@ -3237,6 +3415,7 @@ def build_match_graphic(ev, home, away, league_id, kickoff_cairo, workdir,
 FLOWS = {
     "episode": (run_episode, "state-episodes.json"),
     "movie": (run_movie, "state-movies.json"),
+    "movie2026": (run_movie2026, "state-movies-2026.json"),
     "series": (run_series, "state-series.json"),
     "match": (run_match, "state-matches.json"),
 }
@@ -3244,7 +3423,7 @@ FLOWS = {
 
 def main(argv):
     if len(argv) < 2 or argv[1] not in FLOWS:
-        print("usage: fb_post.py <episode|movie|series|match> "
+        print("usage: fb_post.py <episode|movie|movie2026|series|match> "
               "[--state PATH] [--workdir DIR] [--dry-run]", file=sys.stderr)
         return 2
     flow = argv[1]
