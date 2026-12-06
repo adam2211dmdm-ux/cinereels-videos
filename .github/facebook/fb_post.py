@@ -1614,8 +1614,10 @@ def run_series(state_path, workdir):
 # strTime) and are converted to Africa/Cairo with zoneinfo -- never a
 # fixed +2 offset (Egypt is UTC+2 in winter, UTC+3 in summer).
 # One post per run at most; a match must kick off within the NEXT 2
-# HOURS and must not be in the state file already. Daily cap is 2
-# posts (enforced from the state file's posted dates, Cairo time).
+# HOURS and must not be in the state file already. Daily cap is 3
+# posts (Adam 2026-12-06: raised from 2 after Lazio took Horoya's
+# slot on 2026-12-06; enforced from the state file's posted dates,
+# Cairo time).
 # HARD RULES: no deep link to any channel/stream, no `watch?` link, no
 # "شاهد مباشر / watch live" wording anywhere, no English caption body
 # (team names as proper nouns are the only English allowed). A league
@@ -1627,7 +1629,7 @@ CAIRO = ZoneInfo("Africa/Cairo")
 # workflow runs every 15 minutes, so the first run inside the
 # window posts the match ~15 min before it starts.
 MATCH_WINDOW_HOURS = 0.25
-MATCH_DAILY_CAP = 2
+MATCH_DAILY_CAP = 3
 
 # Priority order = league order below: Egyptian PL first, then CAF
 # Champions League, then UCL, then EPL / La Liga / Serie A /
@@ -1882,7 +1884,7 @@ def run_match(state_path, workdir):
     posted = state.get("posted", [])
     posted_ids = {str(p.get("event_id")) for p in posted}
 
-    # Daily cap: 2 match posts per Cairo day.
+    # Daily cap: 3 match posts per Cairo day (Adam 2026-12-06).
     today_cairo = datetime.now(CAIRO).date()
     posted_today = 0
     for p in posted:
