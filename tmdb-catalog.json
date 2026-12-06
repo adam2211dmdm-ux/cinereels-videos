@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-05T08:52:48.824637+00:00",
+  "updated_at": "2026-12-06T08:52:48.870979+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:259878",
+      "title": "Vought Rising",
+      "releaseDate": "2027-03-03",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ls8TuhoTYu86l5HaXFDbFnjK33l.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 259878,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:261305",
+      "title": "Dao of the Bizarre Immortal",
+      "releaseDate": "2026-12-05",
+      "duration": 0,
+      "genre": "Animation,Drama,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 261305,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:302987",
+      "title": "Gift",
+      "releaseDate": "2026-12-05",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg"
+      },
+      "imdbRatingValue": "2.0",
+      "subjectType": 2,
+      "tmdbId": 302987,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:340658",
+      "title": "Our First Love",
+      "releaseDate": "2026-12-05",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/15smIEWIT3vwaTP0A7LEy4bluAU.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 340658,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:1796104",
+      "title": "Omega",
+      "releaseDate": "2026-10-29",
+      "duration": 0,
+      "genre": "Adventure,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1796104,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:1086037",
+      "title": "Long Day's Journey into Night",
+      "releaseDate": "2026-09-25",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/v7SiGIDOia5nSsOpMfC3KYUIjpP.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 1,
+      "tmdbId": 1086037,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:314647",
+      "title": "GIFT",
+      "releaseDate": "2026-04-12",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 314647,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:280042",
+      "title": "A Wild Last Boss Appeared!",
+      "releaseDate": "2025-10-04",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xh9lu8gDgzwMBiByTRtTsclluZf.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 280042,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:256711",
+      "title": "The Rainmaker",
+      "releaseDate": "2025-08-15",
+      "duration": 0,
+      "genre": "Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 256711,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:112732",
+      "title": "HaHaHaHaHa",
+      "releaseDate": "2020-11-06",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wynP4QFfZNYHW0ETAbKVY9UjSbF.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 112732,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:72748",
+      "title": "Strike",
+      "releaseDate": "2017-08-27",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 72748,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
+    {
+      "subjectId": "tmdb:65334",
+      "title": "Miraculous: Tales of Ladybug & Cat Noir",
+      "releaseDate": "2015-10-19",
+      "duration": 0,
+      "genre": "Action & Adventure,Animation,Kids",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 65334,
+      "source": "tmdb",
+      "firstSeenMs": 1796547162579
+    },
     {
       "subjectId": "tmdb:911916",
       "title": "Spider-Man: Beyond the Spider-Verse",
