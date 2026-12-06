@@ -11,8 +11,8 @@
 #   in the published docs; one spec says 1000/day) -- a run makes at
 #   most 8 calls, 96 runs/day is ~770 calls/day worst case.
 # Each run posts at most ONE match kicking off within the NEXT 15
-# MINUTES that is not already in state-matches.json. Daily cap is 2
-# posts (enforced from the state file). Priority: Egyptian league
+# MINUTES that is not already in state-matches.json. Daily cap is 3
+# posts (Adam 2026-12-06, raised from 2; enforced from the state file). Priority: Egyptian league
 # first, then CAF Champions League, then UCL, then EPL / La Liga /
 # Serie A / Bundesliga / Ligue 1. Photo graphic (Style A) when it builds,
 # text-only fallback, Arabic caption,
