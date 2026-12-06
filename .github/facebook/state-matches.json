@@ -59,6 +59,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122239912988561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506315",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Getafe",
+      "away": "Valencia",
+      "kickoff_cairo": "2026-12-06T19:30:00+02:00",
+      "posted_at": "2026-12-06T17:29:38.115416+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122239928762561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
