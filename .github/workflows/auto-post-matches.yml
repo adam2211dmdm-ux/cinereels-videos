@@ -16,8 +16,10 @@
 # first, then CAF Champions League, then UCL, then EPL / La Liga /
 # Serie A / Bundesliga / Ligue 1. Photo graphic (Style A) when it builds,
 # text-only fallback, Arabic caption,
-# download link only -- NO stream/deep link, NO "watch live"
-# wording anywhere.
+# download link + broadcaster name in the caption; a channel deep
+# link ONLY when the exact channel is verified for that specific
+# match (BEIN_CHANNEL_OVERRIDES in fb_post.py) -- never guessed.
+# No "watch live" wording anywhere.
 #
 # Schedule is UTC: every 15 minutes, all day -- the first run inside
 # a match's 15-minute window posts it ~15 min before kickoff.
