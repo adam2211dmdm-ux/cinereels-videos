@@ -1607,7 +1607,11 @@ def run_series(state_path, workdir):
 # Match-schedule posts: a 1080x1080 match-day graphic (team badges
 # + VS + Arabic names + competition + EET kickoff + CineReels brand)
 # posted as a photo; any graphic failure falls back to the v1
-# text-only post. No stream link, no deep link, no "watch live".
+# text-only post. Broadcaster name as text in the caption (Adam
+# 2026-12-07); a channel deep link ONLY when the exact channel is
+# verified from the broadcaster's own published schedule for that
+# specific match (BEIN_CHANNEL_OVERRIDES) -- never guessed. No
+# "watch live" wording. Caption is Arabic throughout.
 # Source: TheSportsDB, test key 123 (public, no signup):
 #   https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id={league}
 # One call per league per run (7 calls). Times are UTC (dateEvent +
@@ -1618,10 +1622,13 @@ def run_series(state_path, workdir):
 # posts (Adam 2026-12-06: raised from 2 after Lazio took Horoya's
 # slot on 2026-12-06; enforced from the state file's posted dates,
 # Cairo time).
-# HARD RULES: no deep link to any channel/stream, no `watch?` link, no
-# "شاهد مباشر / watch live" wording anywhere, no English caption body
-# (team names as proper nouns are the only English allowed). A league
-# whose event is incomplete is skipped -- fixtures are never invented.
+# HARD RULES: a channel deep link ONLY when the exact channel is
+# verified from the broadcaster's own published schedule for that
+# specific match (BEIN_CHANNEL_OVERRIDES) -- never guessed, never a
+# bare league name as a channel. No "شاهد مباشر / watch live"
+# wording anywhere, no English caption body (team names as proper
+# nouns are the only English allowed). A league whose event is
+# incomplete is skipped -- fixtures are never invented.
 
 TSDB = "https://www.thesportsdb.com/api/v1/json/123"
 CAIRO = ZoneInfo("Africa/Cairo")
@@ -1667,6 +1674,50 @@ MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو",
 # Arabic names for the big clubs (TSDB English name -> Arabic).
 # Unmapped teams fall back to their English name (proper nouns only,
 # never machine-translated).
+# Broadcaster per league (MENA rights holder). TheSportsDB does not
+# carry it (strTVStation is empty for all 8 leagues, verified
+# 2026-12-05). Serie A is StarzPlay, NOT beIN (verified 2026-12-07
+# from Masrawy -- the Dec 5 beIN mapping was wrong).
+BROADCASTER_AR = {
+    "4829": "ON Time Sports",
+    "4720": "beIN Sports",
+    "4480": "beIN Sports",
+    "4328": "beIN Sports",
+    "4335": "beIN Sports",
+    "4332": "StarzPlay",
+    "4331": "beIN Sports",
+    "4334": "beIN Sports",
+}
+
+
+# Exact beIN channel numbers, verified from beIN's own published
+# schedule for a SPECIFIC match -- never guessed. Keyed by (home,
+# away) as TheSportsDB spells them (both accent spellings where
+# they vary). Only matches listed here get a channel deep link in
+# the caption (Adam 2026-12-07).
+BEIN_CHANNEL_OVERRIDES = {
+    ("Sevilla", "Málaga"): 4,
+    ("Sevilla", "Malaga"): 4,
+}
+
+
+def match_broadcaster(league_id, home, away):
+    """(broadcaster name, channel slug or None) for a match.
+
+    The slug is set only when the exact channel number is verified
+    (BEIN_CHANNEL_OVERRIDES); otherwise the caption carries the
+    broadcaster name as text only, and no link.
+    """
+    name = BROADCASTER_AR.get(league_id, "")
+    slug = None
+    num = BEIN_CHANNEL_OVERRIDES.get(((home or "").strip(),
+                                      (away or "").strip()))
+    if num and name.startswith("beIN"):
+        name = "beIN Sports %d" % num
+        slug = "bein%d" % num
+    return name, slug
+
+
 TEAM_AR = {
     # Egyptian Premier League
     "Al Ahly": "الأهلي", "Al-Ahly": "الأهلي",
@@ -1699,6 +1750,7 @@ TEAM_AR = {
     "Real Madrid": "ريال مدريد", "Barcelona": "برشلونة",
     "Atlético Madrid": "أتلتيكو مدريد", "Atletico Madrid": "أتلتيكو مدريد",
     "Sevilla": "إشبيلية", "Valencia": "فالنسيا",
+    "Málaga": "مالقا", "Malaga": "مالقا",
     "Real Sociedad": "ريال سوسيداد", "Villarreal": "فياريال",
     "Athletic Bilbao": "أتلتيك بلباو", "Athletic Club": "أتلتيك بلباو",
     "Real Betis": "ريال بيتيس", "Girona": "جيرونا",
@@ -1707,6 +1759,8 @@ TEAM_AR = {
     "AC Milan": "ميلان", "Juventus": "يوفنتوس",
     "Napoli": "نابولي", "Roma": "روما", "Lazio": "لاتسيو",
     "Atalanta": "أتالانتا", "Fiorentina": "فيورنتينا",
+    "Venezia": "فينيزيا", "Sassuolo": "ساسولو",
+    "Cagliari": "كالياري",
     "Torino": "تورينو", "Bologna": "بولونيا",
     # German Bundesliga
     "Bayern Munich": "بايرن ميونخ",
@@ -1824,14 +1878,21 @@ def match_caption(home, away, league_id, kickoff_cairo):
                         kickoff_cairo.day,
                         MONTHS_AR[kickoff_cairo.month - 1])
     time_txt = _format_time_12h(kickoff_cairo)
+    broadcaster, chan_slug = match_broadcaster(league_id, home, away)
+    broadcaster_line = ("📺 القناة الناقلة: %s\n" % broadcaster) \
+        if broadcaster else ""
+    link_line = ("▶️ رابط المشاهدة: %swatch?channel=%s\n"
+                 % (DOWNLOAD_URL, chan_slug)) if chan_slug else ""
     caption = ("⚽ %s × %s\n"
                "🏆 %s\n"
                "🕗 %s — الساعة %s بتوقيت القاهرة\n"
+               "%s%s"
                "حمّل تطبيق CineReels 👇\n"
                "%s\n"
                "%s"
                % (team_ar(home), team_ar(away), LEAGUE_AR[league_id],
-                  day, time_txt, DOWNLOAD_URL,
+                  day, time_txt, broadcaster_line, link_line,
+                  DOWNLOAD_URL,
                   build_match_hashtags(home, away, league_id)))
     return fit_caption(caption)
 
@@ -1858,6 +1919,25 @@ def parse_kickoff_utc(ev):
         except Exception:
             return None
     return None
+
+
+def fetch_league_today(league_id):
+    """All of today's (Cairo date) events for a league via eventsday.
+
+    eventsnextleague returns only ONE event per league, so a league's
+    second match the same day is invisible to it (Fiorentina vs
+    Cagliari, 2026-12-07). A single league failing must not kill the
+    run -- the other leagues are still tried.
+    """
+    today = datetime.now(CAIRO).date().isoformat()
+    try:
+        data = http_get_json("%s/eventsday.php?d=%s&l=%s"
+                             % (TSDB, today, league_id), timeout=60)
+    except Fail as e:
+        warn("TheSportsDB league %s eventsday failed: %s" % (league_id, e))
+        return []
+    events = data.get("events") if isinstance(data, dict) else None
+    return [e for e in (events or []) if isinstance(e, dict)]
 
 
 def fetch_league_next(league_id):
@@ -1901,36 +1981,51 @@ def run_match(state_path, workdir):
 
     chosen = None
     for league_id, _name, _tag in LEAGUES:
-        ev = fetch_league_next(league_id)
-        if not ev:
-            continue
-        event_id = str(ev.get("idEvent") or "")
-        home = (ev.get("strHomeTeam") or "").strip()
-        away = (ev.get("strAwayTeam") or "").strip()
-        kickoff = parse_kickoff_utc(ev)
-        if not event_id or not home or not away or kickoff is None:
-            log("League %s: event incomplete (id/teams/time) -- skipping"
-                % league_id)
-            continue
-        if event_id in posted_ids:
-            log("League %s: event %s already posted -- skipping"
-                % (league_id, event_id))
-            continue
-        if (ev.get("strPostponed") or "").strip().lower() == "yes":
-            log("League %s: event %s postponed -- skipping"
-                % (league_id, event_id))
-            continue
-        if kickoff <= now:
-            log("League %s: event %s already started -- skipping"
-                % (league_id, event_id))
-            continue
-        if kickoff > window_end:
-            log("League %s: next match kicks off %s (outside the "
-                "15-minute window) -- skipping"
-                % (league_id, kickoff.isoformat()))
-            continue
-        chosen = (league_id, ev, event_id, home, away, kickoff)
-        break
+        # Candidates = today's events (eventsday) + the next event
+        # (eventsnextleague), deduped by idEvent, earliest kickoff
+        # first. eventsnextleague alone returns only ONE event per
+        # league, so a league's second match the same day would be
+        # invisible (Fiorentina, 2026-12-07).
+        cands = {}
+        nxt = fetch_league_next(league_id)
+        if nxt:
+            cands[str(nxt.get("idEvent") or "")] = nxt
+        for ev in fetch_league_today(league_id):
+            cands.setdefault(str(ev.get("idEvent") or ""), ev)
+        ordered = sorted(
+            cands.values(),
+            key=lambda e: parse_kickoff_utc(e) or
+            datetime.max.replace(tzinfo=timezone.utc))
+        for ev in ordered:
+            event_id = str(ev.get("idEvent") or "")
+            home = (ev.get("strHomeTeam") or "").strip()
+            away = (ev.get("strAwayTeam") or "").strip()
+            kickoff = parse_kickoff_utc(ev)
+            if not event_id or not home or not away or kickoff is None:
+                log("League %s: event incomplete (id/teams/time) -- skipping"
+                    % league_id)
+                continue
+            if event_id in posted_ids:
+                log("League %s: event %s already posted -- skipping"
+                    % (league_id, event_id))
+                continue
+            if (ev.get("strPostponed") or "").strip().lower() == "yes":
+                log("League %s: event %s postponed -- skipping"
+                    % (league_id, event_id))
+                continue
+            if kickoff <= now:
+                log("League %s: event %s already started -- skipping"
+                    % (league_id, event_id))
+                continue
+            if kickoff > window_end:
+                log("League %s: match %s kicks off %s (outside the "
+                    "15-minute window) -- skipping"
+                    % (league_id, event_id, kickoff.isoformat()))
+                continue
+            chosen = (league_id, ev, event_id, home, away, kickoff)
+            break
+        if chosen:
+            break
 
     if chosen is None:
         log("No match kicks off within the next 15 minutes -- nothing "
