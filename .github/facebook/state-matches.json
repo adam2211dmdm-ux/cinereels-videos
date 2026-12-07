@@ -71,6 +71,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122239928762561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2482274",
+      "league_id": "4332",
+      "league": "الدوري الإيطالي",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "kickoff_cairo": "2026-12-07T21:45:00+02:00",
+      "posted_at": "2026-12-07T19:37:55.444368+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240051534561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
