@@ -83,6 +83,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240051534561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506313",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "kickoff_cairo": "2026-12-07T22:00:00+02:00",
+      "posted_at": "2026-12-07T19:53:06.323328+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240052686561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
