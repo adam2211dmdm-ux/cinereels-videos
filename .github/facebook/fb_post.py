@@ -908,6 +908,27 @@ def save_state(path, state):
     log("State saved: %s" % path)
 
 
+STATE_RAW_URL = ("https://raw.githubusercontent.com/adam2211dmdm-ux/"
+                 "cinereels-videos/main/.github/facebook/state-matches.json")
+
+
+def already_posted_live(event_id):
+    """True if the LIVE state file (GitHub raw) already records this
+    event as posted. Fail-open: any fetch/parse error returns False
+    so a transient outage never blocks a post. This catches a
+    concurrent workflow run that posted the same match after this
+    run read its local state (Gaish posted twice, 2026-12-08)."""
+    try:
+        data = http_get_json(STATE_RAW_URL, timeout=15, retries=1)
+        posted = data.get("posted") or []
+        return any(str(p.get("event_id")) == str(event_id)
+                   for p in posted)
+    except Exception as e:
+        warn("Live state check failed (%s) -- proceeding on local "
+             "state" % e)
+        return False
+
+
 def parse_time(value):
     try:
         return datetime.fromisoformat(str(value).replace("Z", "+00:00"))
@@ -1609,22 +1630,26 @@ def run_series(state_path, workdir):
 # posted as a photo; any graphic failure falls back to the v1
 # text-only post. Broadcaster name as text in the caption (Adam
 # 2026-12-07); a channel deep link ONLY when the exact channel is
-# verified from the broadcaster's own published schedule for that
-# specific match (BEIN_CHANNEL_OVERRIDES) -- never guessed. No
-# "watch live" wording. Caption is Arabic throughout.
+# verified -- beIN numbers from the broadcaster's own published
+# schedule for that specific match (BEIN_CHANNEL_OVERRIDES), and
+# ON Sport as the FIXED channel for every Egyptian PL match (the
+# app carries it as "اون سبورت", verified live 2026-12-08).
+# Never guessed. No "watch live" wording. Caption is Arabic
+# throughout.
 # Source: TheSportsDB, test key 123 (public, no signup):
 #   https://www.thesportsdb.com/api/v1/json/123/eventsnextleague.php?id={league}
 # One call per league per run (7 calls). Times are UTC (dateEvent +
 # strTime) and are converted to Africa/Cairo with zoneinfo -- never a
 # fixed +2 offset (Egypt is UTC+2 in winter, UTC+3 in summer).
-# One post per run at most; a match must kick off within the NEXT 2
-# HOURS and must not be in the state file already. Daily cap is 3
+# One post per run at most; a match must kick off within 15 minutes
+# before OR up to 15 minutes after now (grace, Adam 2026-12-08)
+# and must not be in the state file already. Daily cap is 3
 # posts (Adam 2026-12-06: raised from 2 after Lazio took Horoya's
 # slot on 2026-12-06; enforced from the state file's posted dates,
 # Cairo time).
 # HARD RULES: a channel deep link ONLY when the exact channel is
-# verified from the broadcaster's own published schedule for that
-# specific match (BEIN_CHANNEL_OVERRIDES) -- never guessed, never a
+# verified -- beIN numbers per specific match (BEIN_CHANNEL_OVERRIDES),
+# ON Sport fixed for Egyptian PL -- never guessed, never a
 # bare league name as a channel. No "شاهد مباشر / watch live"
 # wording anywhere, no English caption body (team names as proper
 # nouns are the only English allowed). A league whose event is
@@ -1632,10 +1657,16 @@ def run_series(state_path, workdir):
 
 TSDB = "https://www.thesportsdb.com/api/v1/json/123"
 CAIRO = ZoneInfo("Africa/Cairo")
-# Posts go out 15 minutes before kickoff (Adam 2026-12-04) -- the
-# workflow runs every 15 minutes, so the first run inside the
-# window posts the match ~15 min before it starts.
+# Posts go out from 15 minutes before kickoff until 15 minutes
+# after it (Adam 2026-12-08: "كل حاجه تنزل معاك 15 دقيقه من بعد
+# بدايه الماتش") -- the workflow runs every 15 minutes, so the
+# first run inside the window posts the match, and a late run
+# (scheduler delay, source hiccup) still posts it within the
+# 15-minute grace after kickoff.
 MATCH_WINDOW_HOURS = 0.25
+# Grace after kickoff: a match that started up to 15 minutes ago
+# still posts (Adam 2026-12-08). Beyond that it is skipped.
+MATCH_GRACE_HOURS = 0.25
 MATCH_DAILY_CAP = 3
 
 # Priority order = league order below: Egyptian PL first, then CAF
@@ -1704,12 +1735,22 @@ BEIN_CHANNEL_OVERRIDES = {
 def match_broadcaster(league_id, home, away):
     """(broadcaster name, channel slug or None) for a match.
 
-    The slug is set only when the exact channel number is verified
-    (BEIN_CHANNEL_OVERRIDES); otherwise the caption carries the
-    broadcaster name as text only, and no link.
+    The slug is set only when the exact channel is verified:
+    beIN numbers per specific match (BEIN_CHANNEL_OVERRIDES), and
+    ON Sport as the FIXED channel for every Egyptian PL match.
+    Otherwise the caption carries the broadcaster name as text
+    only, and no link.
     """
     name = BROADCASTER_AR.get(league_id, "")
     slug = None
+    # Egyptian PL airs on ON Time Sports, which IS in the app as
+    # "اون سبورت" (Adam 2026-12-08 screenshot; verified live from
+    # the sports package: item "اون سبورت", id 3952). The slug is
+    # the channel name, percent-encoded -- the app matches it by
+    # name after norm() (spaces dropped), so "اونسبورت" ==
+    # "اون سبورت" and the link opens the main ON Sport channel.
+    if league_id == "4829":
+        slug = "%D8%A7%D9%88%D9%86%D8%B3%D8%A8%D9%88%D8%B1%D8%AA"
     num = BEIN_CHANNEL_OVERRIDES.get(((home or "").strip(),
                                       (away or "").strip()))
     if num and name.startswith("beIN"):
@@ -1978,6 +2019,7 @@ def run_match(state_path, workdir):
 
     now = datetime.now(timezone.utc)
     window_end = now + timedelta(hours=MATCH_WINDOW_HOURS)
+    window_start = now - timedelta(hours=MATCH_GRACE_HOURS)
 
     chosen = None
     for league_id, _name, _tag in LEAGUES:
@@ -2013,9 +2055,9 @@ def run_match(state_path, workdir):
                 log("League %s: event %s postponed -- skipping"
                     % (league_id, event_id))
                 continue
-            if kickoff <= now:
-                log("League %s: event %s already started -- skipping"
-                    % (league_id, event_id))
+            if kickoff < window_start:
+                log("League %s: event %s started more than 15 minutes "
+                    "ago -- skipping" % (league_id, event_id))
                 continue
             if kickoff > window_end:
                 log("League %s: match %s kicks off %s (outside the "
@@ -2028,8 +2070,8 @@ def run_match(state_path, workdir):
             break
 
     if chosen is None:
-        log("No match kicks off within the next 15 minutes -- nothing "
-            "to post this run.")
+        log("No match within 15 minutes either side of kickoff -- "
+            "nothing to post this run.")
         return 0
 
     league_id, ev, event_id, home, away, kickoff = chosen
@@ -2060,6 +2102,14 @@ def run_match(state_path, workdir):
     if not require_token():
         return 0
     page_live()
+
+    # Fresh check against the LIVE state file: a concurrent run may
+    # have posted this match after this run read its local state
+    # (Gaish posted twice, 2026-12-08). Skip instead of duplicating.
+    if already_posted_live(event_id):
+        log("Match %s vs %s already posted (live state) -- skipping "
+            "duplicate" % (home, away))
+        return 0
 
     if graphic_path:
         post_id = post_photo(graphic_path, caption)
