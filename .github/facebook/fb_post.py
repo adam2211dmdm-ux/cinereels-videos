@@ -1152,7 +1152,43 @@ def page_feed_titles(limit=100):
     return titles
 
 
+# Reach rescue (Adam 2026-12-08): the Page posted ~28 times a day
+# and every recent post had 0 reactions/comments; 7-day views fell
+# 64% (5,687 -> 2,040). Photo flows now post only in daytime
+# (10:00-23:00 Cairo) and under a daily cap, so the Page stops
+# flooding the feed. Matches (time-bound) and أفلام 2026 (already
+# 12:00/19:00) are untouched; episode Reels are untouched too.
+POSTING_HOURS = (10, 23)  # Cairo hours: 10:00 up to but not 23:00
+MOVIE_DAILY_CAP = 4
+SERIES_DAILY_CAP = 2
+
+
+def posting_gate(state_path, cap, label):
+    """True if this photo flow may post now: daytime Cairo AND fewer
+    than `cap` posts already today (Cairo date, from the state file).
+    Logs the reason and returns False otherwise (exit 0, no post)."""
+    now_cairo = datetime.now(CAIRO)
+    if not (POSTING_HOURS[0] <= now_cairo.hour < POSTING_HOURS[1]):
+        log("%s: outside posting hours (Cairo %s) -- nothing to post "
+            "this run." % (label, now_cairo.strftime("%H:%M")))
+        return False
+    state = load_state(state_path)
+    today = now_cairo.date()
+    posted_today = 0
+    for p in state.get("posted", []):
+        t = parse_time(p.get("posted_at"))
+        if t and t.astimezone(CAIRO).date() == today:
+            posted_today += 1
+    if posted_today >= cap:
+        log("%s: daily cap reached (%d posted today, Cairo time) -- "
+            "nothing to post this run." % (label, posted_today))
+        return False
+    return True
+
+
 def run_movie(state_path, workdir):
+    if not posting_gate(state_path, MOVIE_DAILY_CAP, "Movie"):
+        return 0
     state = load_state(state_path)
     posted = state.get("posted", [])
     posted_ids = {str(p.get("movie_id")) for p in posted}
@@ -1494,6 +1530,8 @@ def run_movie2026(state_path, workdir):
 # ---------------------------------------------------------------- series flow
 
 def run_series(state_path, workdir):
+    if not posting_gate(state_path, SERIES_DAILY_CAP, "Series"):
+        return 0
     state = load_state(state_path)
     posted = state.get("posted", [])
     cutoff = datetime.now(timezone.utc) - timedelta(days=14)
