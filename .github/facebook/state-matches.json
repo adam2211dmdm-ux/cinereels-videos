@@ -119,6 +119,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240225654561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561162",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Al Ittihad Alexandria",
+      "away": "ENPPI",
+      "kickoff_cairo": "2026-12-08T20:00:00+02:00",
+      "posted_at": "2026-12-08T17:52:34.622101+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240228108561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
