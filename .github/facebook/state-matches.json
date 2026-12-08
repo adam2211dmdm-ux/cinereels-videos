@@ -95,6 +95,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240052686561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561160",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Tala'ea El Gaish",
+      "away": "Wadi Degla",
+      "kickoff_cairo": "2026-12-08T17:00:00+02:00",
+      "posted_at": "2026-12-08T14:52:34.766793+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240141804561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
