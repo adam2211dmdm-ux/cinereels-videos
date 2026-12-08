@@ -1807,6 +1807,8 @@ TEAM_AR = {
     "Tala'ea El Gaish": "طلائع الجيش",
     "Wadi Degla": "وادي دجلة", "El Gouna": "الجونة",
     "Al Ittihad": "الاتحاد السكندري",
+    "Al Ittihad Alexandria": "الاتحاد السكندري",
+    "El Qanah": "القناة",
     "Modern Sport": "مودرن سبورت", "Pharco": "فاركو",
     "National Bank of Egypt": "البنك الأهلي",
     "Al Mokawloon": "المقاولون العرب",
