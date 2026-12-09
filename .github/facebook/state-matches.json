@@ -131,6 +131,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240228108561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2594634",
+      "league_id": "4480",
+      "league": "دوري أبطال أوروبا",
+      "home": "Real Betis",
+      "away": "Como",
+      "kickoff_cairo": "2026-12-09T19:45:00+02:00",
+      "posted_at": "2026-12-09T17:39:15.537474+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240355254561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
