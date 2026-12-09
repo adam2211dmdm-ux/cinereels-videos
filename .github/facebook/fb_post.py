@@ -1872,6 +1872,22 @@ TEAM_AR = {
 }
 
 
+# Adam 2026-12-09: Al Ahly, Zamalek, Pyramids matches outrank every
+# other match, whatever the league.
+PRIORITY_TEAMS = ("al ahly", "zamalek", "pyramids")
+
+
+def is_priority_team(home, away):
+    """True if either team is Al Ahly, Zamalek or Pyramids
+    (TheSportsDB spellings, case-insensitive; accepts variants that
+    start with the team name, e.g. 'Al Ahly SC')."""
+    for name in (home, away):
+        n = (name or "").strip().lower()
+        if any(n == t or n.startswith(t + " ") for t in PRIORITY_TEAMS):
+            return True
+    return False
+
+
 def team_ar(name):
     return TEAM_AR.get((name or "").strip(), (name or "").strip())
 
@@ -2061,8 +2077,13 @@ def run_match(state_path, workdir):
     window_end = now + timedelta(hours=MATCH_WINDOW_HOURS)
     window_start = now - timedelta(hours=MATCH_GRACE_HOURS)
 
-    chosen = None
-    for league_id, _name, _tag in LEAGUES:
+    # Collect every in-window, unposted match across all leagues, then
+    # pick by priority: Ahly/Zamalek/Pyramids first (Adam 2026-12-09),
+    # then league order, then earliest kickoff. (Before, the first
+    # league's first in-window match won outright, so a priority-team
+    # match in a later league could lose to an ordinary match.)
+    eligible = []
+    for league_idx, (league_id, _name, _tag) in enumerate(LEAGUES):
         # Candidates = today's events (eventsday) + the next event
         # (eventsnextleague), deduped by idEvent, earliest kickoff
         # first. eventsnextleague alone returns only ONE event per
@@ -2104,17 +2125,21 @@ def run_match(state_path, workdir):
                     "15-minute window) -- skipping"
                     % (league_id, event_id, kickoff.isoformat()))
                 continue
-            chosen = (league_id, ev, event_id, home, away, kickoff)
-            break
-        if chosen:
-            break
+            eligible.append((league_idx, league_id, ev, event_id,
+                             home, away, kickoff))
 
-    if chosen is None:
+    if not eligible:
         log("No match within 15 minutes either side of kickoff -- "
             "nothing to post this run.")
         return 0
 
-    league_id, ev, event_id, home, away, kickoff = chosen
+    eligible.sort(key=lambda c: (
+        0 if is_priority_team(c[4], c[5]) else 1, c[0], c[6]))
+    _li, league_id, ev, event_id, home, away, kickoff = eligible[0]
+    chosen = (league_id, ev, event_id, home, away, kickoff)
+    if len(eligible) > 1:
+        log("Picked %s vs %s over %d other in-window match(es)"
+            % (home, away, len(eligible) - 1))
     kickoff_cairo = kickoff.astimezone(CAIRO)
     caption = match_caption(home, away, league_id, kickoff_cairo)
     log("Match: %s vs %s (%s) kicks off %s Cairo"
