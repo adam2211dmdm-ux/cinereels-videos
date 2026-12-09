@@ -1,0 +1,59 @@
+# TMDB catalog refresh — fully automatic, no approval tap.
+#
+# Replaces the old local cron (cinereels-tmdb-catalog-refresh), which
+# harvested from Muse's environment and needed a GitHub push approval
+# every day. This workflow runs on GitHub's own schedule, fetches TMDB
+# trending with the repository secret TMDB_API_KEY, merges it into
+# tmdb-catalog.json (permanent record — nothing is ever dropped), and
+# commits the file with GITHUB_TOKEN.
+#
+# The API key lives ONLY as a repository secret (Settings -> Secrets
+# and variables -> Actions -> TMDB_API_KEY). It is never in this file,
+# never in the script, and GitHub masks it in logs.
+#
+# Schedule is UTC: 08:52 UTC = 10:52 EET in winter (UTC+2). In summer
+# (EEST, UTC+3) it runs at 11:52 local — a one-hour shift is fine for
+# a daily catalog refresh.
+name: TMDB catalog refresh
+
+on:
+  schedule:
+    - cron: "52 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two refreshes at once (they share one catalog file).
+concurrency:
+  group: tmdb-catalog-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh TMDB catalog
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python3 .github/scripts/update_tmdb_catalog.py --catalog tmdb-catalog.json
+
+      - name: Commit catalog if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tmdb-catalog.json
+          git diff --cached --quiet && echo "Catalog unchanged — nothing to commit." && exit 0
+          git commit -m "Update TMDB catalog [skip ci]"
+          git pull --rebase origin main || true
+          git push || { git pull --rebase origin main; git push; }
