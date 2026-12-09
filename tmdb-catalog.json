@@ -1,6 +1,441 @@
 {
-  "updated_at": "2026-12-07T08:52:46.777320+00:00",
+  "updated_at": "2026-12-09T08:52:48.401461+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1401586",
+      "title": "Sonic the Hedgehog 4",
+      "releaseDate": "2027-03-11",
+      "duration": 0,
+      "genre": "Comedy,Action,Family,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6YdRrbMRRiyEFYM4Nq6J6nYOGlA.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1401586,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:310818",
+      "title": "Yunchu's Vengeance",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/w7ESXIZRr53e09X9uJ6QugUk6it.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 2,
+      "tmdbId": 310818,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:336108",
+      "title": "Grifters",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 336108,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:307899",
+      "title": "Hook Your Heart",
+      "releaseDate": "2026-12-08",
+      "duration": 0,
+      "genre": "Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5tZNYlQTdsD6qP4bMmlp7ZOeNrT.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 307899,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:341792",
+      "title": "The Elite: Army Rangers",
+      "releaseDate": "2026-12-08",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lTLD2orOkHUOKNBbMPvITib1e7k.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 341792,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:1859695",
+      "title": "A Divina Comédia: Inferno",
+      "releaseDate": "2026-12-07",
+      "duration": 0,
+      "genre": "Horror,Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/x7WwsvQLv3q4a2O7tvkAfG2s4Jz.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 1,
+      "tmdbId": 1859695,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:1381273",
+      "title": "Paper Tiger",
+      "releaseDate": "2026-11-13",
+      "duration": 0,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1381273,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:1697911",
+      "title": "Drummer Boy",
+      "releaseDate": "2026-11-05",
+      "duration": 0,
+      "genre": "War,Romance,Music",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 1,
+      "tmdbId": 1697911,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:1601652",
+      "title": "The Baddest Speechwriter of All",
+      "releaseDate": "2026-01-23",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "tmdbId": 1601652,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:283579",
+      "title": "Tuiskoms",
+      "releaseDate": "2025-02-28",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 283579,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:226102",
+      "title": "Crash",
+      "releaseDate": "2024-05-13",
+      "duration": 0,
+      "genre": "Action & Adventure,Comedy,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg"
+      },
+      "imdbRatingValue": "8.6",
+      "subjectType": 2,
+      "tmdbId": 226102,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:250670",
+      "title": "Maxton Hall – The World Between Us",
+      "releaseDate": "2024-05-09",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "tmdbId": 250670,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:125988",
+      "title": "Silo",
+      "releaseDate": "2023-05-04",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 125988,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:120911",
+      "title": "The Terminal List",
+      "releaseDate": "2022-06-30",
+      "duration": 0,
+      "genre": "Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 120911,
+      "source": "tmdb",
+      "firstSeenMs": 1796806360960
+    },
+    {
+      "subjectId": "tmdb:1290379",
+      "title": "Road House 2",
+      "releaseDate": "2027-03-31",
+      "duration": 0,
+      "genre": "Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9De4Y41RcC4xMrqj5u86CQInSCz.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1290379,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1288438",
+      "title": "Godzilla x Kong: Supernova",
+      "releaseDate": "2027-03-25",
+      "duration": 0,
+      "genre": "Science Fiction,Action,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1288438,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1794619",
+      "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+      "releaseDate": "2026-12-07",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1794619,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:329802",
+      "title": "Wentworth: Halfway Home",
+      "releaseDate": "2026-12-07",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kPXEhMJocuL8VZTm4LNNa1s9wqm.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 329802,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1437511",
+      "title": "How to Rob a Bank",
+      "releaseDate": "2026-11-10",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1437511,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:858035",
+      "title": "Klara and the Sun",
+      "releaseDate": "2026-10-21",
+      "duration": 0,
+      "genre": "Science Fiction,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "tmdbId": 858035,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1755291",
+      "title": "NAZA",
+      "releaseDate": "2026-09-25",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1755291,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1476614",
+      "title": "All of a Sudden",
+      "releaseDate": "2026-06-19",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lJfuJhVi1V0roJvIcg4LuHoLvXj.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 1,
+      "tmdbId": 1476614,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:270476",
+      "title": "Widow's Bay",
+      "releaseDate": "2026-04-28",
+      "duration": 0,
+      "genre": "Drama,Comedy,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 270476,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:1325734",
+      "title": "The Drama",
+      "releaseDate": "2026-04-01",
+      "duration": 0,
+      "genre": "Romance,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1325734,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:272947",
+      "title": "Art Detectives",
+      "releaseDate": "2025-06-09",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kKMbkJfbK2TdAvEcnydGoC9PqUj.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "tmdbId": 272947,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:250307",
+      "title": "The Pitt",
+      "releaseDate": "2025-01-09",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 250307,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:80748",
+      "title": "FBI",
+      "releaseDate": "2018-09-25",
+      "duration": 0,
+      "genre": "Crime,Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 80748,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:60625",
+      "title": "Rick and Morty",
+      "releaseDate": "2013-12-02",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 60625,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
+    {
+      "subjectId": "tmdb:32726",
+      "title": "Bob's Burgers",
+      "releaseDate": "2011-01-09",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 32726,
+      "source": "tmdb",
+      "firstSeenMs": 1796719959058
+    },
     {
       "subjectId": "tmdb:259878",
       "title": "Vought Rising",
