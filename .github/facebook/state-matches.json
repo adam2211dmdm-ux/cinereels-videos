@@ -179,6 +179,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240523392561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561167",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Asyut Petroleum",
+      "away": "ZED",
+      "kickoff_cairo": "2026-12-10T17:00:00+02:00",
+      "posted_at": "2026-12-10T15:00:31.529641+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240524502561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
