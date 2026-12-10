@@ -1,6 +1,381 @@
 {
-  "updated_at": "2026-12-10T10:32:57.659325+00:00",
+  "updated_at": "2026-12-10T15:17:18.179666+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:215528",
+      "title": "Neuromancer",
+      "releaseDate": "2027-01-21",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 215528,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1389765",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "releaseDate": "2026-12-14",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1389765,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1625106",
+      "title": "Permafrost",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Action,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1625106,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:319022",
+      "title": "Hate Me Love Me",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6iRlztvFNl5l4ZIgemICTqBzLuA.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 319022,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1866031",
+      "title": "Sing: Holiday Dance-Off",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Animation,Comedy,Family,Music,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "tmdbId": 1866031,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:336605",
+      "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Reality,Kids",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 336605,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:294498",
+      "title": "Still a Family",
+      "releaseDate": "2026-11-16",
+      "duration": 0,
+      "genre": "Drama,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wiglT0zCNobWYj0ZSk6enGe4nKo.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 294498,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1564831",
+      "title": "Tombé du ciel",
+      "releaseDate": "2026-08-12",
+      "duration": 0,
+      "genre": "Comedy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gOnDCEcVrLGXZQPmJGZvCPDHPc0.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "tmdbId": 1564831,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1458215",
+      "title": "The Gentleman Thief",
+      "releaseDate": "2026-07-31",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oMutDMODnbCZf46w0dK4wncQmDB.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "tmdbId": 1458215,
+      "source": "tmdb",
+      "firstSeenMs": 1796915830929
+    },
+    {
+      "subjectId": "tmdb:1306322",
+      "title": "Spaceballs: The New One",
+      "releaseDate": "2027-04-22",
+      "duration": 0,
+      "genre": "Comedy,Science Fiction,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1306322,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:1718699",
+      "title": "Not Alone",
+      "releaseDate": "2027-03-18",
+      "duration": 0,
+      "genre": "Animation,Comedy,Family,Romance,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1718699,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:1442761",
+      "title": "Slayground",
+      "releaseDate": "2027-01-28",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3m58Hksk2R4MXdGeT0GxDZWG94V.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1442761,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:1378760",
+      "title": "Painter",
+      "releaseDate": "2027-01-15",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1378760,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:270596",
+      "title": "The Murder of JonBenét Ramsey",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 270596,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:331480",
+      "title": "Who the Hell Is Hamish?",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 331480,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:338215",
+      "title": "The Riot",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 338215,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:345210",
+      "title": "Overkill: What Happened to Todd Stermer?",
+      "releaseDate": "2026-12-09",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 2,
+      "tmdbId": 345210,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:342184",
+      "title": "Menekse",
+      "releaseDate": "2026-12-07",
+      "duration": 0,
+      "genre": "Soap,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7Ktw2nFun67hebWdHetW7xZuJER.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 342184,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:1733518",
+      "title": "Bouma",
+      "releaseDate": "2026-11-12",
+      "duration": 0,
+      "genre": "Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "tmdbId": 1733518,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:338562",
+      "title": "Alicia's Law",
+      "releaseDate": "2026-11-11",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "tmdbId": 338562,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:1153642",
+      "title": "Haunted",
+      "releaseDate": "2026-10-09",
+      "duration": 0,
+      "genre": "Comedy,Fantasy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/w4T3iuUKdqVZx4Qul1Fa8bkSjMv.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "tmdbId": 1153642,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:305551",
+      "title": "Merry Berry Love",
+      "releaseDate": "2026-10-07",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 305551,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:319800",
+      "title": "NCIS: New York",
+      "releaseDate": "2026-10-06",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 2,
+      "tmdbId": 319800,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:243006",
+      "title": "NCIS: Origins",
+      "releaseDate": "2024-10-14",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 243006,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
+    {
+      "subjectId": "tmdb:117061",
+      "title": "The Detective Is Already Dead",
+      "releaseDate": "2021-07-04",
+      "duration": 0,
+      "genre": "Animation,Mystery,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 2,
+      "tmdbId": 117061,
+      "source": "tmdb",
+      "firstSeenMs": 1796892769829
+    },
     {
       "subjectId": "tmdb:1401586",
       "title": "Sonic the Hedgehog 4",
