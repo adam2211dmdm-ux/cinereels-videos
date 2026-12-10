@@ -191,6 +191,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240524502561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561168",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Ghazl El Mahalla",
+      "away": "Al Ahly",
+      "kickoff_cairo": "2026-12-10T20:00:00+02:00",
+      "posted_at": "2026-12-10T17:54:11.518830+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240535518561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
