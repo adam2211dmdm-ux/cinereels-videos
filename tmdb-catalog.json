@@ -1,6 +1,291 @@
 {
-  "updated_at": "2026-12-10T15:17:18.179666+00:00",
+  "updated_at": "2026-12-11T08:52:49.802827+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1458319",
+      "title": "How to Train Your Dragon 2",
+      "releaseDate": "2027-06-09",
+      "duration": 0,
+      "genre": "Fantasy,Family,Action,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1458319,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:262788",
+      "title": "The Spot",
+      "releaseDate": "2027-01-13",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9SD9JaE2acmPCB30q29In2vvWtm.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 262788,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1870711",
+      "title": "Avengers: Doomsday World Premiere",
+      "releaseDate": "2026-12-14",
+      "duration": 0,
+      "genre": "",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1870711,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1623160",
+      "title": "Proxies",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1623160,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:256726",
+      "title": "Tantara",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Drama,War & Politics",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 256726,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:343253",
+      "title": "Timberlake",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 343253,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1440539",
+      "title": "Itllu Arjuna",
+      "releaseDate": "2026-11-12",
+      "duration": 0,
+      "genre": "Action,Romance,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1440539,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1641520",
+      "title": "DNK",
+      "releaseDate": "2026-11-12",
+      "duration": 0,
+      "genre": "Comedy,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1641520,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1654581",
+      "title": "Nayyi Navelli",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Adventure,Fantasy,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lqklw8YyWrHKUUnSGeoBsKotx6l.jpg"
+      },
+      "imdbRatingValue": "5.1",
+      "subjectType": 1,
+      "tmdbId": 1654581,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:313630",
+      "title": "Eternally Yours",
+      "releaseDate": "2026-10-08",
+      "duration": 0,
+      "genre": "Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 313630,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:318634",
+      "title": "Twisted Tie",
+      "releaseDate": "2026-10-08",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3Xl69rVjSgY9oDFkGnZhXUpdDgp.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 318634,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1624274",
+      "title": "Aaram",
+      "releaseDate": "2026-09-25",
+      "duration": 0,
+      "genre": "Crime,Thriller,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iH2huh620QFUEfOr1UYE4IMkLCR.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1624274,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1419806",
+      "title": "Virtuous Women",
+      "releaseDate": "2026-09-24",
+      "duration": 0,
+      "genre": "Horror,Comedy,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1419806,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:1706702",
+      "title": "Daniel and the Fiery Furnace",
+      "releaseDate": "2026-09-18",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/leE7dixdbzHXUBJdQgW1fFHz0ru.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "tmdbId": 1706702,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:270603",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "releaseDate": "2026-07-03",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bADzMfofNWYdxLnlqNuMkO6du34.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 270603,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:224372",
+      "title": "A Knight of the Seven Kingdoms",
+      "releaseDate": "2026-01-18",
+      "duration": 0,
+      "genre": "Drama,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 224372,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:290388",
+      "title": "YOLANTHE",
+      "releaseDate": "2025-06-18",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 290388,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:283141",
+      "title": "Lil Kev",
+      "releaseDate": "2025-03-06",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "tmdbId": 283141,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
+    {
+      "subjectId": "tmdb:58841",
+      "title": "Chicago P.D.",
+      "releaseDate": "2014-01-08",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 58841,
+      "source": "tmdb",
+      "firstSeenMs": 1796979161452
+    },
     {
       "subjectId": "tmdb:215528",
       "title": "Neuromancer",
