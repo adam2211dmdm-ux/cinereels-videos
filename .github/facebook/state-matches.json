@@ -215,6 +215,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240644376561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506328",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Elche",
+      "away": "Sevilla",
+      "kickoff_cairo": "2026-12-11T22:00:00+02:00",
+      "posted_at": "2026-12-11T19:54:33.676886+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240645348561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
