@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T08:52:49.802827+00:00",
+  "updated_at": "2026-12-11T09:43:37.314932+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1515392",
+      "title": "Bad Day",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Comedy,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1515392,
+      "source": "tmdb",
+      "firstSeenMs": 1796982215687
+    },
+    {
+      "subjectId": "tmdb:1081010",
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 1,
+      "tmdbId": 1081010,
+      "source": "tmdb",
+      "firstSeenMs": 1796982215687
+    },
     {
       "subjectId": "tmdb:1458319",
       "title": "How to Train Your Dragon 2",
