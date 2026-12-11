@@ -203,6 +203,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240535518561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2482281",
+      "league_id": "4332",
+      "league": "الدوري الإيطالي",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "kickoff_cairo": "2026-12-11T21:45:00+02:00",
+      "posted_at": "2026-12-11T19:43:10.619846+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240644376561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
