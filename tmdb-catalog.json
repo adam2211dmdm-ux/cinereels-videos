@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-11T09:43:37.314932+00:00",
+  "updated_at": "2026-12-11T10:25:26.753178+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:254480",
+      "title": "Fire Investigator",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iLzdtqUYauifq7S8Lgj0pRklnSX.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 254480,
+      "source": "tmdb",
+      "firstSeenMs": 1796984724638
+    },
+    {
+      "subjectId": "tmdb:255834",
+      "title": "Garfield",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Animation,Comedy,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5bu2JTptdQDvw4mT3vzHTfV41D2.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 255834,
+      "source": "tmdb",
+      "firstSeenMs": 1796984724638
+    },
+    {
+      "subjectId": "tmdb:1481529",
+      "title": "Frostbite",
+      "releaseDate": "2026-08-28",
+      "duration": 0,
+      "genre": "Adventure,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 1481529,
+      "source": "tmdb",
+      "firstSeenMs": 1796984724638
+    },
+    {
+      "subjectId": "tmdb:257161",
+      "title": "Amazing Night",
+      "releaseDate": "2024-06-28",
+      "duration": 0,
+      "genre": "Reality,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "tmdbId": 257161,
+      "source": "tmdb",
+      "firstSeenMs": 1796984724638
+    },
+    {
+      "subjectId": "tmdb:44006",
+      "title": "Chicago Fire",
+      "releaseDate": "2012-10-10",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mqwUwexSSiBGC9qGgu38tKczFn.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 44006,
+      "source": "tmdb",
+      "firstSeenMs": 1796984724638
+    },
     {
       "subjectId": "tmdb:1515392",
       "title": "Bad Day",
