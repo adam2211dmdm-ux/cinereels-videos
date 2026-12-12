@@ -227,6 +227,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240645348561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506322",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Levante",
+      "away": "Deportivo Alavés",
+      "kickoff_cairo": "2026-12-12T15:00:00+02:00",
+      "posted_at": "2026-12-12T13:14:05.545269+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240782748561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
