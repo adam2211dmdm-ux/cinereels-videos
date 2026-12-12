@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-11T10:25:26.753178+00:00",
+  "updated_at": "2026-12-12T10:02:04.761007+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1841136",
+      "title": "the eternal sunshine tour",
+      "releaseDate": "2026-12-12",
+      "duration": 0,
+      "genre": "Music",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/1wt4OrNcwtZnrYx0iC7jTZ2kH3o.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1841136,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:1584720",
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "tmdbId": 1584720,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:1842604",
+      "title": "the eternal sunshine diaries: the making of the tour",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Documentary,Music",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1842604,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:345397",
+      "title": "A Team Called Spain: World Champions 2026",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ya84NwhfY3kwSgxnCc10BENBhcz.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 345397,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:345433",
+      "title": "The Amazing Digital Circus: Sideshow",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Animation,Comedy,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2SvnGTsf9U1j8VwPD2wBYbpQPTw.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 345433,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:1450342",
+      "title": "Bhogi",
+      "releaseDate": "2026-11-27",
+      "duration": 0,
+      "genre": "Action,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1450342,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:305245",
+      "title": "Silent Night",
+      "releaseDate": "2026-11-13",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qRf44yrp9BkhNLREi2mU3ikx4dG.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "tmdbId": 305245,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:1563608",
+      "title": "Mr. & Mrs. Pardon",
+      "releaseDate": "2026-10-01",
+      "duration": 0,
+      "genre": "Drama,Comedy,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/uofN38bDaG3qYeLoerXynlVRHRt.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "tmdbId": 1563608,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:1462861",
+      "title": "Spider Island",
+      "releaseDate": "2026-08-27",
+      "duration": 0,
+      "genre": "Horror,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eKw6aF7oNEaTnVvN396Q1is9R1n.jpg"
+      },
+      "imdbRatingValue": "4.8",
+      "subjectType": 1,
+      "tmdbId": 1462861,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:947502",
+      "title": "In Waves",
+      "releaseDate": "2026-07-01",
+      "duration": 0,
+      "genre": "Animation,Drama,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 947502,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
+    {
+      "subjectId": "tmdb:70923",
+      "title": "Rakshasa Street",
+      "releaseDate": "2016-04-28",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy,Action & Adventure,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jD4gLx5LOjyq9otMBRBlZAdCRXG.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 70923,
+      "source": "tmdb",
+      "firstSeenMs": 1797069722889
+    },
     {
       "subjectId": "tmdb:254480",
       "title": "Fire Investigator",
