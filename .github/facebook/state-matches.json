@@ -239,6 +239,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240782748561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2494140",
+      "league_id": "4328",
+      "league": "الدوري الإنجليزي",
+      "home": "Fulham",
+      "away": "Brentford",
+      "kickoff_cairo": "2026-12-12T17:00:00+02:00",
+      "posted_at": "2026-12-12T14:53:27.555559+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240792474561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
