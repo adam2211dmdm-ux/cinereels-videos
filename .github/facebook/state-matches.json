@@ -275,6 +275,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240891348561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2494144",
+      "league_id": "4328",
+      "league": "الدوري الإنجليزي",
+      "home": "Brighton and Hove Albion",
+      "away": "Everton",
+      "kickoff_cairo": "2026-12-13T16:00:00+02:00",
+      "posted_at": "2026-12-13T14:04:48.648716+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240892884561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
