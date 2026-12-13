@@ -1,6 +1,513 @@
 {
-  "updated_at": "2026-12-12T19:02:29.349609+00:00",
+  "updated_at": "2026-12-13T01:35:29.405450+00:00",
   "movies": [
+    {
+      "subjectId": "4324927743927415016",
+      "title": "Irreplaceable",
+      "releaseDate": "2026-09-28",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/11/3c1cf36f530d9d4a6c46065a217d0d77-s.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "7145594692846374984",
+      "title": "Khush Naseebi",
+      "releaseDate": "2026-03-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/31/5fd6627850d80d024f1bf9c01689ae31.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5961082548431343312",
+      "title": "Star Detective Precure!",
+      "releaseDate": "2026-02-01",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/28/7934e84a88212976b5eea5a16ba17f6d.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1677951808099992400",
+      "title": "Iron Lung",
+      "releaseDate": "2026-01-30",
+      "duration": 0,
+      "genre": "Horror,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/05/14/44dac3e4016f5eada69b8678deb7b9e6.jpeg"
+      },
+      "imdbRatingValue": "0",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5876873220602709800",
+      "title": "The Dream Maker",
+      "releaseDate": "2026-01-10",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6684a5d0e877db30d0025a1c99427d77.jpg"
+      },
+      "imdbRatingValue": "9.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "8439897991032592424",
+      "title": "Hangout with Yoo (2026)",
+      "releaseDate": "2026-01-07",
+      "duration": 0,
+      "genre": "reailty",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/28/155ac961b1dd328a0429db5a9fa90cc8.jpeg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5389611373452316432",
+      "title": "I Will Travel for You",
+      "releaseDate": "2025-08-02",
+      "duration": 0,
+      "genre": "Adventure,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/10/d35ac651a1fe971962a7921e8d4ff8bc.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "6843275284218105360",
+      "title": "Glass Heart",
+      "releaseDate": "2025-07-31",
+      "duration": 0,
+      "genre": "Drama,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/8da0d29760805172beaf13cc0d48ea7e.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "8019875836880898688",
+      "title": "Sweetheart Service",
+      "releaseDate": "2025-05-09",
+      "duration": 0,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/08efab5590f58aa7f5d6afecf901a2f3.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "6867948286490673240",
+      "title": "The Best Thing",
+      "releaseDate": "2025-02-25",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6ee734a1698bc0778d9936d61af18416.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5102327550647358296",
+      "title": "Mo-Faya",
+      "releaseDate": "2024-12-20",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5c2ff6df6d9a8e3fa300e1a1ece1ec4c.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "9044445446281773240",
+      "title": "Iron Family",
+      "releaseDate": "2024-09-28",
+      "duration": 0,
+      "genre": "Comedy,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/12/b6ea32c86b82b5a337e80e64b01b7aa1.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2340030410945691960",
+      "title": "One Fast Move",
+      "releaseDate": "2024-08-08",
+      "duration": 6480,
+      "genre": "Action",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/10/a0855e2a1a9fe4fb4ecbbb0d5942a7d5.jpg"
+      },
+      "imdbRatingValue": "5.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2099793485418169920",
+      "title": "Century of Love",
+      "releaseDate": "2024-07-10",
+      "duration": 0,
+      "genre": "Action,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/04/14c03cd9bf1da9e370ed1e6307bbeee8.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "4392257671504824000",
+      "title": "Red Swan",
+      "releaseDate": "2024-07-03",
+      "duration": 0,
+      "genre": "Action,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/24/da7700d1d6972a2296425d84aeb2881c.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2828637763438789144",
+      "title": "Ekhaya Backpackers",
+      "releaseDate": "2024-02-22",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/22498cb3fd5b924703748e95f2b42193.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2859160723232571344",
+      "title": "Hero Inside",
+      "releaseDate": "2023-11-03",
+      "duration": 0,
+      "genre": "Animation,Action,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5fd1b5cf77f003eac052be91983e7580.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "157447348531119184",
+      "title": "Our Dating Story: The Experienced You and the Inexperienced Me",
+      "releaseDate": "2023-10-06",
+      "duration": 0,
+      "genre": "Anime,Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/161d3a85d8c6c3ca69fafed45effff17.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "6204769186859076776",
+      "title": "Biohazard: Death Island",
+      "releaseDate": "2023-07-07",
+      "duration": 5220,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/07/22/8c35ac23b04d47f079094c686c651e85.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "6714864877598819152",
+      "title": "Clone High",
+      "releaseDate": "2023-05-23",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/10/b8b93678015e93b2dab2ddda07bd5283.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2486882091800183888",
+      "title": "A Different Mr. Xiao",
+      "releaseDate": "2023-01-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6618b11b2bd7f8c0f36d719a87553c8f.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5210377278789665872",
+      "title": "Bibliophile Princess",
+      "releaseDate": "2022-10-06",
+      "duration": 0,
+      "genre": "Anime,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/9d2dd1170b3549e6be95628c82fb9536.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2597132808682357584",
+      "title": "To Sir, with Love",
+      "releaseDate": "2022-10-03",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2c6fd841b63d13b2276a001714eed8b2.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5227315255415586768",
+      "title": "Ai Long Nhai",
+      "releaseDate": "2022-09-26",
+      "duration": 0,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5ecd7e69d9dfc810399d7f567a73a1a1.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1746430766667416912",
+      "title": "From Now On, Showtime!",
+      "releaseDate": "2022-04-23",
+      "duration": 0,
+      "genre": "Comedy,Fantasy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/72aeefb83277192c235c59f16ed3e1be.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1722621175227895384",
+      "title": "Rumble",
+      "releaseDate": "2021-12-15",
+      "duration": 5700,
+      "genre": "Animation,Comedy,Family",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/707f321717966d4ad2b7a2c17727ea37.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1438410613587332696",
+      "title": "Back to the Outback",
+      "releaseDate": "2021-12-10",
+      "duration": 5700,
+      "genre": "Animation,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/44349a33684da6bb325e99011033d094.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "4807439252558626768",
+      "title": "Harry Potter: Hogwarts Tournament of Houses",
+      "releaseDate": "2021-11-28",
+      "duration": 0,
+      "genre": "Short,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/43f9feec37ef029037d0e72eabb79238.jpg"
+      },
+      "imdbRatingValue": "4.9",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "2800600733937221584",
+      "title": "My Mischievous Fiancée",
+      "releaseDate": "2021-03-02",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/10/05/6262ebd1ba9fef85b28be2270c02e0b2.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1687141251407039640",
+      "title": "Lioness",
+      "releaseDate": "2021-01-28",
+      "duration": 0,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/9e3bb71923f46fd79bf3168cac9f0945.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "628335715197275952",
+      "title": "Honest Thief",
+      "releaseDate": "2020-10-16",
+      "duration": 5940,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/c99e933528cee47f611fe6169775c283-s.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5636254965866841168",
+      "title": "Love Affairs in the Afternoon",
+      "releaseDate": "2019-07-05",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/0ded7983d94b0306f4dbe6b67ac1e61b.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "5270424082683675728",
+      "title": "Kono Oto Tomare!",
+      "releaseDate": "2019-04-07",
+      "duration": 0,
+      "genre": "Anime,Drama,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/da484db30a1cf989fed74cbde0c5c099.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "1231601214513659856",
+      "title": "Girls Hostel",
+      "releaseDate": "2018-12-08",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/61a713546b5c6f67d72c89898b56d91a.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "4411983952710385616",
+      "title": "Oh! My Emperor",
+      "releaseDate": "2018-04-25",
+      "duration": 0,
+      "genre": "Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/10/00520a1b9a40e3c6338b2382bbf30db0.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "7180628188639674616",
+      "title": "A Quiet Place",
+      "releaseDate": "2018-04-06",
+      "duration": 5400,
+      "genre": "Drama,Horror,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/e1d6c03c9c34acc94186cb7a295ca708.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "4415683534459913040",
+      "title": "The Outlaws",
+      "releaseDate": "2017-10-06",
+      "duration": 7260,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1db36b80d729b6ca9acf549ccc521b21.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "600987865274795344",
+      "title": "Marlon",
+      "releaseDate": "2017-08-16",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/81f083b9b0e460aefe4df8be4bf7ea9a.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797125717299
+    },
+    {
+      "subjectId": "7352345516619220008",
+      "title": "Sniper: Special Ops",
+      "releaseDate": "2016-05-03",
+      "duration": 5040,
+      "genre": "Action,Thriller,War",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/a4262df924c7b995df9679459aa11217.jpg"
+      },
+      "imdbRatingValue": "3.0",
+      "subjectType": 1,
+      "firstSeenMs": 1797125717299
+    },
     {
       "subjectId": "1560348259678308136",
       "title": "Too Young To Love",
