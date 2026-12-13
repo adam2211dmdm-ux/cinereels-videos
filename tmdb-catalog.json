@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-12T10:02:04.761007+00:00",
+  "updated_at": "2026-12-13T10:09:19.248974+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:283938",
+      "title": "Even the Student Council Has Its Holes!",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 283938,
+      "source": "tmdb",
+      "firstSeenMs": 1797156557178
+    },
+    {
+      "subjectId": "tmdb:1275779",
+      "title": "Disclosure Day",
+      "releaseDate": "2026-06-10",
+      "duration": 0,
+      "genre": "Science Fiction,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1275779,
+      "source": "tmdb",
+      "firstSeenMs": 1797156557178
+    },
+    {
+      "subjectId": "tmdb:1227877",
+      "title": "I Love Boosters",
+      "releaseDate": "2026-05-21",
+      "duration": 0,
+      "genre": "Comedy,Science Fiction,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 1,
+      "tmdbId": 1227877,
+      "source": "tmdb",
+      "firstSeenMs": 1797156557178
+    },
+    {
+      "subjectId": "tmdb:986056",
+      "title": "Thunderbolts*",
+      "releaseDate": "2025-04-30",
+      "duration": 0,
+      "genre": "Action,Science Fiction,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 986056,
+      "source": "tmdb",
+      "firstSeenMs": 1797156557178
+    },
     {
       "subjectId": "tmdb:1841136",
       "title": "the eternal sunshine tour",
