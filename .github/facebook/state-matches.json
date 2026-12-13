@@ -263,6 +263,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240792894561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2494142",
+      "league_id": "4328",
+      "league": "الدوري الإنجليزي",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "kickoff_cairo": "2026-12-13T16:00:00+02:00",
+      "posted_at": "2026-12-13T13:53:14.090113+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240891348561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
