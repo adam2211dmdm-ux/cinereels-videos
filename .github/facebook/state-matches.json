@@ -287,6 +287,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240892884561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506326",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Deportivo de A Coruña",
+      "away": "Athletic Bilbao",
+      "kickoff_cairo": "2026-12-13T17:15:00+02:00",
+      "posted_at": "2026-12-13T15:29:21.269878+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122240898158561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
