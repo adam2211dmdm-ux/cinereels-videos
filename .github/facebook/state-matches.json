@@ -299,6 +299,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122240898158561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561170",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Smouha",
+      "away": "Zamalek",
+      "kickoff_cairo": "2026-12-14T17:00:00+02:00",
+      "posted_at": "2026-12-14T14:52:55.502315+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241017564561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
