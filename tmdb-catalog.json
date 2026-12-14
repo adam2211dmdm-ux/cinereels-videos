@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-13T10:09:19.248974+00:00",
+  "updated_at": "2026-12-14T10:42:06.957129+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:334517",
+      "title": "Oh! My Guard",
+      "releaseDate": "2026-10-24",
+      "duration": 0,
+      "genre": "Drama,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 334517,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
+    {
+      "subjectId": "tmdb:1560520",
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "releaseDate": "2026-06-23",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 1,
+      "tmdbId": 1560520,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
+    {
+      "subjectId": "tmdb:1318413",
+      "title": "Pressure",
+      "releaseDate": "2026-05-28",
+      "duration": 0,
+      "genre": "Thriller,History,War",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 1,
+      "tmdbId": 1318413,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
+    {
+      "subjectId": "tmdb:617126",
+      "title": "The Fantastic 4: First Steps",
+      "releaseDate": "2025-07-23",
+      "duration": 0,
+      "genre": "Science Fiction,Adventure,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 617126,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
+    {
+      "subjectId": "tmdb:822119",
+      "title": "Captain America: Brave New World",
+      "releaseDate": "2025-02-12",
+      "duration": 0,
+      "genre": "Action,Thriller,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "tmdbId": 822119,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
+    {
+      "subjectId": "tmdb:237150",
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+      "releaseDate": "2024-04-07",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/uVShM9vETFKYJJ2vjalmne7em4z.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 237150,
+      "source": "tmdb",
+      "firstSeenMs": 1797244924830
+    },
     {
       "subjectId": "tmdb:283938",
       "title": "Even the Student Council Has Its Holes!",
