@@ -311,6 +311,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241017564561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561171",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Pyramids",
+      "away": "National Bank of Egypt",
+      "kickoff_cairo": "2026-12-14T20:00:00+02:00",
+      "posted_at": "2026-12-14T17:53:22.240450+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241028700561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
