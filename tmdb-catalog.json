@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-14T10:42:06.957129+00:00",
+  "updated_at": "2026-12-15T10:25:30.486674+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1090869",
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "releaseDate": "2027-12-15",
+      "duration": 0,
+      "genre": "Fantasy,Adventure,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1090869,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:1620662",
+      "title": "The Champs",
+      "releaseDate": "2026-12-15",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zLttIeKvJdJyacMRMUNknlL3QHW.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1620662,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:331822",
+      "title": "Sunshine Girls",
+      "releaseDate": "2026-12-15",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 331822,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:337372",
+      "title": "Esref Tek",
+      "releaseDate": "2026-12-15",
+      "duration": 0,
+      "genre": "Action & Adventure,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 337372,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:1287520",
+      "title": "November 1963",
+      "releaseDate": "2026-11-20",
+      "duration": 0,
+      "genre": "Crime,Thriller,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "tmdbId": 1287520,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:287296",
+      "title": "Honey",
+      "releaseDate": "2026-11-14",
+      "duration": 0,
+      "genre": "Comedy,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 287296,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:1379486",
+      "title": "Victorian Psycho",
+      "releaseDate": "2026-11-11",
+      "duration": 0,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 1,
+      "tmdbId": 1379486,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:313738",
+      "title": "One of a Kind Romance",
+      "releaseDate": "2026-11-09",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zBTSQ6FA4b3j5kzpHB0gO1y8pf6.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 2,
+      "tmdbId": 313738,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:1458099",
+      "title": "The Only Living Pickpocket in New York",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1458099,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:95350",
+      "title": "Lanterns",
+      "releaseDate": "2026-08-16",
+      "duration": 0,
+      "genre": "Drama,Mystery,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 95350,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
+    {
+      "subjectId": "tmdb:138503",
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "releaseDate": "2025-01-29",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 138503,
+      "source": "tmdb",
+      "firstSeenMs": 1797330328369
+    },
     {
       "subjectId": "tmdb:334517",
       "title": "Oh! My Guard",
