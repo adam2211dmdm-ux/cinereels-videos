@@ -347,6 +347,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241156338561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561176",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "El Qanah",
+      "away": "Al Ittihad Alexandria",
+      "kickoff_cairo": "2026-12-15T20:00:00+02:00",
+      "posted_at": "2026-12-15T18:08:20.747293+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241157550561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
