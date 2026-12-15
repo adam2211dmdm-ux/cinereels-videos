@@ -323,6 +323,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241028700561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561173",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "El Gouna",
+      "away": "Abou Qir Fertilizers",
+      "kickoff_cairo": "2026-12-15T17:00:00+02:00",
+      "posted_at": "2026-12-15T14:54:23.967387+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241142946561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
