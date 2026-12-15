@@ -335,6 +335,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241142946561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561175",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Wadi Degla",
+      "away": "Ceramica Cleopatra",
+      "kickoff_cairo": "2026-12-15T20:00:00+02:00",
+      "posted_at": "2026-12-15T17:53:30.851379+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241156338561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
