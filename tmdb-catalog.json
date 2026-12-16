@@ -1,6 +1,201 @@
 {
-  "updated_at": "2026-12-15T10:25:30.486674+00:00",
+  "updated_at": "2026-12-16T09:37:53.604914+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1147572",
+      "title": "Narnia: The Magician's Nephew",
+      "releaseDate": "2027-02-10",
+      "duration": 0,
+      "genre": "Fantasy,Adventure,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/DuNa7LRXtUKaokpMUYTQX77lE7.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1147572,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:345796",
+      "title": "From the New World",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/urocN1w3RyFZRuKd9TXtGkOIS5s.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 345796,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:279592",
+      "title": "Here We Belong",
+      "releaseDate": "2026-12-15",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fmQXM8iFPp0JmRICcEg3gSTWBLq.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 279592,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1824267",
+      "title": "WWE Raw: John Cena Classic",
+      "releaseDate": "2026-12-14",
+      "duration": 0,
+      "genre": "Action,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7nrFNPsMTVu1WqBUvdAuC6hGVgp.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1824267,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1824565",
+      "title": "As Good As Dead 2",
+      "releaseDate": "2026-12-10",
+      "duration": 0,
+      "genre": "Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vlhN5gYHz9u4VGzDr9jcaZ2Nde7.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1824565,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1461490",
+      "title": "Hershey",
+      "releaseDate": "2026-11-25",
+      "duration": 0,
+      "genre": "Drama,History,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 1,
+      "tmdbId": 1461490,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1760638",
+      "title": "You Can't Leave",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Horror,Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg"
+      },
+      "imdbRatingValue": "9.3",
+      "subjectType": 1,
+      "tmdbId": 1760638,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1437396",
+      "title": "Your Mother Your Mother Your Mother",
+      "releaseDate": "2026-09-25",
+      "duration": 0,
+      "genre": "Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "tmdbId": 1437396,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:1377237",
+      "title": "Runner",
+      "releaseDate": "2026-09-07",
+      "duration": 0,
+      "genre": "Action,Comedy,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 1,
+      "tmdbId": 1377237,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:314054",
+      "title": "Red River",
+      "releaseDate": "2026-07-08",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oD8VpMBVPorNso6y4TEKZBnfn92.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 314054,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:249522",
+      "title": "Beast Games",
+      "releaseDate": "2024-12-19",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 249522,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:76178",
+      "title": "My Next Guest Needs No Introduction with David Letterman",
+      "releaseDate": "2018-01-12",
+      "duration": 0,
+      "genre": "Talk,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 76178,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
+    {
+      "subjectId": "tmdb:46195",
+      "title": "Monogatari",
+      "releaseDate": "2009-07-03",
+      "duration": 0,
+      "genre": "Animation,Comedy,Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 46195,
+      "source": "tmdb",
+      "firstSeenMs": 1797413871339
+    },
     {
       "subjectId": "tmdb:1090869",
       "title": "The Lord of the Rings: The Hunt for Gollum",
