@@ -383,6 +383,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241286574561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561179",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "ENPPI",
+      "away": "Tala'ea El Gaish",
+      "kickoff_cairo": "2026-12-16T20:00:00+02:00",
+      "posted_at": "2026-12-16T18:08:46.709250+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241288536561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
