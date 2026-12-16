@@ -1,6 +1,175 @@
 {
-  "updated_at": "2026-12-16T12:48:28.788148+00:00",
+  "updated_at": "2026-12-16T18:39:20.029129+00:00",
   "movies": [
+    {
+      "subjectId": "1319930206253107928",
+      "title": "Avengers: Doomsday[CAM]",
+      "releaseDate": "2026-12-18",
+      "duration": 9000,
+      "genre": "Action,Adventure,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/15/27465bc5613feb9d3157cf77aeac2e15.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "2017893131471015512",
+      "title": "Do Not Enter",
+      "releaseDate": "2026-03-20",
+      "duration": 5460,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/c8a276344d11e863b36755ca896e25a8.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "5485534681267422072",
+      "title": "Undercover Miss Hong",
+      "releaseDate": "2026-01-17",
+      "duration": 0,
+      "genre": "Comedy,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/10/18d173d4a5018ccd4db4413af95d7574.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "8883372268643042672",
+      "title": "Exclusive Love",
+      "releaseDate": "2025-02-14",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/db905bbf50287eafc838be2005ae90e0.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "6193876839485112616",
+      "title": "The New Gate",
+      "releaseDate": "2024-04-14",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/0cb024a1f18dbdf06e31b243995c25d2.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "8737599253792572504",
+      "title": "Wild Heart",
+      "releaseDate": "2023-09-12",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a42f47c587404050c3682b6929fba520.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "7039455224960273544",
+      "title": "Poong, the Joseon Psychiatrist",
+      "releaseDate": "2022-08-01",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/383d2ff105e70e6d98c1529b988dafde.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "734036526799146336",
+      "title": "Thor: Love and Thunder",
+      "releaseDate": "2022-07-08",
+      "duration": 7080,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/cac973c33d9e086f9b0f6098b916d77d.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "6496026329543492688",
+      "title": "Second Husband",
+      "releaseDate": "2021-08-09",
+      "duration": 0,
+      "genre": "Crime,Drama,Family",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/798e903941e55d7a04621367a19a6754.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "1082782315694146080",
+      "title": "Hazbin Hotel",
+      "releaseDate": "2019-10-28",
+      "duration": 0,
+      "genre": "Animation,Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/27/f622813494174bfb66f7ba6dd0152fe2.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "2452966493315810128",
+      "title": "Prima Donnas",
+      "releaseDate": "2019-08-19",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a293176e50c1667e0e73dc1e2deda0db.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "3968228539425508952",
+      "title": "The Perfect Date",
+      "releaseDate": "2019-04-12",
+      "duration": 5340,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/2c5353809d219d9f9d397b11c72b2269.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "firstSeenMs": 1797446345846
+    },
+    {
+      "subjectId": "2555189463739680080",
+      "title": "Weightlifting Fairy Kim Bok-Joo",
+      "releaseDate": "2016-11-16",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/171ae6d7e472e45933aaedcb4fbc1f20.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797446345846
+    },
     {
       "subjectId": "2016098164780034552",
       "title": "The Perfect Lie",
