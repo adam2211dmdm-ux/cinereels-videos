@@ -359,6 +359,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241157550561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561177",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Al-Mokawloon al-Arab",
+      "away": "Modern Sport",
+      "kickoff_cairo": "2026-12-16T17:00:00+02:00",
+      "posted_at": "2026-12-16T14:54:29.617271+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241271790561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
