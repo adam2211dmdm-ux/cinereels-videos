@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T18:39:20.029129+00:00",
+  "updated_at": "2026-12-17T00:51:46.611234+00:00",
   "movies": [
+    {
+      "subjectId": "7683359582424812208",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "releaseDate": "2021-09-03",
+      "duration": 7920,
+      "genre": "Action,Adventure,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/7349da10c225f27553e796ea5eacd2ef.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "firstSeenMs": 1797468691596
+    },
+    {
+      "subjectId": "5282775126579237656",
+      "title": "Sweet Magnolias",
+      "releaseDate": "2020-05-19",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/02/4c7d073018fe6b3987741c76e7e01d7b.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1797468691596
+    },
     {
       "subjectId": "1319930206253107928",
       "title": "Avengers: Doomsday[CAM]",
