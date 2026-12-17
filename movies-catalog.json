@@ -1,6 +1,279 @@
 {
-  "updated_at": "2026-12-17T06:51:29.984450+00:00",
+  "updated_at": "2026-12-17T12:45:22.803449+00:00",
   "movies": [
+    {
+      "subjectId": "1587957493794228944",
+      "title": "Tantara",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Drama,History",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/16/60ff10d26d0efbe9225beccb9677908f.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "1397218597474291624",
+      "title": "The Blue Road",
+      "releaseDate": "2026-11-20",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/15/bc5a9eb2611a894e691fb687d2830de0.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "4413723422518307176",
+      "title": "The Gospel of Christmas",
+      "releaseDate": "2026-11-11",
+      "duration": 6180,
+      "genre": "Drama,Family,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/24/e7b1ccbdb981c3beb5eeeeeff846a701.jpg"
+      },
+      "imdbRatingValue": "5.4",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "595168660793213280",
+      "title": "Boy, with Caution",
+      "releaseDate": "2026-09-30",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/09/30/bf034d9f2d6c6f5ff3c8d8fb4866a472.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "9134602397040398200",
+      "title": "Ladies First",
+      "releaseDate": "2026-05-22",
+      "duration": 5400,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/17/4a58ed721752bb346539c8ce6d153557.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "676488477432759256",
+      "title": "Raja London Ka | Teaser & Promos",
+      "releaseDate": "2026-05-20",
+      "duration": 0,
+      "genre": "drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/05/21/a3d4f272953556195e269deb2da876ac.jpeg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "2182637197793320168",
+      "title": "A Tale of the Secret Saint",
+      "releaseDate": "2026-04-01",
+      "duration": 0,
+      "genre": "Fantasy,Anime",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/09/29/ee3e4a2e9938035c1c27cdcb64388b63.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "4758450584460611448",
+      "title": "Family Register",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Family,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/25/23bd314d57f9cd0d65409e16f844903c.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "5249570195395493840",
+      "title": "Hunting Jessica Brok",
+      "releaseDate": "2025-09-19",
+      "duration": 8040,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/19/1f0ce3b1f58fa24560c951e3aefecd76.jpg"
+      },
+      "imdbRatingValue": "5.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "7129063773893444816",
+      "title": "Shin's Project",
+      "releaseDate": "2025-09-15",
+      "duration": 0,
+      "genre": "Comedy,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/29/26c1e8cbea3d0dad59986f9d7b4b9ac4.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "8063131070994301648",
+      "title": "My Troublesome Star",
+      "releaseDate": "2025-08-18",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/03/110c7098f89dddd56cd2f670455ac17d.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "9065295450919634632",
+      "title": "Escape from Germany",
+      "releaseDate": "2024-08-02",
+      "duration": 5820,
+      "genre": "Drama,History,War",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3bae792afd57491253c2656ca91bd3e8.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "8211434618298482640",
+      "title": "Unintentional Love Story",
+      "releaseDate": "2023-03-17",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/270a1187d928b7cdb4e03eaccd7f8266.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "6603895017298085200",
+      "title": "Bride's Revenge",
+      "releaseDate": "2023-02-08",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/02/5ca94b0186ad83d0b8a6228993274677.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "9186305287974704160",
+      "title": "The Serpent Queen",
+      "releaseDate": "2022-09-11",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/17/d58a12a03bf0bdaeff6a23e42e327928.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "8183195367241040344",
+      "title": "Life in a Year",
+      "releaseDate": "2020-11-27",
+      "duration": 6420,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/02/15/d70bcd4779d2b119a919f1f345d7962d.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "5161624147772031120",
+      "title": "Twenties",
+      "releaseDate": "2020-03-04",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ebd27aa6dff3940f7bd91f0407418ac6.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "5630787213727335352",
+      "title": "Chilling Adventures of Sabrina",
+      "releaseDate": "2018-10-26",
+      "duration": 0,
+      "genre": "Drama,Fantasy,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2024/03/19/94a0b350373622d509a1548713a3a87e.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "6560732328992588840",
+      "title": "Call Me by Your Name",
+      "releaseDate": "2018-01-19",
+      "duration": 7920,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/4bc7e7fdb1cda9f74b9384478dfdf162.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "9020723252058017576",
+      "title": "xXx: Return of Xander Cage",
+      "releaseDate": "2017-01-20",
+      "duration": 6420,
+      "genre": "Action,Adventure,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/fb3b36a97feebaf2d13417c64122710a.jpg"
+      },
+      "imdbRatingValue": "5.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797511514495
+    },
+    {
+      "subjectId": "669027843824828960",
+      "title": "Man with a Plan",
+      "releaseDate": "2016-10-24",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/5e7307b8339ec5a8d5f3e13a3f726514.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797511514495
+    },
     {
       "subjectId": "8071292426368991544",
       "title": "Monster Next Door",
