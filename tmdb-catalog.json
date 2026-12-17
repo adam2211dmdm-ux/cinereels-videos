@@ -1,6 +1,336 @@
 {
-  "updated_at": "2026-12-16T09:37:53.604914+00:00",
+  "updated_at": "2026-12-17T09:30:17.421954+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1417487",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1417487,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:254364",
+      "title": "True Love in Disguise",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yCzSqgdbywVeSYTkv3Q1frb5jMC.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 254364,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:283220",
+      "title": "Quiztopia",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 283220,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:289729",
+      "title": "Unaccustomed Earth",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 289729,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:297921",
+      "title": "Warriors Brisk in Snow",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 297921,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:305156",
+      "title": "Lust",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4givOVTIWLdTZEYXE93YSkNr040.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 305156,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:320759",
+      "title": "Hide and See!",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 320759,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:341985",
+      "title": "Orouq Al Melh",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tUFAy5HDUztZ098ICRR9RLQu2ZG.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 341985,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:1559982",
+      "title": "Give Me Some Sugah",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 1,
+      "tmdbId": 1559982,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:1760714",
+      "title": "The Faithful Gathering",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1760714,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:1831555",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1831555,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:233970",
+      "title": "The Guangzhou Age",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/p6rvTXBtUjLczZ74yGn6MgT2GJL.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 233970,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:284200",
+      "title": "Liao Zhai",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg"
+      },
+      "imdbRatingValue": "9.3",
+      "subjectType": 2,
+      "tmdbId": 284200,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:1780021",
+      "title": "Another Disaster Holiday",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1780021,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:239384",
+      "title": "Teach Me, Touch Me",
+      "releaseDate": "2026-10-14",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jVoOWQnatkL1Ecj4BKIsr0e5XNC.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 239384,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:1228834",
+      "title": "The Fix",
+      "releaseDate": "2026-09-10",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "tmdbId": 1228834,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:202555",
+      "title": "Daredevil: Born Again",
+      "releaseDate": "2025-03-04",
+      "duration": 0,
+      "genre": "Drama,Action & Adventure,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 202555,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:230003",
+      "title": "The Cage",
+      "releaseDate": "2024-11-08",
+      "duration": 0,
+      "genre": "Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "tmdbId": 230003,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:238108",
+      "title": "Call Me Bae",
+      "releaseDate": "2024-09-06",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 238108,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:209867",
+      "title": "Frieren: Beyond Journey's End",
+      "releaseDate": "2023-09-29",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqM7RBhD.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 209867,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:230246",
+      "title": "The First Order",
+      "releaseDate": "2023-07-19",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/LM1wtCmWKg0NoifRvBCQ9nJBMf.jpg"
+      },
+      "imdbRatingValue": "9.1",
+      "subjectType": 2,
+      "tmdbId": 230246,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
+    {
+      "subjectId": "tmdb:134667",
+      "title": "Reincarnated as a Sword",
+      "releaseDate": "2022-10-05",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 134667,
+      "source": "tmdb",
+      "firstSeenMs": 1797499815556
+    },
     {
       "subjectId": "tmdb:1147572",
       "title": "Narnia: The Magician's Nephew",
