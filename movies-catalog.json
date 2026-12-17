@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-17T00:51:46.611234+00:00",
+  "updated_at": "2026-12-17T06:51:29.984450+00:00",
   "movies": [
+    {
+      "subjectId": "8071292426368991544",
+      "title": "Monster Next Door",
+      "releaseDate": "2024-08-08",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/03/d80e448b79a92ecf4901578996cf7450.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797490276007
+    },
+    {
+      "subjectId": "6106413284729439056",
+      "title": "Abominable and the Invisible City",
+      "releaseDate": "2022-10-05",
+      "duration": 0,
+      "genre": "Animation,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5a59ed04e5ab5d836b289c791419da36.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797490276007
+    },
+    {
+      "subjectId": "4666603141016734384",
+      "title": "Luck",
+      "releaseDate": "2022-08-05",
+      "duration": 6300,
+      "genre": "Animation,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/035256d938719142d491682bb62cd703.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797490276007
+    },
     {
       "subjectId": "7683359582424812208",
       "title": "Shang-Chi and the Legend of the Ten Rings",
