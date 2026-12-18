@@ -395,6 +395,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241288536561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2624765",
+      "league_id": "4720",
+      "league": "دوري أبطال أفريقيا",
+      "home": "Pyramids",
+      "away": "Al-Hilal Omdurman",
+      "kickoff_cairo": "2026-12-18T18:00:00+02:00",
+      "posted_at": "2026-12-18T15:54:22.974967+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241503966561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
