@@ -1,6 +1,261 @@
 {
-  "updated_at": "2026-12-17T09:30:17.421954+00:00",
+  "updated_at": "2026-12-18T09:28:49.768315+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1600653",
+      "title": "The 12 Dates of Christmas",
+      "releaseDate": "2026-12-31",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1600653,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:279405",
+      "title": "Sentencing",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Drama,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/t4OXPn833JqUpmOrin4H7M6WD7s.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 279405,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:296244",
+      "title": "Frisco King",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Crime,Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 296244,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:291074",
+      "title": "ted: the animated series",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 291074,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:340693",
+      "title": "Ferda",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 340693,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:345187",
+      "title": "Sunny Days",
+      "releaseDate": "2026-12-17",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zi6tWSAFXhrcEaFRZ5IhrwAqguc.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 345187,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1213643",
+      "title": "Killing Castro",
+      "releaseDate": "2026-12-11",
+      "duration": 0,
+      "genre": "Drama,History",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "tmdbId": 1213643,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1384528",
+      "title": "O.M: Operation Mole",
+      "releaseDate": "2026-11-19",
+      "duration": 0,
+      "genre": "Crime,Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 1384528,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1505644",
+      "title": "ENE Repeat",
+      "releaseDate": "2026-11-18",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "tmdbId": 1505644,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:326975",
+      "title": "What a Boss Wants",
+      "releaseDate": "2026-11-11",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/1lrHuB1zHomAa4CIbfIrgkmftBA.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 2,
+      "tmdbId": 326975,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1375156",
+      "title": "Udta Teer",
+      "releaseDate": "2026-10-23",
+      "duration": 0,
+      "genre": "Comedy,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 1,
+      "tmdbId": 1375156,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1244523",
+      "title": "Beware Boiúna",
+      "releaseDate": "2026-10-01",
+      "duration": 0,
+      "genre": "Adventure,Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1244523,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:311842",
+      "title": "FX Fighter Kurumi-chan",
+      "releaseDate": "2026-10-01",
+      "duration": 0,
+      "genre": "Animation,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/deXU3vulNCrUHp4EGPbI91hWBDF.jpg"
+      },
+      "imdbRatingValue": "8.7",
+      "subjectType": 2,
+      "tmdbId": 311842,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1124142",
+      "title": "The Rivals of Amziah King",
+      "releaseDate": "2026-08-13",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "tmdbId": 1124142,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1536008",
+      "title": "Confessions of a Shaman",
+      "releaseDate": "2026-08-11",
+      "duration": 0,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/nltwSFWK9B5TdcARFovnOjUG4LK.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 1,
+      "tmdbId": 1536008,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1629051",
+      "title": "Never After Dark",
+      "releaseDate": "2026-06-05",
+      "duration": 0,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mkqCzIeHgnTSyF1fW6Pkq8kfdJE.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "tmdbId": 1629051,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
+    {
+      "subjectId": "tmdb:1272405",
+      "title": "Kungfu (International Cut)",
+      "releaseDate": "2026-02-06",
+      "duration": 0,
+      "genre": "Action,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ceMT5i6aCdkm1cgAamJ6Fn2GTNE.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1272405,
+      "source": "tmdb",
+      "firstSeenMs": 1797586127942
+    },
     {
       "subjectId": "tmdb:1417487",
       "title": "Chor Nikal Ke Bhaga 2",
