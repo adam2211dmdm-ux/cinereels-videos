@@ -407,6 +407,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241503966561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2624763",
+      "league_id": "4720",
+      "league": "دوري أبطال أفريقيا",
+      "home": "Espérance de Tunis",
+      "away": "Atlético Petróleos",
+      "kickoff_cairo": "2026-12-18T21:00:00+02:00",
+      "posted_at": "2026-12-18T18:54:07.647119+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241519392561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
