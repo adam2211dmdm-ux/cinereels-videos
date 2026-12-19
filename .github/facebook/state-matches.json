@@ -419,6 +419,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241519392561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506332",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Sevilla",
+      "away": "Racing de Santander",
+      "kickoff_cairo": "2026-12-19T15:00:00+02:00",
+      "posted_at": "2026-12-19T13:02:07.075675+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241596048561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
