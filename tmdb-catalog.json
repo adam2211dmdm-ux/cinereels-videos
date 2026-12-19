@@ -1,6 +1,246 @@
 {
-  "updated_at": "2026-12-18T09:28:49.768315+00:00",
+  "updated_at": "2026-12-19T09:18:45.325423+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1393964",
+      "title": "After the Silence",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pqSVjArHQgOcWp0fRlARMCsJJV8.jpg"
+      },
+      "imdbRatingValue": "9.8",
+      "subjectType": 1,
+      "tmdbId": 1393964,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:1619544",
+      "title": "Crappy Birthday to You",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 1619544,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:305520",
+      "title": "Living the Dream",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 2,
+      "tmdbId": 305520,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:330808",
+      "title": "Beyond Society",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 330808,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:342511",
+      "title": "Raising the Cannons",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 342511,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:344510",
+      "title": "Million Dollar Secret: Mexico",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 344510,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:346145",
+      "title": "Chasing Shadows",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 346145,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:1822888",
+      "title": "The Chosen: The Three Kings",
+      "releaseDate": "2026-12-14",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1822888,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:1884240",
+      "title": "Doomsday Avengers",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Action,Fantasy,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1884240,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:1434462",
+      "title": "Melcow Pondicherry",
+      "releaseDate": "2026-11-13",
+      "duration": 0,
+      "genre": "Comedy,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1434462,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:675871",
+      "title": "Super Troopers 3",
+      "releaseDate": "2026-08-06",
+      "duration": 0,
+      "genre": "Comedy,Crime,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "tmdbId": 675871,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:253811",
+      "title": "Tougen Anki",
+      "releaseDate": "2025-07-11",
+      "duration": 0,
+      "genre": "Animation,Mystery,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vnasRNhwT5M3OvTAMzYn4i5fQcT.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 253811,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:236356",
+      "title": "Family Matters",
+      "releaseDate": "2024-11-29",
+      "duration": 0,
+      "genre": "Drama,Crime,Comedy,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 236356,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:209504",
+      "title": "Maestro in Blue",
+      "releaseDate": "2022-10-13",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tArsBIPvP90oUmP5fe9o8tNSwOq.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "tmdbId": 209504,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:206484",
+      "title": "Jade Dynasty",
+      "releaseDate": "2022-08-02",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oOy0PskfCQyWwsQVdHyM2PoN9H4.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 206484,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
+    {
+      "subjectId": "tmdb:345777",
+      "title": "Astartes",
+      "releaseDate": "2018-03-26",
+      "duration": 0,
+      "genre": "",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/w9BS77ec2UkeP1QkTDxkEKj2D8D.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 345777,
+      "source": "tmdb",
+      "firstSeenMs": 1797671923859
+    },
     {
       "subjectId": "tmdb:1600653",
       "title": "The 12 Dates of Christmas",
