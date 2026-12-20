@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-19T09:18:45.325423+00:00",
+  "updated_at": "2026-12-20T09:17:16.230947+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:306583",
+      "title": "I Will Always Save You",
+      "releaseDate": "2026-12-19",
+      "duration": 0,
+      "genre": "Drama,Comedy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kFWMoeTYbUtv7gxjrQKuPYCgjLd.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 306583,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
+    {
+      "subjectId": "tmdb:1809742",
+      "title": "KISS: End of The Road - The Documentary",
+      "releaseDate": "2026-11-19",
+      "duration": 0,
+      "genre": "Music,Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/p6BETiQ7u8N9pAoPtKF8e7Pum58.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1809742,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
+    {
+      "subjectId": "tmdb:333101",
+      "title": "Treasure Island",
+      "releaseDate": "2026-10-11",
+      "duration": 0,
+      "genre": "Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xZQ5ABJF1iLjGq9xR4MthpgQEFF.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "tmdbId": 333101,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
+    {
+      "subjectId": "tmdb:305313",
+      "title": "Romelia War Chronicle",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 305313,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
+    {
+      "subjectId": "tmdb:333622",
+      "title": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 333622,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
+    {
+      "subjectId": "tmdb:285899",
+      "title": "A Tale of the Secret Saint",
+      "releaseDate": "2026-10-03",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/1ETsQwBbwtaPN9SeczbQzg2mo0n.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 285899,
+      "source": "tmdb",
+      "firstSeenMs": 1797758234684
+    },
     {
       "subjectId": "tmdb:1393964",
       "title": "After the Silence",
