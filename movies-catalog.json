@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-20T12:43:03.655529+00:00",
+  "updated_at": "2026-12-20T18:43:34.742988+00:00",
   "movies": [
+    {
+      "subjectId": "4848678576125871640",
+      "title": "High School Frenemy",
+      "releaseDate": "2024-10-14",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/71c408ee6555ba1137b582dcb9db8159.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797792207113
+    },
+    {
+      "subjectId": "2356078245935730680",
+      "title": "Pablo Escobar: El Patrón del Mal",
+      "releaseDate": "2021-02-03",
+      "duration": 0,
+      "genre": "Biography,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/e4fd547fb7a133678ab1ebd20f59b41c.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797792207113
+    },
     {
       "subjectId": "1282938340664297496",
       "title": "Kuningi",
