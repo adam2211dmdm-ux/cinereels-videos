@@ -503,6 +503,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241838742561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2506330",
+      "league_id": "4335",
+      "league": "الدوري الإسباني",
+      "home": "Athletic Bilbao",
+      "away": "Real Betis",
+      "kickoff_cairo": "2026-12-21T22:00:00+02:00",
+      "posted_at": "2026-12-21T19:56:05.074599+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241839198561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
