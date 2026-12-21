@@ -1,6 +1,227 @@
 {
-  "updated_at": "2026-12-21T12:53:15.754958+00:00",
+  "updated_at": "2026-12-21T18:42:35.527760+00:00",
   "movies": [
+    {
+      "subjectId": "3718704959911776056",
+      "title": "Give Me Some Sugah",
+      "releaseDate": "2026-12-16",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/16/506adb1919386d48afcc5143b4ced9f7.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "7033606485033488",
+      "title": "Devil May Cry",
+      "releaseDate": "2025-08-14",
+      "duration": 0,
+      "genre": "Animation,Fantasy,Action,Detective,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/08/26/5c0891c76316c1ae4d7ca554d71bcaed.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "370987563190044976",
+      "title": "Leviathan",
+      "releaseDate": "2025-07-10",
+      "duration": 0,
+      "genre": "Anime,Action,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6ec2b517f205d3e0dfe639fb34df992d.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "918824293885248912",
+      "title": "Nightsleeper",
+      "releaseDate": "2024-09-15",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d1a9b740998c61fa62b1045381bb0c93.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "5714865099450501816",
+      "title": "The Persian Version",
+      "releaseDate": "2023-12-05",
+      "duration": 6420,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/b4cd3252fb774bc83032659be873a518.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "2178387103778751824",
+      "title": "Malevolent Spirits: Mononogatari",
+      "releaseDate": "2023-01-09",
+      "duration": 0,
+      "genre": "Anime,Action,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/abb534e8a4fcc7bcaf2dc73c00ffe344.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "9101696431550778800",
+      "title": "Daniel Spellbound",
+      "releaseDate": "2022-10-27",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/258784b00f87dd53e8c126227ce29dc3.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "690151936095570616",
+      "title": "Word of Honor",
+      "releaseDate": "2022-04-21",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d1375d716e1fd5ff682e90878d51b27a.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "5707057800241630808",
+      "title": "Moonfall",
+      "releaseDate": "2022-02-04",
+      "duration": 7800,
+      "genre": "Action,Adventure,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/17f661043392cf292bc80a80e0b8a4f2.jpg"
+      },
+      "imdbRatingValue": "5.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "5918382502728583896",
+      "title": "The Peak of True Martial Arts",
+      "releaseDate": "2021-12-24",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/dbdec963e703b2573d58a89ffa23434b.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "681464144968728528",
+      "title": "Grand Crew",
+      "releaseDate": "2021-12-14",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/10/f550343c98983befe0a59718067608bc.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "3110020858450955872",
+      "title": "Shadow Beauty",
+      "releaseDate": "2021-11-20",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/778bf3bd7c70d733c26519e8f7d69f24.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "3785428134237981360",
+      "title": "Clemency",
+      "releaseDate": "2019-12-27",
+      "duration": 6720,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/6bdc250b0b38d4f64e0c8f561cf6c80b.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "4781107598340833232",
+      "title": "The Crown Princess",
+      "releaseDate": "2018-05-14",
+      "duration": 0,
+      "genre": "Action",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/569b8973531950b268b7453c96c7d761.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "6048566618634994728",
+      "title": "Red Sparrow",
+      "releaseDate": "2018-03-02",
+      "duration": 8400,
+      "genre": "Action,Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/10/05/153e304f1a6e66064e4930d89d694612.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "3970543228297823056",
+      "title": "Rakshasa Street",
+      "releaseDate": "2016-04-28",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/11432e2c6cef33e21672d483b307afb5.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797878542987
+    },
+    {
+      "subjectId": "2746429735214399736",
+      "title": "Bad Sister",
+      "releaseDate": "2016-01-03",
+      "duration": 5220,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/867a6c685bbf876ebcf64277819209fc.jpg"
+      },
+      "imdbRatingValue": "4.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797878542987
+    },
     {
       "subjectId": "7572467429356853624",
       "title": "Melania",
