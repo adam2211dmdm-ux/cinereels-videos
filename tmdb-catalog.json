@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-20T09:17:16.230947+00:00",
+  "updated_at": "2026-12-21T09:40:11.216763+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:306622",
+      "title": "Kiss Me, Remember?",
+      "releaseDate": "2026-12-20",
+      "duration": 0,
+      "genre": "Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tjv6mbzfIHjprIicxFdikyDQNip.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 306622,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:1092934",
+      "title": "Ministry of Love",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "tmdbId": 1092934,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:1692422",
+      "title": "Rain Catcher",
+      "releaseDate": "2026-12-18",
+      "duration": 0,
+      "genre": "Drama,Thriller,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "tmdbId": 1692422,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:1317410",
+      "title": "Tristes Tropiques",
+      "releaseDate": "2026-11-25",
+      "duration": 0,
+      "genre": "Action,Thriller,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AjcHhagb6OVMgWoSi9GgUY9IvB0.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "tmdbId": 1317410,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:283692",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/u7ZpGNdkpqvCiMKjMiK3ghBiJxG.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 283692,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:303060",
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/deFPIrhtwbVp1juu0b5Vi94DVLN.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 303060,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:320377",
+      "title": "TANK CHAIR",
+      "releaseDate": "2026-10-04",
+      "duration": 0,
+      "genre": "Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/d4aAFoLt57BvnRUgdVqj9QDgp7X.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 320377,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:207863",
+      "title": "Mayfair Witches",
+      "releaseDate": "2023-01-08",
+      "duration": 0,
+      "genre": "Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/izvjj53bs0XpMxHNuh80hE31AxA.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 207863,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
+    {
+      "subjectId": "tmdb:126437",
+      "title": "Aoashi",
+      "releaseDate": "2022-04-09",
+      "duration": 0,
+      "genre": "Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 126437,
+      "source": "tmdb",
+      "firstSeenMs": 1797846009390
+    },
     {
       "subjectId": "tmdb:306583",
       "title": "I Will Always Save You",
