@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-21T09:40:11.216763+00:00",
+  "updated_at": "2026-12-22T09:33:41.415040+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1297467",
+      "title": "The Exorcist: Martyrs",
+      "releaseDate": "2027-03-10",
+      "duration": 0,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1297467,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:1145110",
+      "title": "King",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1145110,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:1827575",
+      "title": "Untold: One Giant Upset",
+      "releaseDate": "2026-12-21",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1827575,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:329492",
+      "title": "Gravity of Her",
+      "releaseDate": "2026-12-21",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mxW8VzK9L59uMemfutW3Y05eH1p.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 329492,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:301354",
+      "title": "Sword & Silence",
+      "releaseDate": "2026-11-14",
+      "duration": 0,
+      "genre": "Action & Adventure,War & Politics",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jlHH1OGMrupWfVSeiGkxPabmSYN.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 301354,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:332713",
+      "title": "Extraordinary Attorney Minami",
+      "releaseDate": "2026-10-19",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xnNu56T04JDZRBIDxclpr83s7K.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "tmdbId": 332713,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:313068",
+      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 313068,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:316694",
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 316694,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
+    {
+      "subjectId": "tmdb:336654",
+      "title": "My Girlfriend's Friend",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Animation,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "tmdbId": 336654,
+      "source": "tmdb",
+      "firstSeenMs": 1797932019319
+    },
     {
       "subjectId": "tmdb:306622",
       "title": "Kiss Me, Remember?",
