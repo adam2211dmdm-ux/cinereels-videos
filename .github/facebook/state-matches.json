@@ -515,6 +515,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241839198561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561180",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Abou Qir Fertilizers",
+      "away": "Wadi Degla",
+      "kickoff_cairo": "2026-12-22T17:00:00+02:00",
+      "posted_at": "2026-12-22T14:53:36.099524+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122241923048561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
