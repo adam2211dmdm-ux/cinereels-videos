@@ -1,6 +1,396 @@
 {
-  "updated_at": "2026-12-22T06:56:30.838181+00:00",
+  "updated_at": "2026-12-22T12:50:57.239918+00:00",
   "movies": [
+    {
+      "subjectId": "270378513700646744",
+      "title": "The Chosen: The Three Kings",
+      "releaseDate": "2026-12-14",
+      "duration": 0,
+      "genre": "History",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/21/0a78ed7de7902bc370aaa19e60e49c42.jpeg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "254414336083517912",
+      "title": "Day One",
+      "releaseDate": "2026-03-13",
+      "duration": 0,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/28/dc96e1f050fd2457f1ed64fbbc6894bb.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "344821473518968496",
+      "title": "The Gates",
+      "releaseDate": "2026-03-13",
+      "duration": 5940,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/17/15eb0d5e3a143b2333b50700cfb4a2e9.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "2680199843250947816",
+      "title": "The Heart of Yiwha: Of Love & Vengeance",
+      "releaseDate": "2026-01-12",
+      "duration": 0,
+      "genre": "Action,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d00cab8f8840a8b6e16e00389ed6e059.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "2871104794817708952",
+      "title": "My Rival and Me",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/27/c3e1e8a7e17f747fcad1babe60fe8fa1.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "432356853012649360",
+      "title": "Sidelined 3: End Game",
+      "releaseDate": "2026-01-01",
+      "duration": 5400,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/26/303a290d276490278436ed2ba83c1775.jpeg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "6794187158099226336",
+      "title": "Scooped Up by an S-Rank Adventurer!",
+      "releaseDate": "2025-07-05",
+      "duration": 0,
+      "genre": "Anime,Adventure,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/83d133785cc2736f8803861a96e635c9.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "8987140392206357600",
+      "title": "YAIBA: Samurai Legend",
+      "releaseDate": "2025-04-05",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/f7ed6ac7cd3069810238eb51be6709bb.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "3778894059293524160",
+      "title": "Last Breath",
+      "releaseDate": "2025-02-28",
+      "duration": 5580,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/21/22651f43545234f9046b30727436dde7.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "7350414044593375224",
+      "title": "S.T.A.L.K.E.R.: Shadow of the Zone",
+      "releaseDate": "2024-10-30",
+      "duration": 4260,
+      "genre": "Action,Sci-Fi,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/b645fa300a8ca5780164bc42413ada91.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "3904515304487010792",
+      "title": "Megalopolis",
+      "releaseDate": "2024-09-27",
+      "duration": 8280,
+      "genre": "Drama,Fantasy,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5c8da281f4f7d0f2b38827bba38daa7e.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "5368869971894364440",
+      "title": "Under the Bridge",
+      "releaseDate": "2024-04-17",
+      "duration": 0,
+      "genre": "Biography,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/71f14edc82afd43ea95953eb02833bdb-s.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "2896240810670915784",
+      "title": "LEGO Jurassic Park: The Unofficial Retelling",
+      "releaseDate": "2023-10-10",
+      "duration": 7200,
+      "genre": "Animation,Short,Action",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3a6c8d4cfd5ce6d0b9af772160d1aa5b.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "8789936064183026768",
+      "title": "Jones Plantation",
+      "releaseDate": "2023-08-05",
+      "duration": 6600,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/da8e108a67819fb1aa8f57d97d4c1bb2-s.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "3858126230306308504",
+      "title": "Indiana Jones and the Dial of Destiny",
+      "releaseDate": "2023-06-30",
+      "duration": 9240,
+      "genre": "Action,Adventure,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/da674482b3dec062f70f4d8a1dfec31d.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "7573291296426018568",
+      "title": "Love You Teacher",
+      "releaseDate": "2023-01-02",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1b967b73acf31242172bf64402ddcbe2.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "8158769656837424056",
+      "title": "Isencane Lengane",
+      "releaseDate": "2022-08-04",
+      "duration": 0,
+      "genre": "reailty",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/12/30/cec01aeee52260d860a9ebb4d711dce3.jpeg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "8836066899160121296",
+      "title": "The Oath of Love",
+      "releaseDate": "2022-03-15",
+      "duration": 0,
+      "genre": "Drama,Family,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a6624746318d907a3206d0114d3d7abd.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "5472849900696130328",
+      "title": "Q-Force",
+      "releaseDate": "2021-09-02",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/62e9e914081ff107d33c5dafddae174d.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "162959533181127344",
+      "title": "The SpongeBob Movie: Sponge on the Run",
+      "releaseDate": "2021-03-04",
+      "duration": 5460,
+      "genre": "Animation,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/73af6eb84d74f37972350bf741027271.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "664603424067043576",
+      "title": "The Stylist",
+      "releaseDate": "2021-03-01",
+      "duration": 6300,
+      "genre": "Drama,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c67b46a40e8b352977bcae5c5b01febc.jpg"
+      },
+      "imdbRatingValue": "5.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "2324649043210687256",
+      "title": "Tell Me Your Secrets",
+      "releaseDate": "2021-02-19",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/78c813dbba6eafa3a0fa88e0dcdc01b8.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "7094664863813174184",
+      "title": "The World of My 17",
+      "releaseDate": "2020-04-22",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/86473490acbca6bf96d836bbcefff003.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "6818185985260961744",
+      "title": "High School Prodigies Have It Easy Even in Another World!",
+      "releaseDate": "2019-10-03",
+      "duration": 0,
+      "genre": "Anime,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/502181262be53b3bc0f85e09f8c46820.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "5611871386407944440",
+      "title": "Trevor Noah: Son of Patricia",
+      "releaseDate": "2018-11-20",
+      "duration": 3780,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ef2079ad75a1d5949baa6f50e714393e.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "1341380853477326800",
+      "title": "Ashes of Love",
+      "releaseDate": "2018-08-02",
+      "duration": 0,
+      "genre": "Comedy,Fantasy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/13/34821b9ac77598ca5a52c32618104e07.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "5611396397384746024",
+      "title": "Avengers Grimm: Time Wars",
+      "releaseDate": "2018-05-01",
+      "duration": 5280,
+      "genre": "Action,Adventure,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/64ecaf1c4dcee3ed1106af7d75b87546.jpg"
+      },
+      "imdbRatingValue": "2.6",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "386373640893383760",
+      "title": "Golden Kamuy",
+      "releaseDate": "2018-04-09",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ab467f14f8126e6e1dd6addb3c7af629.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "4143046997001520168",
+      "title": "Not Cinderella's Type",
+      "releaseDate": "2018-02-20",
+      "duration": 5820,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/130be6a422a0e7f003e17344709827cc.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
+    {
+      "subjectId": "3636123758085161208",
+      "title": "White Girl",
+      "releaseDate": "2016-12-01",
+      "duration": 5280,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/606da8ff707c5b220847634b7a70fdb4.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "firstSeenMs": 1797943842340
+    },
     {
       "subjectId": "3747168628379206984",
       "title": "The Last Temptation of Becky",
