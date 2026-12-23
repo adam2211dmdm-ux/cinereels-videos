@@ -1,6 +1,396 @@
 {
-  "updated_at": "2026-12-23T05:37:52.962802+00:00",
+  "updated_at": "2026-12-23T13:28:48.098772+00:00",
   "movies": [
+    {
+      "subjectId": "5535447345543930032",
+      "title": "The Love Lab",
+      "releaseDate": "2026-06-17",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/16/dd734e0e0b95c531fcc5ed9ea88062f8.jpeg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "2606458913016922560",
+      "title": "Vanishing Point",
+      "releaseDate": "2026-05-01",
+      "duration": 8400,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/10/110f56e53513fcfc9b00546cd239a8f6.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "6790632825701157192",
+      "title": "Rebirth",
+      "releaseDate": "2026-04-08",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/07/03f83e28a7ff01c167dc6ce31282071f.jpg"
+      },
+      "imdbRatingValue": "4.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "2086645258548397800",
+      "title": "Waiting for the Out",
+      "releaseDate": "2026-01-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a3d2a61c80d3300a33363dcf5f437cbd.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7118167044579019928",
+      "title": "PREMIÈRE",
+      "releaseDate": "2026-01-03",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/08/f8583d2c9bb3c4c7cb158616558c8a9a.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "1321537374962210120",
+      "title": "Aliens Among Immortals",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Drama,Sci-Fi & Fantasy,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/27/cfb89f5aa49d633f19c07e4a5f53be38.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7838869565160708128",
+      "title": "Hook Your Heart",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/25/d4e3e24b908775eb0bad17d14ecfb2d1.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "3366789361672111696",
+      "title": "The Lost Bus",
+      "releaseDate": "2025-10-03",
+      "duration": 7800,
+      "genre": "Biography,Drama,History",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/16/10e382b945eb16fb593824a7b507de1a.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "3572414928172531680",
+      "title": "Summit of Our Youth",
+      "releaseDate": "2025-08-07",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/25f3e2a56adc8784dd03be7a68165c7e.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "1945995425643643984",
+      "title": "The Golden Voice",
+      "releaseDate": "2025-02-28",
+      "duration": 5160,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/b61d9c3bf931048fb714fad99262f06b.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "8926414174415112088",
+      "title": "Bank Under Siege",
+      "releaseDate": "2024-11-08",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/23/352de4dd47723dfe33c3898d4a437870.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "8937672555008328368",
+      "title": "Pedro Páramo",
+      "releaseDate": "2024-11-06",
+      "duration": 7800,
+      "genre": "Drama,Fantasy,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/23/05f54e86904735d6a9573a659b125cfc.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "4927598556166374480",
+      "title": "Riddle of Fire",
+      "releaseDate": "2024-04-17",
+      "duration": 6900,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/03/cc825e5adb25d53be612375e01a0bce1.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "536644699294159544",
+      "title": "YATAGARASU: The Raven Does Not Choose Its Master",
+      "releaseDate": "2024-04-06",
+      "duration": 0,
+      "genre": "Anime,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/e1f1e5084439bd36853dafa52f5e5964.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7826410248897708424",
+      "title": "Choir",
+      "releaseDate": "2024-01-31",
+      "duration": 0,
+      "genre": "Documentary,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/85685f4d7b725f22bb3573b0e140c4aa.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "4667198559312316232",
+      "title": "The Floor",
+      "releaseDate": "2024-01-02",
+      "duration": 0,
+      "genre": "Game-Show",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/20/0f89c50825aa0ee120eb578ed5ec731e.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "5043272800446860488",
+      "title": "Evilive",
+      "releaseDate": "2023-10-14",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/cd935c89734437556197fed3f3091392.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "5995480258068237016",
+      "title": "DBM",
+      "releaseDate": "2023-06-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/b9b1cdc61cbbb82f490e10bb1a24e01a.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "1767221359022594176",
+      "title": "Waco: The Aftermath",
+      "releaseDate": "2023-04-14",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/04/21/339b9292b38e3d8b70353c4959c7e29b.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "6009581494694494160",
+      "title": "Surfside Girls",
+      "releaseDate": "2022-08-19",
+      "duration": 0,
+      "genre": "Adventure,Family,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/07cab59a00a040dfec6a73c4beaefc60.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7846522160184450088",
+      "title": "The Nameless Days",
+      "releaseDate": "2022-04-01",
+      "duration": 5520,
+      "genre": "Horror,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/13/af821b6a01b4934649c0b5dbf016ba07.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7058270994573970152",
+      "title": "Harmony from the Heart",
+      "releaseDate": "2022-02-12",
+      "duration": 5220,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/9a638820ebec959b54b7ce8f50ccd5ec.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "7852000476869840472",
+      "title": "Gabriel's Rapture",
+      "releaseDate": "2021-11-24",
+      "duration": 6360,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a838700e1b1a028b2d90c8161a01cd38.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "391118858200989648",
+      "title": "Sweet Revenge",
+      "releaseDate": "2021-03-23",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/11/3b3a108b2a47829387be3501b242a320.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "4022273051361430680",
+      "title": "Families of the Mafia",
+      "releaseDate": "2020-04-09",
+      "duration": 0,
+      "genre": "Reality-TV",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/10/4d0680ada8cf9b58ebb7b1294555372a.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "6492805310229922896",
+      "title": "Detective Chinatown",
+      "releaseDate": "2020-01-01",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/989d328e21a06fd26bf143952fb9c9c8.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "3171461348094002216",
+      "title": "Mermaid Down",
+      "releaseDate": "2019-10-15",
+      "duration": 5460,
+      "genre": "Fantasy,Horror,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/aac5eb8a9cd6ee4314ffc457887c6a63.jpg"
+      },
+      "imdbRatingValue": "4.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "6175643267720695384",
+      "title": "Wildlife",
+      "releaseDate": "2019-01-01",
+      "duration": 6300,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/d21f0de3be157c491bfc36d399a911a8.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "1744730646812999632",
+      "title": "McMafia",
+      "releaseDate": "2018-02-26",
+      "duration": 0,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/61e642d81edc8f644783a5199f2d421b.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
+    {
+      "subjectId": "4382161623952310224",
+      "title": "Song of Phoenix",
+      "releaseDate": "2017-04-28",
+      "duration": 0,
+      "genre": "History",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/2378328990be214e2eb037e6446310cd.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798032520271
+    },
     {
       "subjectId": "3588712221305627328",
       "title": "Michael Jackson: The Verdict",
