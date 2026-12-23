@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-22T09:33:41.415040+00:00",
+  "updated_at": "2026-12-23T09:33:45.680679+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1003598",
+      "title": "Avengers: Secret Wars",
+      "releaseDate": "2027-12-15",
+      "duration": 0,
+      "genre": "Science Fiction,Action,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1003598,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:1177369",
+      "title": "The Legend of Zelda",
+      "releaseDate": "2027-04-28",
+      "duration": 0,
+      "genre": "Action,Adventure,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1177369,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:1440769",
+      "title": "The Beekeeper 2",
+      "releaseDate": "2027-01-13",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1440769,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:331137",
+      "title": "The Secret Diary of Adrian Mole Aged 13¾",
+      "releaseDate": "2026-12-22",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/rbTCNqVgjANoFfsDjDawEwewfJO.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 331137,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:1649403",
+      "title": "George Michael: The Faith Tour",
+      "releaseDate": "2026-11-04",
+      "duration": 0,
+      "genre": "Music,Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 1,
+      "tmdbId": 1649403,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:312850",
+      "title": "Nia Liston: The Merciless Maiden",
+      "releaseDate": "2026-10-06",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 312850,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:316891",
+      "title": "The Cold Sato-san Is Only Sweet to Me",
+      "releaseDate": "2026-10-06",
+      "duration": 0,
+      "genre": "Animation,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eInC49veg0lHg13BaBiKmQiPk6U.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 316891,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
+    {
+      "subjectId": "tmdb:82596",
+      "title": "Emily in Paris",
+      "releaseDate": "2020-10-02",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 82596,
+      "source": "tmdb",
+      "firstSeenMs": 1798018423993
+    },
     {
       "subjectId": "tmdb:1297467",
       "title": "The Exorcist: Martyrs",
