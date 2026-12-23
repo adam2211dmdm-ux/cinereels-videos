@@ -563,6 +563,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242046078561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561185",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Zamalek",
+      "away": "Tala'ea El Gaish",
+      "kickoff_cairo": "2026-12-23T20:00:00+02:00",
+      "posted_at": "2026-12-23T17:52:57.756086+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242061612561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
