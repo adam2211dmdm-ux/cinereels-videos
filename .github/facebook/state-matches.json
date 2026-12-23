@@ -551,6 +551,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122241935492561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561184",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Al Masry",
+      "away": "El Gouna",
+      "kickoff_cairo": "2026-12-23T17:00:00+02:00",
+      "posted_at": "2026-12-23T14:53:55.687224+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242046078561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
