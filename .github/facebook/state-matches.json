@@ -611,6 +611,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242163870561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561188",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Petrojet",
+      "away": "Modern Sport",
+      "kickoff_cairo": "2026-12-24T20:00:00+02:00",
+      "posted_at": "2026-12-24T18:03:30.199489+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242164632561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
