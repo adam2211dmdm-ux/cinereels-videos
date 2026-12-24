@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-24T13:36:35.905142+00:00",
+  "updated_at": "2026-12-24T22:39:25.265560+00:00",
   "movies": [
+    {
+      "subjectId": "4516041525394032464",
+      "title": "I LOVE YOU SINCE 1892",
+      "releaseDate": "2025-09-05",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/09/05/f27cc8ba21df047ad422284ca2fe16ff.jpeg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "5834053426916771896",
+      "title": "The Lazarus Project",
+      "releaseDate": "2023-06-04",
+      "duration": 0,
+      "genre": "Action,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/18291bff9c5fa479d5e6b143eab90890.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "6860761824267517904",
+      "title": "The Warp Effect",
+      "releaseDate": "2022-12-12",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4434e1821f548ac0a4e9817aaa6cc69d.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "1097843820034753464",
+      "title": "The Summer I Turned Pretty",
+      "releaseDate": "2022-06-17",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2024/03/19/053e491d1ed19efd5e012a1954852bee.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "4976703153484747944",
+      "title": "PAW Patrol Mighty Pups Rescues! - PAW Patrol and Nick Jr",
+      "releaseDate": "2022-03-21",
+      "duration": 0,
+      "genre": "Animation,Family,Cartoon",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/04/12/d020511e6b0b0c1ef243408296754553.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "4873167462814077984",
+      "title": "Alice in Borderland",
+      "releaseDate": "2020-12-10",
+      "duration": 0,
+      "genre": "Action,Drama,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/22/7fb477e810e571b744aa7d26999d81fb.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798151957884
+    },
+    {
+      "subjectId": "5663745836052799496",
+      "title": "Us",
+      "releaseDate": "2019-03-22",
+      "duration": 6960,
+      "genre": "Horror,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/8670d0e46b34dd9edfc7af2bfaf6f9f8.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798151957884
+    },
     {
       "subjectId": "8831121655025094952",
       "title": "Jimmy",
