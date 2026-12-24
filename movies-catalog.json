@@ -1,6 +1,331 @@
 {
-  "updated_at": "2026-12-23T22:45:15.571517+00:00",
+  "updated_at": "2026-12-24T05:40:35.386965+00:00",
   "movies": [
+    {
+      "subjectId": "6834255657475494808",
+      "title": "Club Kid",
+      "releaseDate": "2026-11-20",
+      "duration": 7260,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/22/547e3e96a9f9f522c2923a57de55cca8.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "7920101970088969040",
+      "title": "Breeder",
+      "releaseDate": "2026-10-28",
+      "duration": 5880,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/17/239554840202b55e4b054b13aaffdd97.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "2328380572537608888",
+      "title": "Holiday Touchdown: A Bears Love Story",
+      "releaseDate": "2026-10-17",
+      "duration": 4980,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/22/a3525c23fa8eb98fb73f962ae21be525.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "6472717056159924576",
+      "title": "Part🎬2 Be👠auty in Blac🖤k",
+      "releaseDate": "2026-08-27",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/09/28/65bb7a88f9b24a1408ae197ada6be813.jpeg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "3732387158053874576",
+      "title": "My Summer of You",
+      "releaseDate": "2026-06-24",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/11/cd320ea608fa904fcb1fe011edbcefa0.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "6196353868994330760",
+      "title": "Jahannum Ba'raasta Jannat",
+      "releaseDate": "2026-03-31",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/31/cd7b2022cce9bc1b5defe8126d3a8f60.jpeg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "6271970311588430056",
+      "title": "In the Blink of an Eye",
+      "releaseDate": "2026-02-27",
+      "duration": 5640,
+      "genre": "Drama,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/56d42df9a68e5b597f42c5dd573658c1.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "8224742870280980264",
+      "title": "Outlast: The Jungle",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/08/233dd19803998442a9e7d2aa5c3b5e31.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "399806649327861712",
+      "title": "Night of the Tommyknockers",
+      "releaseDate": "2025-07-09",
+      "duration": 5160,
+      "genre": "Drama,Horror,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/14b657190fc6a06722411ddd4d6b711c.jpg"
+      },
+      "imdbRatingValue": "5.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "7981970074729171736",
+      "title": "Smoke",
+      "releaseDate": "2025-06-27",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/23/25d131495e6646d06f1d916b5e737a9d.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "2805896723355289768",
+      "title": "Counterstrike",
+      "releaseDate": "2025-02-28",
+      "duration": 5040,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/cbb3e6e7a943ef808723e98c000e8f70.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "8989112970290627032",
+      "title": "Jack & Joker",
+      "releaseDate": "2024-09-09",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/03/3f434c171c98e2464121f4099ff87ac4.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "3901233336366285912",
+      "title": "This Love Doesn't Have Long Beans",
+      "releaseDate": "2024-07-05",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/14/f7b3357047461036a892d490e20a74a4.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "7926635800757162120",
+      "title": "Judge Me Not",
+      "releaseDate": "2023-05-25",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/07/12/ad5ce79067877301b8bcb1842689cc7e.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "4391194399737291312",
+      "title": "Oasis",
+      "releaseDate": "2023-03-06",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/03/23/4ba2024af37ee4623c2a2bb0f7200f3b.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "305585982512975448",
+      "title": "Dog",
+      "releaseDate": "2022-02-18",
+      "duration": 6060,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2198fe7d6a98b7bb36f628e685ca4a86.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "6831498518252139120",
+      "title": "Physical Therapy",
+      "releaseDate": "2022-01-23",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a97b86a2190c23384675787ca164b277.jpg"
+      },
+      "imdbRatingValue": "5.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "5131899307792157832",
+      "title": "Now, We Are Breaking Up",
+      "releaseDate": "2021-11-12",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/90a195fe08e6af7f518a21068d5923f8.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "255521258140486792",
+      "title": "Jirisan",
+      "releaseDate": "2021-10-23",
+      "duration": 0,
+      "genre": "Action,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/12/01/4166706f332f2eea189d21a6a8e914c1.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "1005765982197009072",
+      "title": "Black Widow",
+      "releaseDate": "2021-07-09",
+      "duration": 8040,
+      "genre": "Action,Adventure,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/6368a6ab82ea9890f7366a1170d03c4f.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "8812143725162939008",
+      "title": "Oxygen",
+      "releaseDate": "2020-09-12",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c00b306b369dffece7a348bfbdd581c7.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "6974369412963286992",
+      "title": "Woman of 9.9 Billion",
+      "releaseDate": "2019-12-04",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/01/96eae861035313af6ba54472008697c5.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "1662021808758867024",
+      "title": "Graceful Family",
+      "releaseDate": "2019-08-21",
+      "duration": 0,
+      "genre": "Drama,Mystery,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/8fff670cc0c1ac68edc4785122e3608c.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "7121017051195817936",
+      "title": "Room Mate",
+      "releaseDate": "2017-04-12",
+      "duration": 0,
+      "genre": "Anime,Short",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/d474325c7196b31f9d98a249902a4e3e.jpg"
+      },
+      "imdbRatingValue": "4.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
+    {
+      "subjectId": "3980429212221064272",
+      "title": "Bull",
+      "releaseDate": "2016-09-20",
+      "duration": 0,
+      "genre": "Comedy,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ff0cf691db990b340762df690da912f3.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798090827714
+    },
     {
       "subjectId": "3038686992709075256",
       "title": "Carry on Jatta 4",
