@@ -587,6 +587,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242062626561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561187",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Al Ittihad Alexandria",
+      "away": "ZED",
+      "kickoff_cairo": "2026-12-24T17:00:00+02:00",
+      "posted_at": "2026-12-24T14:54:15.762955+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242149476561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
