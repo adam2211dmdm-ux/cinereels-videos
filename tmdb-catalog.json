@@ -1,6 +1,306 @@
 {
-  "updated_at": "2026-12-23T09:33:45.680679+00:00",
+  "updated_at": "2026-12-24T15:57:11.261584+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1540936",
+      "title": "Anything but Ghosts",
+      "releaseDate": "2027-05-05",
+      "duration": 0,
+      "genre": "Horror,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ill90rr3SaA27xZBwHvFLeLMzSa.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1540936,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1395907",
+      "title": "Adhure Hum Adhure Tum",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1395907,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:294484",
+      "title": "Us in Wonderland",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 294484,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:297430",
+      "title": "Purple Dahlia",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/26EALpY7vBaaboL9YE9HMopp5LE.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 297430,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:324975",
+      "title": "One's Way Home",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zy5rR4BBR7UKQB17fk4UKDFWOVd.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 324975,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:345315",
+      "title": "Decade of Devotion",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/15jCjkDbHOj83SnfgzI7xyQCuME.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 2,
+      "tmdbId": 345315,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:346519",
+      "title": "All I Hear Is You",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7KiZDjBHRVprYudVlrvtFbOqd9s.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 346519,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1620334",
+      "title": "Revenge",
+      "releaseDate": "2026-12-23",
+      "duration": 0,
+      "genre": "Comedy,Thriller,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 1,
+      "tmdbId": 1620334,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:342075",
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "releaseDate": "2026-12-23",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 342075,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:346619",
+      "title": "The Three-Body Problem: Parallel Realms",
+      "releaseDate": "2026-12-23",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 346619,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1704200",
+      "title": "Hail Mary",
+      "releaseDate": "2026-11-26",
+      "duration": 0,
+      "genre": "Thriller,Crime,Mystery,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1704200,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1772549",
+      "title": "Pehla Pyaar Doosri Baar",
+      "releaseDate": "2026-10-23",
+      "duration": 0,
+      "genre": "Romance,Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "tmdbId": 1772549,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1487852",
+      "title": "March of the Jaguars",
+      "releaseDate": "2026-10-16",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vnoQL5i7p7IV3G7vkysuVRK0ndn.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1487852,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:321518",
+      "title": "The World's Strongest Witch",
+      "releaseDate": "2026-10-07",
+      "duration": 0,
+      "genre": "Animation,Comedy,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "tmdbId": 321518,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1418428",
+      "title": "The Assassin(s)",
+      "releaseDate": "2026-09-23",
+      "duration": 0,
+      "genre": "Drama,Crime,Thriller,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vxLkqJHsFmrnOg78KoTvwxXDTKo.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "tmdbId": 1418428,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:1742458",
+      "title": "Confinement",
+      "releaseDate": "2026-09-01",
+      "duration": 0,
+      "genre": "Thriller,Horror",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "tmdbId": 1742458,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:136342",
+      "title": "Disney Twisted-Wonderland: The Animation",
+      "releaseDate": "2025-10-29",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "tmdbId": 136342,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:108545",
+      "title": "3 Body Problem",
+      "releaseDate": "2024-03-21",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Mystery,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "tmdbId": 108545,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:206630",
+      "title": "Sasaki and Peeps",
+      "releaseDate": "2024-01-05",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kVp4PsyB8V839mGQjkn6kevBwKV.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "tmdbId": 206630,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
+    {
+      "subjectId": "tmdb:344113",
+      "title": "Obsession",
+      "releaseDate": "",
+      "duration": 0,
+      "genre": "Drama,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lJmiFiSllY9G3jJSZfkojJhzzkX.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 344113,
+      "source": "tmdb",
+      "firstSeenMs": 1798127829683
+    },
     {
       "subjectId": "tmdb:1003598",
       "title": "Avengers: Secret Wars",
