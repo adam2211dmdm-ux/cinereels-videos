@@ -1,6 +1,474 @@
 {
-  "updated_at": "2026-12-25T05:29:31.846126+00:00",
+  "updated_at": "2026-12-25T13:27:30.666167+00:00",
   "movies": [
+    {
+      "subjectId": "1271033626548915336",
+      "title": "Damru",
+      "releaseDate": "2026-10-23",
+      "duration": 9600,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/28/1164de6ad3c34d64f09b160dc8ddc621.jpg"
+      },
+      "imdbRatingValue": "9.4",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "2426347342040287944",
+      "title": "SPG: O Filme",
+      "releaseDate": "2026-09-11",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/11/18/a92dab8f13725e67ef83ace5e9f02d50.jpg"
+      },
+      "imdbRatingValue": "9.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "5558775175870567480",
+      "title": "The Raja Saab",
+      "releaseDate": "2026-01-09",
+      "duration": 11400,
+      "genre": "Action,Comedy,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/24/5cb3c3f9f0ab841bf596ed88b265b014.jpg"
+      },
+      "imdbRatingValue": "3.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "174145851202454392",
+      "title": "Tune in to the Midnight Heart",
+      "releaseDate": "2026-01-06",
+      "duration": 0,
+      "genre": "Anime,Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/06/73a8311e01995f069de7359acd1972e4.jpeg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "253018596266361032",
+      "title": "Frontier Crucible",
+      "releaseDate": "2025-12-05",
+      "duration": 7440,
+      "genre": "Drama,Thriller,Western",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/12/04/5cf771b32faefed563e5ada02ba39f59.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "2058828877085951824",
+      "title": "Tatsuki Fujimoto 17-26",
+      "releaseDate": "2025-11-07",
+      "duration": 0,
+      "genre": "Anime,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5e184dd09d83e65c3288ed38eac868eb.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "7115776766429874696",
+      "title": "Robin Hood",
+      "releaseDate": "2025-11-02",
+      "duration": 0,
+      "genre": "Action,Adventure,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/31/876f5a04da57b258fb879722cfe6694e.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "6618074216170684472",
+      "title": "Fighting of Us",
+      "releaseDate": "2025-07-30",
+      "duration": 5460,
+      "genre": "Horror,Sci-Fi,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/7a3438966e5e664f78371130c61f5442.jpg"
+      },
+      "imdbRatingValue": "2.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "8797954740744339648",
+      "title": "Fermat Kitchen",
+      "releaseDate": "2025-07-05",
+      "duration": 0,
+      "genre": "Anime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2a6a7bd2a0b2ee3b4e08a6221c090731.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "6054079882395533800",
+      "title": "A Wesley South African Christmas",
+      "releaseDate": "2024-11-21",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/47a4e85c409d6c0957f78a52d7147ba1.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "5028942192165929808",
+      "title": "I Will Never Leave You Alone",
+      "releaseDate": "2024-10-18",
+      "duration": 5760,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/10/24/144dd86fabc0644b4919e113cf45d751.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "51439532666930256",
+      "title": "Salem's Lot",
+      "releaseDate": "2024-10-03",
+      "duration": 6840,
+      "genre": "Horror,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5a30bdf9d06e6618d0737b2cf626bd6f.jpg"
+      },
+      "imdbRatingValue": "5.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "8972122298710984000",
+      "title": "Amber Alert",
+      "releaseDate": "2024-09-27",
+      "duration": 5400,
+      "genre": "Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4ca27dc1c6911a48d0ec1cbbeae27e08.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "3881138758493897776",
+      "title": "Damaged",
+      "releaseDate": "2024-08-26",
+      "duration": 5820,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1384c24237fe94a5b90ff626931a7455.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "8754379232530287288",
+      "title": "Fancy Dance",
+      "releaseDate": "2024-06-28",
+      "duration": 5400,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/67b7cd386ae1328d7c62f46bf5385c43.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "8886451194869204048",
+      "title": "Ariel - The Little Mermaid",
+      "releaseDate": "2024-06-27",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5d247b076c6486b7d37253acf48b6226.jpg"
+      },
+      "imdbRatingValue": "3.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "179609966578387296",
+      "title": "Dinner with the Parents",
+      "releaseDate": "2024-04-18",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3d37d586992c2acc0298f2a6360a17f1.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "743366837517386152",
+      "title": "My Precious",
+      "releaseDate": "2024-03-21",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/dec7db5c6145bde98f487d117a57ff9b.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "6881217092419733728",
+      "title": "How I Learned to Fly",
+      "releaseDate": "2024-02-20",
+      "duration": 6240,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/20/6898f643bf93055448a6fe888090e967.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "1041128142309605328",
+      "title": "Daddy Daughter Trip",
+      "releaseDate": "2023-12-05",
+      "duration": 6000,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/f5dd818bb0f75e5a4db1ecb009274d8d.jpg"
+      },
+      "imdbRatingValue": "4.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "5854365546493403032",
+      "title": "BABY born",
+      "releaseDate": "2023-08-26",
+      "duration": 0,
+      "genre": "Family,kids",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/15/5b2c75f04d44c3d16f9a602818a53c42.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "4108850246199952464",
+      "title": "The Legendary Hero Is Dead!",
+      "releaseDate": "2023-04-07",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/26ce402f0493a35f3655b2599c78ddf5.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "7459155673713377600",
+      "title": "Murder Mystery 2",
+      "releaseDate": "2023-03-31",
+      "duration": 5340,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/7beb05e5b790e4d32fb83548230abe36.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "2955738402601272720",
+      "title": "Purani Haveli",
+      "releaseDate": "2023-03-08",
+      "duration": 0,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6349a7405d877f6f2c292cf40eaf360c.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "8959778329700222832",
+      "title": "Devil's Peak",
+      "releaseDate": "2023-02-24",
+      "duration": 5820,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/01/00c9fef7a992ad0ba75ed91bb3d21856-s.jpg"
+      },
+      "imdbRatingValue": "5.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "5661419681765279904",
+      "title": "The Interest of Love",
+      "releaseDate": "2022-12-21",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ee4fc5ea6c0a1049f1566164c6f916f4.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "4472511941654758280",
+      "title": "The Deep End",
+      "releaseDate": "2022-05-18",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/15ef5ec4e89b3ff23c61e7a5c7ca83d9.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "3105907664371565832",
+      "title": "Who Rules the World",
+      "releaseDate": "2022-05-10",
+      "duration": 0,
+      "genre": "Action,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a67eb7dd64ec8139211bf19dda5d58a4.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "4284254569527397040",
+      "title": "Soulmate(s)",
+      "releaseDate": "2021-11-12",
+      "duration": 5520,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/d758e407d87258866500b3048023ab6d.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "3778229848506778448",
+      "title": "Forward Forever",
+      "releaseDate": "2020-01-20",
+      "duration": 0,
+      "genre": "Action,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ce7f7a92f5774c3576d9feb403090996.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "2489413985221632008",
+      "title": "Fractured",
+      "releaseDate": "2019-10-11",
+      "duration": 5940,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ad00c404793ae8fba0d7e06abb6eed8d.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "7013644685566954928",
+      "title": "Nailed It!",
+      "releaseDate": "2018-03-09",
+      "duration": 0,
+      "genre": "Game-Show,Reality-TV",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/3de99a405650e19efad1e19147a1c75f.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "4858556600937861112",
+      "title": "Dave Chappelle: The Bird Revelation",
+      "releaseDate": "2017-12-31",
+      "duration": 14400,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/78ed9429bcb9b6ad68214e5abd798b4e.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "7141768683902616912",
+      "title": "Criminal Confessions",
+      "releaseDate": "2017-10-01",
+      "duration": 0,
+      "genre": "Documentary,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/13/fe304bc6f029cca7c958e4c44751653e.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "538423454631084576",
+      "title": "You Get Me",
+      "releaseDate": "2017-06-23",
+      "duration": 5340,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/f8a6b064a7d58094b758c07ffb8975fe.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
+    {
+      "subjectId": "1754771402030203944",
+      "title": "Daylight's End",
+      "releaseDate": "2016-09-23",
+      "duration": 6300,
+      "genre": "Action,Fantasy,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/de6f3d8cd97950916bbcf33036e45958.jpg"
+      },
+      "imdbRatingValue": "5.4",
+      "subjectType": 1,
+      "firstSeenMs": 1798205241174
+    },
     {
       "subjectId": "3410163139030274272",
       "title": "The Internship",
