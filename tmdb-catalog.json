@@ -1,6 +1,231 @@
 {
-  "updated_at": "2026-12-24T15:57:11.261584+00:00",
+  "updated_at": "2026-12-25T16:00:07.129553+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1579433",
+      "title": "Mission: Cross 2",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Action,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1579433,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:302986",
+      "title": "On Your Ground",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 302986,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:346330",
+      "title": "The Big Laugh Show",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Reality,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eCcdTJlf3mEi52FSXv3oM7xvHOd.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 346330,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:346893",
+      "title": "GROTESQQQUE",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Animation,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 346893,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1395627",
+      "title": "Vrushakarma",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Mystery,Thriller,Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7G1GaDcuznElF1VgC9GnHH9imiH.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 1,
+      "tmdbId": 1395627,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1179380",
+      "title": "Cosmic Samson",
+      "releaseDate": "2026-11-27",
+      "duration": 0,
+      "genre": "Science Fiction,Fantasy,Comedy,Action",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1179380,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1322273",
+      "title": "A STAR IN THE SKY",
+      "releaseDate": "2026-11-20",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/ti8K4PFdvjqPNaBYHP5xbNsvg2d.jpg"
+      },
+      "imdbRatingValue": "9.3",
+      "subjectType": 1,
+      "tmdbId": 1322273,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1805816",
+      "title": "Lambodhara 2.0",
+      "releaseDate": "2026-11-13",
+      "duration": 0,
+      "genre": "Drama,Science Fiction,Thriller,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/2Ez13KUWfiaAQ4UFLglaj75GSlI.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1805816,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1313587",
+      "title": "GROTESQQQUE",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Animation,Science Fiction,Action,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1313587,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1475799",
+      "title": "Haiwaan",
+      "releaseDate": "2026-09-11",
+      "duration": 0,
+      "genre": "Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "tmdbId": 1475799,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:1182935",
+      "title": "The Unknown",
+      "releaseDate": "2026-08-26",
+      "duration": 0,
+      "genre": "Drama,Thriller,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4DHsv1kGRxKUwYLLtrkAFzxGgh0.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "tmdbId": 1182935,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:278272",
+      "title": "Cirak",
+      "releaseDate": "2024-11-27",
+      "duration": 0,
+      "genre": "Action & Adventure,Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 278272,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:196322",
+      "title": "Dark Matter",
+      "releaseDate": "2024-05-07",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 196322,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:95479",
+      "title": "JUJUTSU KAISEN",
+      "releaseDate": "2020-10-03",
+      "duration": 0,
+      "genre": "Animation,Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg"
+      },
+      "imdbRatingValue": "8.6",
+      "subjectType": 2,
+      "tmdbId": 95479,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
+    {
+      "subjectId": "tmdb:108255",
+      "title": "All Creatures Great & Small",
+      "releaseDate": "2020-09-01",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 108255,
+      "source": "tmdb",
+      "firstSeenMs": 1798214405666
+    },
     {
       "subjectId": "tmdb:1540936",
       "title": "Anything but Ghosts",
