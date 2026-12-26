@@ -647,6 +647,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242359086561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2494163",
+      "league_id": "4328",
+      "league": "الدوري الإنجليزي",
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff_cairo": "2026-12-26T17:00:00+02:00",
+      "posted_at": "2026-12-26T14:59:58.216535+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242359554561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
