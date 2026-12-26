@@ -1,6 +1,240 @@
 {
-  "updated_at": "2026-12-25T22:39:56.881550+00:00",
+  "updated_at": "2026-12-26T05:26:45.266613+00:00",
   "movies": [
+    {
+      "subjectId": "820672628724746184",
+      "title": "Lingam",
+      "releaseDate": "2026-06-26",
+      "duration": 0,
+      "genre": "Crime,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/26/0297a124524a7b9666998265b26f11b7.jpeg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "4646031457239058824",
+      "title": "Cash Queens",
+      "releaseDate": "2026-02-05",
+      "duration": 0,
+      "genre": "Comedy,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/06/d1700c83deb2fd1d02b7eeb8299ae621.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "4982975932282590536",
+      "title": "Sugar",
+      "releaseDate": "2026-02-04",
+      "duration": 6360,
+      "genre": "Biography,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/11/1d50c7aab0cd6e1b5a9d0c27c32280c9.jpg"
+      },
+      "imdbRatingValue": "5.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "8330445383763738768",
+      "title": "Man vs Baby",
+      "releaseDate": "2025-12-11",
+      "duration": 0,
+      "genre": "Comedy,Family",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/08/18/fe46bdc1c5d40bba7267fdce1ff4f549.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "3349341353384755720",
+      "title": "Goddess Bless You from Death",
+      "releaseDate": "2025-10-31",
+      "duration": 0,
+      "genre": "Drama,Fantasy,Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ba011006e556d409c0c684bcb2436153.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "3625204120488920408",
+      "title": "Citadel: Honey Bunny",
+      "releaseDate": "2024-11-07",
+      "duration": 0,
+      "genre": "Action,Drama,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/18/ab9c47714cf2dfea887111b333583910.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "933690384193144664",
+      "title": "Falling for a Superstar",
+      "releaseDate": "2024-09-30",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ccd33d8d871e90d9d5251c8ed7a073c8.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "5142248738013987664",
+      "title": "Orphan Black: Echoes",
+      "releaseDate": "2024-06-23",
+      "duration": 0,
+      "genre": "Drama,Mystery,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/20fba01bb432217c15ac4f6928538dd9.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "8937934764372279504",
+      "title": "Kevin Hart: The Kennedy Center Mark Twain Prize for American Humor",
+      "releaseDate": "2024-05-11",
+      "duration": 4740,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/49b2e8d999773e24df55573fcc194c1e.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "3042900661106032592",
+      "title": "Northern Shade",
+      "releaseDate": "2023-11-26",
+      "duration": 5700,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2129e89b656ae8892d0e7dd8968b9f08-s.jpg"
+      },
+      "imdbRatingValue": "4.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "5911184012986437288",
+      "title": "Guns of Eden",
+      "releaseDate": "2022-01-01",
+      "duration": 5460,
+      "genre": "Action",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ed518b98d897c00b691c787f898a06df.jpg"
+      },
+      "imdbRatingValue": "3.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "7564972083823135896",
+      "title": "Teenage Euthanasia",
+      "releaseDate": "2021-09-06",
+      "duration": 0,
+      "genre": "Animation,Comedy,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6bfa533f4bee561bc04dde6eb4fc5f23.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "489089781473985800",
+      "title": "iCarly",
+      "releaseDate": "2021-06-12",
+      "duration": 0,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6c0d0e245aea6e5b12f383f9eff44d91.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "3780678241858505504",
+      "title": "All Day and a Night",
+      "releaseDate": "2020-05-01",
+      "duration": 7260,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ecf77ff6baaf10d58b53f67eab91e4b5.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "9006570366302601168",
+      "title": "Sword Dynasty",
+      "releaseDate": "2019-12-06",
+      "duration": 0,
+      "genre": "Action,Adventure,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ba183ce241664bb477bc479ab9d844a8.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "5011865019944945720",
+      "title": "Banana Fish",
+      "releaseDate": "2018-07-04",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3b49e9c1e59ee5fba2dfe0040a69cbeb.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "2015589518782387232",
+      "title": "Riviera",
+      "releaseDate": "2017-06-15",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/7489a7839c51fbff8f207832e75d9cac.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
+    {
+      "subjectId": "5321369404200861928",
+      "title": "Undefeated Bahamut Chronicle",
+      "releaseDate": "2016-01-11",
+      "duration": 0,
+      "genre": "Anime,Action,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/c797b127d52e09eaa6090f9dbe60e8e7.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798262792890
+    },
     {
       "subjectId": "7340560427543577152",
       "title": "Be Passionately in Love",
