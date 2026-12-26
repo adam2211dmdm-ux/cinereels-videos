@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-25T16:00:07.129553+00:00",
+  "updated_at": "2026-12-26T15:20:11.057199+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:327266",
+      "title": "NewBorn",
+      "releaseDate": "2026-12-26",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3i3u7KotfUXhWYGzJvauAKryFw.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 327266,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:333482",
+      "title": "Love Warriors",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/5x9XjwXRQsbW1LlSER3mcjlNrQv.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 333482,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:334919",
+      "title": "Call the Midwife: Sisters in Arms",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Drama,War & Politics",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "tmdbId": 334919,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:346567",
+      "title": "What the Heart Wants",
+      "releaseDate": "2026-12-24",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fOzrxUUfcng8E4qG1TN8B1lleaa.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 346567,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:1202167",
+      "title": "Nakhrewaalii",
+      "releaseDate": "2026-10-30",
+      "duration": 0,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1202167,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:295420",
+      "title": "The Vermilion Mask",
+      "releaseDate": "2026-10-10",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jIQ8cnTs7sCMzEfBviyyD4eXMiY.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 295420,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:335790",
+      "title": "I'm Dating a Dark Summoner",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "tmdbId": 335790,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:254514",
+      "title": "Harry Potter: Wizards of Baking",
+      "releaseDate": "2024-11-14",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yHBttKi9pU9A1FdAKL1CMACBzIp.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "tmdbId": 254514,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
+    {
+      "subjectId": "tmdb:200777",
+      "title": "The Iceblade Sorcerer Shall Rule the World",
+      "releaseDate": "2023-01-06",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 200777,
+      "source": "tmdb",
+      "firstSeenMs": 1798298408821
+    },
     {
       "subjectId": "tmdb:1579433",
       "title": "Mission: Cross 2",
