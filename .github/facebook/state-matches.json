@@ -659,6 +659,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242359554561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561191",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "ENPPI",
+      "away": "National Bank of Egypt",
+      "kickoff_cairo": "2026-12-27T17:00:00+02:00",
+      "posted_at": "2026-12-27T14:54:29.102522+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242462634561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
