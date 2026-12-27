@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-26T15:20:11.057199+00:00",
+  "updated_at": "2026-12-27T15:42:25.673901+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:337989",
+      "title": "Absolute Resonance",
+      "releaseDate": "2026-12-27",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 337989,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:341099",
+      "title": "Spirit Circle",
+      "releaseDate": "2026-12-27",
+      "duration": 0,
+      "genre": "Animation,Drama,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yhMYCdKSYJb972v1e6k2LzVBwmy.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 341099,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:343816",
+      "title": "Animal Oddballs",
+      "releaseDate": "2026-12-27",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 343816,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:1843733",
+      "title": "The Trust",
+      "releaseDate": "2026-12-26",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "tmdbId": 1843733,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:1125822",
+      "title": "Eternal Return",
+      "releaseDate": "2026-12-04",
+      "duration": 0,
+      "genre": "Romance,Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cddpSVPenJfpZBKuQhVCmiCa4uD.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 1,
+      "tmdbId": 1125822,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:307903",
+      "title": "HORROR COLLECTOR",
+      "releaseDate": "2026-10-10",
+      "duration": 0,
+      "genre": "Animation,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/pDVlDfr5RxSltpU2RMKV1ugAQRk.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "tmdbId": 307903,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:936075",
+      "title": "Michael",
+      "releaseDate": "2026-04-22",
+      "duration": 0,
+      "genre": "Music,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 1,
+      "tmdbId": 936075,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:224021",
+      "title": "The Åre Murders",
+      "releaseDate": "2025-02-06",
+      "duration": 0,
+      "genre": "Drama,Crime,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9hUh2yK71us4uO3cKeDq9ONu69.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "tmdbId": 224021,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:243360",
+      "title": "Ludwig",
+      "releaseDate": "2024-09-25",
+      "duration": 0,
+      "genre": "Mystery,Crime,Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 243360,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:223911",
+      "title": "Renegade Immortal",
+      "releaseDate": "2023-09-25",
+      "duration": 0,
+      "genre": "Animation,Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wbZVuX5wbliibnuzphp2EsEhqF5.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 223911,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
+    {
+      "subjectId": "tmdb:57532",
+      "title": "PAW Patrol",
+      "releaseDate": "2013-08-12",
+      "duration": 0,
+      "genre": "Animation,Kids",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 57532,
+      "source": "tmdb",
+      "firstSeenMs": 1798386143599
+    },
     {
       "subjectId": "tmdb:327266",
       "title": "NewBorn",
