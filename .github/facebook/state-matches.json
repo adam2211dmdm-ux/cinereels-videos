@@ -683,6 +683,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242471028561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561195",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Pyramids",
+      "away": "Zamalek",
+      "kickoff_cairo": "2026-12-27T20:00:00+02:00",
+      "posted_at": "2026-12-27T17:54:47.427377+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242475702561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
