@@ -1,6 +1,747 @@
 {
-  "updated_at": "2026-12-27T05:13:25.361742+00:00",
+  "updated_at": "2026-12-27T12:56:27.464815+00:00",
   "movies": [
+    {
+      "subjectId": "5774282480719120232",
+      "title": "A Werewolf Boy",
+      "releaseDate": "2026-01-14",
+      "duration": 7500,
+      "genre": "Drama,Fantasy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c0147d7de792405f0616f8316d3bfbff.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4217245183949394216",
+      "title": "Scum of the Brave",
+      "releaseDate": "2026-01-10",
+      "duration": 0,
+      "genre": "Anime,Action,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d4ecfb19341e3d5ed3b4c92e8f37c631.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4104169844780815896",
+      "title": "Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari",
+      "releaseDate": "2026-01-08",
+      "duration": 0,
+      "genre": "Anime,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/08/e0a3399a265f53d1893dc3d32d432c54.jpeg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6700678157701628168",
+      "title": "That One Summer",
+      "releaseDate": "2026-01-01",
+      "duration": 5400,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/18/bebc9eb46a8c56fc7c1739e047acae63-s.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8867098085655303704",
+      "title": "Love from 9 to 5",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/436139a2500488a391b74e869a6c0c25.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "9000324173352291168",
+      "title": "Call the Midwife: Sisters in Arms",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Drama,War",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/23/7f2702d4e1e9a79e64a83100509a7bdf.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4172438667778215624",
+      "title": "Oops! I'm in Jail",
+      "releaseDate": "2025-11-15",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/59caa189627b9ec5c045ada0570a628d.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2942673029408669648",
+      "title": "Mirror Life",
+      "releaseDate": "2025-11-10",
+      "duration": 5340,
+      "genre": "Horror,Sci-Fi,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3477f9cf4773947485069d7456439240.jpg"
+      },
+      "imdbRatingValue": "3.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "7728445065848672016",
+      "title": "My Sassy Wedding",
+      "releaseDate": "2025-09-03",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/10/05/fcd985f9be6030228958b1f3baa79199.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6059118494824677624",
+      "title": "In Flight",
+      "releaseDate": "2025-08-12",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1a23ecded04bf5c7d6033c2b6a237807.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4775657377720943712",
+      "title": "Kandungan",
+      "releaseDate": "2025-07-22",
+      "duration": 4320,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4e27089ff52870b941907bc05b0fc967.jpg"
+      },
+      "imdbRatingValue": "5.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3316037378107758224",
+      "title": "30 Years Frozen, 3 Brothers Regret",
+      "releaseDate": "2025-06-14",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ee2899e6ceaa0bd859bad4ecaf8e9009.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3708343588607218312",
+      "title": "Deadly Visitor",
+      "releaseDate": "2025-06-13",
+      "duration": 5040,
+      "genre": "Action,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2933b9c5e8850e73368bba8ab27783fd.jpg"
+      },
+      "imdbRatingValue": "3.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2205902651236276856",
+      "title": "Happy Crush",
+      "releaseDate": "2025-04-24",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/0ca0f0bae8ddc9a22d5edd2532bae160.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6067806682699156632",
+      "title": "Magazine Dreams",
+      "releaseDate": "2025-03-21",
+      "duration": 7380,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/bd9d3417f8bd38dc28c2479bbd41da77.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6200807056443166768",
+      "title": "The Glory",
+      "releaseDate": "2025-03-18",
+      "duration": 0,
+      "genre": "Drama,Romance,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/9b7c2ed44bff8d8112c447a50748cd5d.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5164664052609601400",
+      "title": "Bad Girl Sunday School",
+      "releaseDate": "2025-01-01",
+      "duration": 4080,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/05/09/13d3cb4b15a2133e9ca0ac21078f4b6c.jpg"
+      },
+      "imdbRatingValue": "2.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4364294221235472136",
+      "title": "The Perfect Mother",
+      "releaseDate": "2024-11-12",
+      "duration": 5520,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5997014bb03ec626bc7b7f3dacbdf1e4.jpg"
+      },
+      "imdbRatingValue": "5.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6522429654954377240",
+      "title": "What Comes After Love",
+      "releaseDate": "2024-09-27",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/10/27/ac38e366f9d39201677f570c8990876e.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3981034584103440632",
+      "title": "Fatal Affairs",
+      "releaseDate": "2024-07-22",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/21/6ff090cdd89617e4a097fead77e5cbc7.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5589855024345138112",
+      "title": "Sweet Dreams",
+      "releaseDate": "2024-04-16",
+      "duration": 5700,
+      "genre": "Comedy,Drama,Sport",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d5d89103a5694efe08eb760fdb69eeb1.jpg"
+      },
+      "imdbRatingValue": "5.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2309989849530518232",
+      "title": "This Town",
+      "releaseDate": "2024-03-31",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/10/05/f1e51a753015f08d2aad70d29de66b7f.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6787314910314858304",
+      "title": "Jazz for Two",
+      "releaseDate": "2024-03-27",
+      "duration": 0,
+      "genre": "Music,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/07/dcd4520115993809c29f62c41af63029.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8310214587245363688",
+      "title": "No Mercy",
+      "releaseDate": "2024-01-19",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/31a9b22edcbd7aaa4ba210dd2f29b8ab.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3883831065185846208",
+      "title": "Kache Rishtey",
+      "releaseDate": "2023-12-15",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/2bbc70d755418c5ee123f3ff8e98840f.jpg"
+      },
+      "imdbRatingValue": "5.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2817386977958445904",
+      "title": "Shoulder Dance",
+      "releaseDate": "2023-11-14",
+      "duration": 6180,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/6594bfa3ece1eb13252dbf75cc5f0794.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5913318152171045968",
+      "title": "Hell House LLC Origins: The Carmichael Manor",
+      "releaseDate": "2023-10-30",
+      "duration": 5880,
+      "genre": "Horror,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/57ab6d89e08d0859115164310d4f7d83.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "69777788890399568",
+      "title": "Inside Man",
+      "releaseDate": "2023-08-11",
+      "duration": 5460,
+      "genre": "Crime,Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1302056715d3c005a62286cbe566f538.jpg"
+      },
+      "imdbRatingValue": "5.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "7144459738611630032",
+      "title": "Hidimbha",
+      "releaseDate": "2023-07-20",
+      "duration": 8160,
+      "genre": "Action,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d8d5376c85ce90e0fa337455eb8fcaef.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8378235372660219544",
+      "title": "Madoff: The Monster of Wall Street",
+      "releaseDate": "2023-01-04",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ebc835fa4be98898d77340798254496f.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "1356598919039436112",
+      "title": "The Iron Heart",
+      "releaseDate": "2022-11-14",
+      "duration": 0,
+      "genre": "Action,Adventure,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c2800d52168a886beced4a25f5fc3f68.jpg"
+      },
+      "imdbRatingValue": "3.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2285946233912972320",
+      "title": "The Patient",
+      "releaseDate": "2022-08-30",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/11/03/523d0e4aa36d4e155817698cd6eae388.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "1552020951062171224",
+      "title": "Emily the Criminal",
+      "releaseDate": "2022-08-12",
+      "duration": 5820,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2024/05/28/0bea97d0062a46c49110e31a1f7bf1ad.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6586883878051796000",
+      "title": "SkyMed",
+      "releaseDate": "2022-07-10",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/f8cb40d6c92467f2d6854503ccd27ab8.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "509954242434713656",
+      "title": "The Pentaverate",
+      "releaseDate": "2022-05-05",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/485309310cca3e2fa2476b1ede8f2a3c.jpg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6435033451728355800",
+      "title": "The Girl on the Mountain",
+      "releaseDate": "2022-03-08",
+      "duration": 5640,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/02/15/0a8c4095fc6fc541b79740780c8752a1.jpg"
+      },
+      "imdbRatingValue": "4.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3655595269346968400",
+      "title": "Silverpoint",
+      "releaseDate": "2022-03-06",
+      "duration": 0,
+      "genre": "Family,Mystery,Sci-Fi",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5102fed105f5f46d421a457679d2e18f.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4794003387970903704",
+      "title": "School of Chocolate",
+      "releaseDate": "2021-11-26",
+      "duration": 0,
+      "genre": "Game-Show,Reality-TV",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/925b8e62fe423dad69336932648c60d8.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3471214862729183728",
+      "title": "Sand Dollar Cove",
+      "releaseDate": "2021-06-26",
+      "duration": 5040,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/16734529974eab5329e6b2195fc4ada8.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8430273224335838808",
+      "title": "I'm Not Him",
+      "releaseDate": "2021-03-31",
+      "duration": 5280,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/1b25183d4249861f4811bfabc21b9c5f.jpg"
+      },
+      "imdbRatingValue": "4.7",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "7998288516818027344",
+      "title": "Encounter",
+      "releaseDate": "2021-03-20",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c338b9e2066865a55bf99ba8dd403d15.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8541887065590482000",
+      "title": "Drama Club",
+      "releaseDate": "2021-03-20",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/eb37704579f046086a528c3fd1e755c3.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5104036362441870488",
+      "title": "Shameless Hall of Shame",
+      "releaseDate": "2020-12-27",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d0ffd03cea10ee55e5f36c8016a67724.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "2456893781883371552",
+      "title": "I Know This Much Is True",
+      "releaseDate": "2020-05-10",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/01/c7dfff3ecd084bf613335125b8146fb4.jpg"
+      },
+      "imdbRatingValue": "8.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5712525843365253912",
+      "title": "Coronavirus, Explained",
+      "releaseDate": "2020-04-26",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c00677c2f64eebfed5eca8785a68caf5.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "468679248090382584",
+      "title": "The Real Black Panther",
+      "releaseDate": "2020-02-25",
+      "duration": 14400,
+      "genre": "Documentary,Short",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d3c68614489d58f764c18e574e2cda98.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "6973806463009834064",
+      "title": "Power Players",
+      "releaseDate": "2019-09-21",
+      "duration": 0,
+      "genre": "Animation,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/97e68ff990ae0c333368e78be00deabe.jpg"
+      },
+      "imdbRatingValue": "5.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4987660536327327320",
+      "title": "Plus One",
+      "releaseDate": "2019-06-14",
+      "duration": 5880,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c05a3c3eb6fe5b04a18f5f583d6f7415.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8839721624271241168",
+      "title": "Cheekh",
+      "releaseDate": "2019-01-05",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/72e4306294061bf271d894c87594a064.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "8042112634382077528",
+      "title": "Second Act",
+      "releaseDate": "2018-12-21",
+      "duration": 6180,
+      "genre": "Comedy,Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2022/10/14/afa1c245145ff02ead533cd64fc6e0c0.jpg"
+      },
+      "imdbRatingValue": "5.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5546212935011287888",
+      "title": "Brotherly Love",
+      "releaseDate": "2018-08-07",
+      "duration": 7080,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/12/3a84a0678c398d3432e926306cccb545.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4867371707243315744",
+      "title": "3D Kanojo Real Girl",
+      "releaseDate": "2018-04-04",
+      "duration": 0,
+      "genre": "Anime,Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/d7be384bd6f5435194687f130ed699d0.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3066521087153425840",
+      "title": "Suburra: Blood on Rome",
+      "releaseDate": "2017-10-06",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/f7d09c8df14b4d9846e6707c254b90ac.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3092985889652360528",
+      "title": "Mr. Mercedes",
+      "releaseDate": "2017-08-09",
+      "duration": 0,
+      "genre": "Crime,Drama,Mystery",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/646a77cc9e68561b125bea6c3112916a.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "4017909379621077240",
+      "title": "Never Back Down: No Surrender",
+      "releaseDate": "2016-06-07",
+      "duration": 6060,
+      "genre": "Action,Sport",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/03/c6a0b46396c32b1792061710201e34c7.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "3699176336859219280",
+      "title": "Taboo: The Unthinkable Act",
+      "releaseDate": "2016-03-30",
+      "duration": 7200,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/12/b38b06c3bf1109bece57cb69da73101a.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798376177261
+    },
+    {
+      "subjectId": "5455764909487179088",
+      "title": "Doubutsu Sentai Zyuohger",
+      "releaseDate": "2016-02-14",
+      "duration": 0,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ee38c1bfbbb8b55d1e7ce2eaeb0933ee.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798376177261
+    },
     {
       "subjectId": "5561920610202175512",
       "title": "Bass x Machina",
