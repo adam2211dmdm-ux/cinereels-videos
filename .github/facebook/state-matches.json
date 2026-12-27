@@ -671,6 +671,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242462634561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2494160",
+      "league_id": "4328",
+      "league": "الدوري الإنجليزي",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "kickoff_cairo": "2026-12-27T18:30:00+02:00",
+      "posted_at": "2026-12-27T16:37:34.852988+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242471028561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
