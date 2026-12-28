@@ -719,6 +719,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242567100561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561197",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "El Qanah",
+      "away": "Petrojet",
+      "kickoff_cairo": "2026-12-28T20:00:00+02:00",
+      "posted_at": "2026-12-28T17:54:13.224916+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242576190561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
