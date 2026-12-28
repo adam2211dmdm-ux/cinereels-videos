@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-27T15:42:25.673901+00:00",
+  "updated_at": "2026-12-28T19:28:11.123092+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1244809",
+      "title": "White Blast",
+      "releaseDate": "2026-11-18",
+      "duration": 0,
+      "genre": "Thriller,Mystery,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hQ5WvpXNQ37uBcI95RlU0PUeiWY.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "tmdbId": 1244809,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:288588",
+      "title": "Full Clearing Another World Under a Goddess with Zero Believers",
+      "releaseDate": "2026-10-11",
+      "duration": 0,
+      "genre": "Animation,Comedy,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/yXzXgRmPaQGhkmitPkTzYKKujJQ.jpg"
+      },
+      "imdbRatingValue": "6.8",
+      "subjectType": 2,
+      "tmdbId": 288588,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:297903",
+      "title": "PSYREN",
+      "releaseDate": "2026-10-05",
+      "duration": 0,
+      "genre": "Action & Adventure,Sci-Fi & Fantasy,Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 297903,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:1601174",
+      "title": "Chelot",
+      "releaseDate": "2026-08-27",
+      "duration": 0,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/4bMiBp761sZ7viXwvmWfHl5KDld.jpg"
+      },
+      "imdbRatingValue": "4.5",
+      "subjectType": 1,
+      "tmdbId": 1601174,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:1317288",
+      "title": "Marty Supreme",
+      "releaseDate": "2025-12-19",
+      "duration": 0,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg"
+      },
+      "imdbRatingValue": "7.3",
+      "subjectType": 1,
+      "tmdbId": 1317288,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:276288",
+      "title": "Hotel Inhumans",
+      "releaseDate": "2025-07-06",
+      "duration": 0,
+      "genre": "Animation,Drama,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/v5yGyhPWoOhFfm4jhQrh6u6kknc.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 276288,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:214162",
+      "title": "Animal Control",
+      "releaseDate": "2023-02-16",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "tmdbId": 214162,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:91239",
+      "title": "Bridgerton",
+      "releaseDate": "2020-12-25",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/1b137DtLCkQQflFufXDQMIjQKrW.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 91239,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
+    {
+      "subjectId": "tmdb:60761",
+      "title": "Ace of the Diamond",
+      "releaseDate": "2013-10-06",
+      "duration": 0,
+      "genre": "Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wh9dA4w0iUMVpY7htFSiLDhLTYJ.jpg"
+      },
+      "imdbRatingValue": "7.8",
+      "subjectType": 2,
+      "tmdbId": 60761,
+      "source": "tmdb",
+      "firstSeenMs": 1798486089132
+    },
     {
       "subjectId": "tmdb:337989",
       "title": "Absolute Resonance",
