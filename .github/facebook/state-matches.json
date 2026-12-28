@@ -707,6 +707,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242565564561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561193",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Al-Mokawloon al-Arab",
+      "away": "Abou Qir Fertilizers",
+      "kickoff_cairo": "2026-12-28T17:00:00+02:00",
+      "posted_at": "2026-12-28T15:10:18.419335+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242567100561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
