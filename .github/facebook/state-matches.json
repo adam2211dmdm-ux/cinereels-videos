@@ -695,6 +695,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242475702561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561190",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "El Gouna",
+      "away": "Ghazl El Mahalla",
+      "kickoff_cairo": "2026-12-28T17:00:00+02:00",
+      "posted_at": "2026-12-28T14:55:00.131298+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242565564561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
