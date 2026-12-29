@@ -1,6 +1,513 @@
 {
-  "updated_at": "2026-12-29T14:49:50.878047+00:00",
+  "updated_at": "2026-12-29T23:20:32.973174+00:00",
   "movies": [
+    {
+      "subjectId": "2637471076565013392",
+      "title": "Muhafiz",
+      "releaseDate": "2026-06-30",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/07/01/3e068b0b3e776f16b4378e9d7d21baa0.jpeg"
+      },
+      "imdbRatingValue": "6.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "3432669599811231208",
+      "title": "Jiwa Seorang Pentaksub",
+      "releaseDate": "2026-06-11",
+      "duration": 0,
+      "genre": "drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/06/11/64a572c5f779124f1042ac2142ed45a4.jpeg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1037553329896836008",
+      "title": "ChermChey",
+      "releaseDate": "2026-05-19",
+      "duration": 0,
+      "genre": "Drama,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/28/88f426c20c1dc4e4feb70100a1b258da.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "5610337570371557144",
+      "title": "Pitt Siyapa",
+      "releaseDate": "2026-05-01",
+      "duration": 7920,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/04/29/e837940574121ed7517982e95ec8d90a.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8774093571042462496",
+      "title": "Riffs and Runs",
+      "releaseDate": "2026-03-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/19/4879862baed4e69e6feb4bbb8b14b11a.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "7071552918406974168",
+      "title": "New Keluarga Somat",
+      "releaseDate": "2026-02-19",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/02/19/baf405bf7ce94c6b88fb9d6af5adec6e.jpeg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "4256817006864910952",
+      "title": "Leader",
+      "releaseDate": "2026-01-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/03/31/421800b2166a1e3818962343a872aa9f.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "6036872108272244352",
+      "title": "First Page",
+      "releaseDate": "2025-12-01",
+      "duration": 0,
+      "genre": "Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/12/08/5e33e74968fa6fcee87dd0c512d6e881.jpeg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8893297283081684136",
+      "title": "The Snake",
+      "releaseDate": "2025-06-10",
+      "duration": 0,
+      "genre": "Reality-TV",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a23df7db5e2b03dcf0c5a49e1987e1c3.jpg"
+      },
+      "imdbRatingValue": "5.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "2231740951150707856",
+      "title": "I'm the Evil Lord of an Intergalactic Empire!",
+      "releaseDate": "2025-03-25",
+      "duration": 0,
+      "genre": "Anime,Action,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/974de1dc19ef65763f2a247b53813759.jpg"
+      },
+      "imdbRatingValue": "6.5",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "2730906540143166080",
+      "title": "Mr. Buzzkill",
+      "releaseDate": "2025-03-22",
+      "duration": 4380,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/de883eec5b0b089bfa04037d9061b440.jpg"
+      },
+      "imdbRatingValue": "3.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1980423883488383720",
+      "title": "Better Man",
+      "releaseDate": "2025-01-10",
+      "duration": 8100,
+      "genre": "Biography,Fantasy,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/c20ac0c71b0fe03692307ba559820628.jpg"
+      },
+      "imdbRatingValue": "7.5",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "6886694339658269520",
+      "title": "Jake Paul vs. Mike Tyson",
+      "releaseDate": "2024-11-15",
+      "duration": 18360,
+      "genre": "Action,Reality-TV,Sport",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/41f2a03ee28d157dae41c80d59aaa139.jpg"
+      },
+      "imdbRatingValue": "2.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "6916576333028281048",
+      "title": "Kaiju No. 8",
+      "releaseDate": "2024-04-13",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/12/20/cd1e6b1281e95c829d7287de83b4294e.jpg"
+      },
+      "imdbRatingValue": "8.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "7703223360566035488",
+      "title": "Doctor Elise: The Royal Lady with the Lamp",
+      "releaseDate": "2024-01-10",
+      "duration": 0,
+      "genre": "Anime,Fantasy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/09/08/7a5470ff28ab93bea70515719402d7d7.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1879065759490474008",
+      "title": "Criminal Code",
+      "releaseDate": "2023-11-14",
+      "duration": 0,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/7c6e93ddcf5acc94ffaf86a52a40dabe.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1285812257364001216",
+      "title": "The Exorcist: Believer",
+      "releaseDate": "2023-10-06",
+      "duration": 6660,
+      "genre": "Horror",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/43195759740eedba8684bbb5602c9b95.jpg"
+      },
+      "imdbRatingValue": "4.8",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "3741323795827673304",
+      "title": "The Beanie Bubble",
+      "releaseDate": "2023-07-28",
+      "duration": 6600,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4a3875bab5b3cff69db61d9fd87f225e.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "178525811069305680",
+      "title": "Quarterback",
+      "releaseDate": "2023-07-12",
+      "duration": 0,
+      "genre": "Documentary,Sport",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/452f942525736317742cd6c177a0bab2.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "9072071190251986584",
+      "title": "Triptych",
+      "releaseDate": "2023-02-22",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/288ba6558347ef8ac66601de6677eb2c.jpg"
+      },
+      "imdbRatingValue": "6.4",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "7251032604668219216",
+      "title": "A Rose for Her Grave: The Randy Roth Story",
+      "releaseDate": "2023-02-18",
+      "duration": 5280,
+      "genre": "Drama,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/12d2948770655bafb7d0c771da0e35f3.jpg"
+      },
+      "imdbRatingValue": "5.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "3942191260655668440",
+      "title": "Missing",
+      "releaseDate": "2023-01-20",
+      "duration": 6660,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/01/90e47198d8a8c00d443d599501d710be.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "9110165802115812056",
+      "title": "Reborn to Master the Blade: From Hero-King to Extraordinary Squire",
+      "releaseDate": "2023-01-10",
+      "duration": 0,
+      "genre": "Anime,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ee9a1bbea24d36c650b8d86e96bdc53f.jpg"
+      },
+      "imdbRatingValue": "6.3",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "767610331249164240",
+      "title": "Kamen Rider Geats",
+      "releaseDate": "2022-09-04",
+      "duration": 0,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ec89a1fbd488e9fab09689a309bba209.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "3715550578089640080",
+      "title": "The Patient",
+      "releaseDate": "2022-08-30",
+      "duration": 0,
+      "genre": "Drama,Mystery,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/e3b1384ed37945664826706b7146de6d.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8839818982589906896",
+      "title": "Bimbisara",
+      "releaseDate": "2022-08-05",
+      "duration": 8760,
+      "genre": "Action,Drama,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/11/05ce11088d51ac3c659cf166e818b0dd.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "4639291272182779480",
+      "title": "Blowback",
+      "releaseDate": "2022-06-21",
+      "duration": 5580,
+      "genre": "Action,Crime,Thriller",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/98dcf28fd5cf9171a03898818542406b.jpg"
+      },
+      "imdbRatingValue": "4.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "4111756586144653320",
+      "title": "Unplugging",
+      "releaseDate": "2022-04-22",
+      "duration": 5640,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/02/15/16ca93d5077c14472b0ad414badbed39.jpg"
+      },
+      "imdbRatingValue": "4.4",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1694621778766643152",
+      "title": "Mouse",
+      "releaseDate": "2022-03-31",
+      "duration": 0,
+      "genre": "Short,Action,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/131b0ba5f5568972401ae48f7b5295c3.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "1841543509464039704",
+      "title": "Betty",
+      "releaseDate": "2020-05-01",
+      "duration": 0,
+      "genre": "Comedy,Sport",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3ff86141fc2bc0114d94dc3008a33b5c.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8946113502553460312",
+      "title": "Rim of the World",
+      "releaseDate": "2019-05-24",
+      "duration": 5880,
+      "genre": "Action,Adventure,Comedy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/27aa59bc0796a749a210394820ceea89.jpg"
+      },
+      "imdbRatingValue": "5.3",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "7833018342771678872",
+      "title": "I Hear You",
+      "releaseDate": "2019-05-15",
+      "duration": 0,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/cef61391cf3d2752ea8a6d2d160313ce.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "2557898168616766128",
+      "title": "Someone Great",
+      "releaseDate": "2019-04-19",
+      "duration": 5520,
+      "genre": "Comedy,Romance",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/26/f413bb10ffa4038200316c06f66cf8fe.jpg"
+      },
+      "imdbRatingValue": "6.2",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "6608927649522143224",
+      "title": "Lego Jurassic World: Legend of Isla Nublar",
+      "releaseDate": "2018-11-29",
+      "duration": 0,
+      "genre": "Animation,Short,Adventure",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2025/11/01/945ca1879a6b844dc1cf2d2813ed07e9.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "364219046381896744",
+      "title": "Honey: Rise Up and Dance",
+      "releaseDate": "2018-04-03",
+      "duration": 6000,
+      "genre": "Drama,Music",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/c91afa396887f020c25c5e4506904b7b.jpg"
+      },
+      "imdbRatingValue": "5.0",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8694683615227168824",
+      "title": "Inuyashiki",
+      "releaseDate": "2017-10-13",
+      "duration": 0,
+      "genre": "Anime,Action,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/98c8a24efafb28b129fab41c7de801f6.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "3989300072033961040",
+      "title": "Cold Case Files",
+      "releaseDate": "2017-02-27",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2023/08/12/e2da23f551269a9fbdd1fceabcba1a8c.jpg"
+      },
+      "imdbRatingValue": "7.9",
+      "subjectType": 2,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "5865460549214945528",
+      "title": "Max Steel",
+      "releaseDate": "2016-10-14",
+      "duration": 5520,
+      "genre": "Action,Adventure,Fantasy",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ddec3d36caf9ce569f039d57bc89378c.jpg"
+      },
+      "imdbRatingValue": "4.6",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
+    {
+      "subjectId": "8088662065461740584",
+      "title": "Kickboxer: Vengeance",
+      "releaseDate": "2016-09-01",
+      "duration": 5400,
+      "genre": "Action,Crime,Drama",
+      "cover": {
+        "url": "https://pbcdnw.aoneroom.com/image/2026/01/27/012314efb742ee9791c3f50a72cea688.jpg"
+      },
+      "imdbRatingValue": "4.9",
+      "subjectType": 1,
+      "firstSeenMs": 1798586421211
+    },
     {
       "subjectId": "6412720069591583432",
       "title": "Sunshine Girls",
