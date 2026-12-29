@@ -1,6 +1,186 @@
 {
-  "updated_at": "2026-12-28T19:28:11.123092+00:00",
+  "updated_at": "2026-12-29T16:49:02.422668+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:322407",
+      "title": "Park Hanhoo's Manager",
+      "releaseDate": "2026-12-30",
+      "duration": 0,
+      "genre": "Drama,Crime,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/aAPAunoCicoooNQHoy5m9iwxi5U.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 322407,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:282894",
+      "title": "Soldiers of Glory",
+      "releaseDate": "2026-12-29",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/thMYiJCtJQW4gEmDczV2p35gx9n.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 282894,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:344317",
+      "title": "High Korea: Under the Influence",
+      "releaseDate": "2026-12-29",
+      "duration": 0,
+      "genre": "Documentary,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qdAaZ50hRAmOtxfAuusm6z1div3.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 344317,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:286160",
+      "title": "Whispers of Time",
+      "releaseDate": "2026-12-28",
+      "duration": 0,
+      "genre": "Drama,Family",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 286160,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:346891",
+      "title": "Making Magic",
+      "releaseDate": "2026-12-28",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hYCgQGYnJvR4jPYjCNi29dueH6k.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 2,
+      "tmdbId": 346891,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:1318314",
+      "title": "Irandu Vaanam",
+      "releaseDate": "2026-12-25",
+      "duration": 0,
+      "genre": "Romance,Drama,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg"
+      },
+      "imdbRatingValue": "10.0",
+      "subjectType": 1,
+      "tmdbId": 1318314,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:848700",
+      "title": "Minotaur",
+      "releaseDate": "2026-10-14",
+      "duration": 0,
+      "genre": "Drama,Crime,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 1,
+      "tmdbId": 848700,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:1766439",
+      "title": "Dolphins: My Close Encounters",
+      "releaseDate": "2026-09-28",
+      "duration": 0,
+      "genre": "Documentary",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/xye1J91GtNmz7Rpzdizp5OeqRd9.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1766439,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:273866",
+      "title": "The Other Bennet Sister",
+      "releaseDate": "2026-03-15",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/hlDTivGtFSi2SxuCKob4ag0vWrr.jpg"
+      },
+      "imdbRatingValue": "8.3",
+      "subjectType": 2,
+      "tmdbId": 273866,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:114461",
+      "title": "Ahsoka",
+      "releaseDate": "2023-08-22",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Action & Adventure,Drama,War & Politics",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg"
+      },
+      "imdbRatingValue": "7.4",
+      "subjectType": 2,
+      "tmdbId": 114461,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:76479",
+      "title": "The Boys",
+      "releaseDate": "2019-07-25",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 2,
+      "tmdbId": 76479,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
+    {
+      "subjectId": "tmdb:347135",
+      "title": "두번째 시그널",
+      "releaseDate": "",
+      "duration": 0,
+      "genre": "Drama,Crime,Mystery",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg"
+      },
+      "imdbRatingValue": "6.0",
+      "subjectType": 2,
+      "tmdbId": 347135,
+      "source": "tmdb",
+      "firstSeenMs": 1798562940226
+    },
     {
       "subjectId": "tmdb:1244809",
       "title": "White Blast",
