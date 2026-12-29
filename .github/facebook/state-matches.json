@@ -731,6 +731,18 @@
       "url": "https://www.facebook.com/122239230956561815/posts/122242576190561815",
       "graphic": true,
       "comment_posted": false
+    },
+    {
+      "event_id": "2561192",
+      "league_id": "4829",
+      "league": "الدوري المصري",
+      "home": "Modern Sport",
+      "away": "Al Masry",
+      "kickoff_cairo": "2026-12-29T20:00:00+02:00",
+      "posted_at": "2026-12-29T18:08:20.904446+00:00",
+      "url": "https://www.facebook.com/122239230956561815/posts/122242711778561815",
+      "graphic": true,
+      "comment_posted": false
     }
   ]
 }
