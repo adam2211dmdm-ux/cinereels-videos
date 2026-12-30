@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-29T16:49:02.422668+00:00",
+  "updated_at": "2026-12-30T16:37:01.771101+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:324290",
+      "title": "Ting Yin",
+      "releaseDate": "2026-12-30",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/9rmKHQ7XEDJUCJM5hr9VdZbZ2ve.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 324290,
+      "source": "tmdb",
+      "firstSeenMs": 1798648619638
+    },
+    {
+      "subjectId": "tmdb:1433568",
+      "title": "The Rope Curse 4: Kuntilanak",
+      "releaseDate": "2026-08-27",
+      "duration": 0,
+      "genre": "Thriller,Mystery,Horror",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/neNMjp52L4KzW0zzmKRsMxbqztL.jpg"
+      },
+      "imdbRatingValue": "4.0",
+      "subjectType": 1,
+      "tmdbId": 1433568,
+      "source": "tmdb",
+      "firstSeenMs": 1798648619638
+    },
+    {
+      "subjectId": "tmdb:1101383",
+      "title": "The End of Oak Street",
+      "releaseDate": "2026-08-12",
+      "duration": 0,
+      "genre": "Science Fiction,Mystery,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg"
+      },
+      "imdbRatingValue": "6.9",
+      "subjectType": 1,
+      "tmdbId": 1101383,
+      "source": "tmdb",
+      "firstSeenMs": 1798648619638
+    },
     {
       "subjectId": "tmdb:322407",
       "title": "Park Hanhoo's Manager",
