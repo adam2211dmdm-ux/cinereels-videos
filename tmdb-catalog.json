@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-30T16:37:01.771101+00:00",
+  "updated_at": "2026-12-31T16:48:15.736101+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:306120",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+      "releaseDate": "2027-01-07",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 306120,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:337733",
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "releaseDate": "2027-01-04",
+      "duration": 0,
+      "genre": "Animation,Comedy,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 337733,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:281235",
+      "title": "Star Gate",
+      "releaseDate": "2026-12-31",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 281235,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:290897",
+      "title": "We Live in Nanjing",
+      "releaseDate": "2026-12-31",
+      "duration": 0,
+      "genre": "Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg"
+      },
+      "imdbRatingValue": "8.5",
+      "subjectType": 2,
+      "tmdbId": 290897,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:339650",
+      "title": "The Day",
+      "releaseDate": "2026-12-31",
+      "duration": 0,
+      "genre": "Drama,Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 339650,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:317311",
+      "title": "Everlasting Light",
+      "releaseDate": "2026-12-30",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/87m2sGUmAvggguMpbqdVHuGeCMp.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 317311,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:1154730",
+      "title": "La Gradiva",
+      "releaseDate": "2026-10-21",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "tmdbId": 1154730,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:1607127",
+      "title": "One Last Shot",
+      "releaseDate": "2026-09-22",
+      "duration": 0,
+      "genre": "Action,Thriller",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 1,
+      "tmdbId": 1607127,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:273240",
+      "title": "Off Campus",
+      "releaseDate": "2026-05-13",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg"
+      },
+      "imdbRatingValue": "8.8",
+      "subjectType": 2,
+      "tmdbId": 273240,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:1272837",
+      "title": "28 Years Later: The Bone Temple",
+      "releaseDate": "2026-01-14",
+      "duration": 0,
+      "genre": "Horror,Thriller,Science Fiction",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg"
+      },
+      "imdbRatingValue": "7.1",
+      "subjectType": 1,
+      "tmdbId": 1272837,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
+    {
+      "subjectId": "tmdb:124003",
+      "title": "Perfect World",
+      "releaseDate": "2021-04-23",
+      "duration": 0,
+      "genre": "Animation,Action & Adventure",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qy60bm9admmgpkmcPeW4BvRjjVm.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 2,
+      "tmdbId": 124003,
+      "source": "tmdb",
+      "firstSeenMs": 1798735693942
+    },
     {
       "subjectId": "tmdb:324290",
       "title": "Ting Yin",
