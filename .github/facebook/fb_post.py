@@ -1872,20 +1872,38 @@ TEAM_AR = {
 }
 
 
-# Adam 2026-12-09: Al Ahly, Zamalek, Pyramids matches outrank every
-# other match, whatever the league.
+# Adam 2027-01-01: ONLY these six teams' matches are posted --
+# Al Ahly, Pyramids, Zamalek, Barcelona, Real Madrid, Bayern Munich.
+# Any other match is ignored, whatever the league. (This narrows the
+# Adam 2026-12-09 rule, under which Al Ahly/Zamalek/Pyramids merely
+# outranked other matches that could still post.)
+ALLOWED_TEAMS = ("al ahly", "pyramids", "zamalek",
+                 "barcelona", "real madrid", "bayern munich")
+# Within the allowed six, the Egyptian three still rank first
+# (Adam 2026-12-09), then Barcelona/Real Madrid/Bayern Munich,
+# then league order, then earliest kickoff.
 PRIORITY_TEAMS = ("al ahly", "zamalek", "pyramids")
 
 
+def _team_in(name, teams):
+    """True if `name` is one of `teams` (TheSportsDB spellings,
+    case-insensitive; accepts variants that start with the team
+    name, e.g. 'Al Ahly SC', and an 'FC ' prefix, e.g.
+    'FC Barcelona')."""
+    n = (name or "").strip().lower().replace("-", " ")
+    if n.startswith("fc "):
+        n = n[3:].strip()
+    return any(n == t or n.startswith(t + " ") for t in teams)
+
+
+def is_allowed_team(home, away):
+    """True if either team is one of Adam's six allowed teams."""
+    return _team_in(home, ALLOWED_TEAMS) or _team_in(away, ALLOWED_TEAMS)
+
+
 def is_priority_team(home, away):
-    """True if either team is Al Ahly, Zamalek or Pyramids
-    (TheSportsDB spellings, case-insensitive; accepts variants that
-    start with the team name, e.g. 'Al Ahly SC')."""
-    for name in (home, away):
-        n = (name or "").strip().lower()
-        if any(n == t or n.startswith(t + " ") for t in PRIORITY_TEAMS):
-            return True
-    return False
+    """True if either team is Al Ahly, Zamalek or Pyramids."""
+    return _team_in(home, PRIORITY_TEAMS) or _team_in(away, PRIORITY_TEAMS)
 
 
 def team_ar(name):
@@ -2077,11 +2095,12 @@ def run_match(state_path, workdir):
     window_end = now + timedelta(hours=MATCH_WINDOW_HOURS)
     window_start = now - timedelta(hours=MATCH_GRACE_HOURS)
 
-    # Collect every in-window, unposted match across all leagues, then
-    # pick by priority: Ahly/Zamalek/Pyramids first (Adam 2026-12-09),
-    # then league order, then earliest kickoff. (Before, the first
-    # league's first in-window match won outright, so a priority-team
-    # match in a later league could lose to an ordinary match.)
+    # Collect every in-window, unposted match across all leagues --
+    # but ONLY matches involving one of Adam's six allowed teams
+    # (2027-01-01); every other match is skipped below. Then pick by
+    # priority: Ahly/Pyramids/Zamalek first, then
+    # Barcelona/Real Madrid/Bayern Munich, then league order, then
+    # earliest kickoff.
     eligible = []
     for league_idx, (league_id, _name, _tag) in enumerate(LEAGUES):
         # Candidates = today's events (eventsday) + the next event
@@ -2107,6 +2126,11 @@ def run_match(state_path, workdir):
             if not event_id or not home or not away or kickoff is None:
                 log("League %s: event incomplete (id/teams/time) -- skipping"
                     % league_id)
+                continue
+            if not is_allowed_team(home, away):
+                log("League %s: %s vs %s -- not one of Adam's six "
+                    "allowed teams (2027-01-01), skipping"
+                    % (league_id, home, away))
                 continue
             if event_id in posted_ids:
                 log("League %s: event %s already posted -- skipping"
