@@ -1,6 +1,231 @@
 {
-  "updated_at": "2026-12-31T16:48:15.736101+00:00",
+  "updated_at": "2027-01-01T16:56:41.753523+00:00",
   "movies": [
+    {
+      "subjectId": "tmdb:1384758",
+      "title": "Ice Age: Boiling Point",
+      "releaseDate": "2027-01-28",
+      "duration": 0,
+      "genre": "Adventure,Animation,Family,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 1,
+      "tmdbId": 1384758,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:249037",
+      "title": "The Twin",
+      "releaseDate": "2027-01-01",
+      "duration": 0,
+      "genre": "Crime,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 249037,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:294442",
+      "title": "Blooming",
+      "releaseDate": "2027-01-01",
+      "duration": 0,
+      "genre": "Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg"
+      },
+      "imdbRatingValue": "9.0",
+      "subjectType": 2,
+      "tmdbId": 294442,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:336994",
+      "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "releaseDate": "2027-01-01",
+      "duration": 0,
+      "genre": "Animation,Comedy,Sci-Fi & Fantasy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 336994,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:344580",
+      "title": "Mark Rober's SCHOOLED!",
+      "releaseDate": "2027-01-01",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 344580,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:345598",
+      "title": "How To Lose It All",
+      "releaseDate": "2027-01-01",
+      "duration": 0,
+      "genre": "Comedy,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/qgW7YguzxNtSDYqjjFZfXCQXl2z.jpg"
+      },
+      "imdbRatingValue": "",
+      "subjectType": 2,
+      "tmdbId": 345598,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:1654912",
+      "title": "Mayan: Chapter 1",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Mystery,Thriller,Fantasy,Horror",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 1,
+      "tmdbId": 1654912,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:1713050",
+      "title": "Alias Rukmini",
+      "releaseDate": "2026-12-03",
+      "duration": 0,
+      "genre": "Romance,Drama",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg"
+      },
+      "imdbRatingValue": "8.0",
+      "subjectType": 1,
+      "tmdbId": 1713050,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:1567265",
+      "title": "Onwards and Sideways",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Drama,Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/DwdxsbOLm35Yrjdtf4DXRL0UQe.jpg"
+      },
+      "imdbRatingValue": "8.4",
+      "subjectType": 1,
+      "tmdbId": 1567265,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:328010",
+      "title": "Devils' Crest",
+      "releaseDate": "2026-11-06",
+      "duration": 0,
+      "genre": "Action & Adventure,Sci-Fi & Fantasy,Animation",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/dRflgHEhzpy12nsYR11hvdoHEoK.jpg"
+      },
+      "imdbRatingValue": "7.7",
+      "subjectType": 2,
+      "tmdbId": 328010,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:1671541",
+      "title": "Three Kingdoms: The Beginning",
+      "releaseDate": "2026-06-27",
+      "duration": 0,
+      "genre": "Animation,History",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/oQfBG3PgFuRzBT7V6Sa6Jquo3W8.jpg"
+      },
+      "imdbRatingValue": "6.6",
+      "subjectType": 1,
+      "tmdbId": 1671541,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:1062722",
+      "title": "Frankenstein",
+      "releaseDate": "2025-10-17",
+      "duration": 0,
+      "genre": "Drama,Fantasy,Horror",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg"
+      },
+      "imdbRatingValue": "7.6",
+      "subjectType": 1,
+      "tmdbId": 1062722,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:243200",
+      "title": "Old Dog, New Tricks",
+      "releaseDate": "2025-10-03",
+      "duration": 0,
+      "genre": "Comedy",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/UgYg7GY6LYQnGhCmt1PQ7OhwEU.jpg"
+      },
+      "imdbRatingValue": "6.7",
+      "subjectType": 2,
+      "tmdbId": 243200,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:286867",
+      "title": "Too Hot to Handle: Italy",
+      "releaseDate": "2025-07-18",
+      "duration": 0,
+      "genre": "Reality",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8RoPqh5DT2fA4AErP49g1t17H40.jpg"
+      },
+      "imdbRatingValue": "7.2",
+      "subjectType": 2,
+      "tmdbId": 286867,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
+    {
+      "subjectId": "tmdb:210178",
+      "title": "Black Snow",
+      "releaseDate": "2023-01-01",
+      "duration": 0,
+      "genre": "Crime",
+      "cover": {
+        "url": "https://image.tmdb.org/t/p/w500/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg"
+      },
+      "imdbRatingValue": "7.0",
+      "subjectType": 2,
+      "tmdbId": 210178,
+      "source": "tmdb",
+      "firstSeenMs": 1798822599794
+    },
     {
       "subjectId": "tmdb:306120",
       "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
